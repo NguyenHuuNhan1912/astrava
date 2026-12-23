@@ -1,0 +1,315 @@
+{
+  "classification": {
+    "star": "Sao lùn vàng (G2V)",
+    "terrestrial": "Hành tinh đá",
+    "gasGiant": "Hành tinh khí khổng lồ",
+    "iceGiant": "Hành tinh băng khổng lồ",
+    "moon": "Vệ tinh tự nhiên"
+  },
+  "stats": {
+    "diameter": "Đường kính",
+    "mass": "Khối lượng",
+    "distance": "Khoảng cách từ Mặt Trời",
+    "orbitalPeriod": "Chu kỳ quỹ đạo",
+    "rotationPeriod": "Chu kỳ tự quay",
+    "dayLength": "Độ dài một ngày",
+    "temperature": "Nhiệt độ trung bình",
+    "surfaceTemperature": "Nhiệt độ bề mặt",
+    "coreTemperature": "Nhiệt độ lõi",
+    "moons": "Số vệ tinh đã biết",
+    "gravity": "Gia tốc trọng trường bề mặt",
+    "density": "Khối lượng riêng trung bình",
+    "escapeVelocity": "Vận tốc thoát",
+    "axialTilt": "Độ nghiêng trục",
+    "age": "Tuổi",
+    "parent": "Quay quanh",
+    "orbitDistance": "Khoảng cách từ hành tinh",
+    "discovered": "Phát hiện",
+    "discoveredBy": "{{year}} · {{name}}",
+    "prehistoric": "Đã biết từ thời cổ đại",
+    "eccentricity": "Độ lệch tâm quỹ đạo"
+  },
+  "sections": {
+    "overview": "Tổng quan",
+    "keyStats": "Số liệu chính",
+    "composition": "Thành phần",
+    "atmosphere": "Khí quyển",
+    "surface": "Bề mặt & đặc điểm",
+    "moons": "Vệ tinh đáng chú ý",
+    "facts": "Điều thú vị",
+    "exploration": "Thám hiểm",
+    "missions": "Sứ mệnh liên quan",
+    "noMoons": "{{name}} không có vệ tinh nào đã biết."
+  },
+  "panel": {
+    "title": "Thông tin thiên thể",
+    "moonOf": "Vệ tinh của {{planet}}",
+    "exploreParent": "Khám phá {{planet}}",
+    "moonCountNote": "Số lượng vệ tinh phản ánh các phát hiện đã được xác nhận tính đến {{date}}."
+  },
+  "detail": {
+    "backToSystem": "Hệ Mặt Trời",
+    "dragHint": "Kéo để xoay · Cuộn hoặc chụm để thu phóng",
+    "scaleNote": "Khoảng cách và kích thước của các vệ tinh được nén lại để dễ quan sát.",
+    "showMoons": "Hiện vệ tinh",
+    "planetNav": "Điều hướng hành tinh",
+    "position": "{{index}} trên {{total}}"
+  },
+  "overview": {
+    "eyebrow": "Vùng lân cận vũ trụ của chúng ta",
+    "title": "Hệ Mặt Trời",
+    "intro": "Một ngôi sao, tám hành tinh và hàng trăm vệ tinh, hình thành cách đây khoảng 4,6 tỷ năm từ một đám mây khí và bụi đang co sập. Hãy chọn một thế giới để khám phá cận cảnh.",
+    "sizeTitle": "Kích thước tương đối thực",
+    "sizeIntro": "Ở đây các hành tinh được vẽ theo cùng một tỷ lệ, dùng đường kính xích đạo thực của chúng. Mặt Trời sẽ rộng gần gấp mười lần Sao Mộc.",
+    "compareCta": "So sánh các hành tinh",
+    "openExplorer": "Mở trình khám phá 3D",
+    "tabs": {
+      "overview": "Tổng quan",
+      "compare": "So sánh"
+    }
+  },
+  "compare": {
+    "eyebrow": "Cạnh nhau",
+    "title": "So sánh các hành tinh",
+    "intro": "Chọn hai hành tinh trở lên để so sánh đặc tính vật lý và quỹ đạo của chúng. Giá trị lấy từ NASA Planetary Fact Sheet.",
+    "select": "Hành tinh cần so sánh",
+    "minimum": "Hãy chọn ít nhất hai hành tinh để so sánh.",
+    "logScale": "Thang logarit",
+    "logScaleHint": "Hữu ích khi các giá trị chênh nhau nhiều bậc độ lớn, chẳng hạn như khối lượng.",
+    "sizeTitle": "So sánh kích thước (theo tỷ lệ)",
+    "chartsTitle": "Biểu đồ",
+    "tableTitle": "Bảng dữ liệu",
+    "property": "Thuộc tính",
+    "selectedCount": "Đã chọn {{count}}",
+    "temperatureNote": "Nhiệt độ là giá trị trung bình; Sao Kim nóng hơn Sao Thủy nhờ bầu khí quyển dày.",
+    "rotationNote": "Chu kỳ tự quay được hiển thị bằng giá trị tuyệt đối; Sao Kim và Sao Thiên Vương tự quay theo chiều nghịch hành."
+  },
+  "bodies": {
+    "sun": {
+      "name": "Mặt Trời",
+      "tagline": "Ngôi sao ở trung tâm Hệ Mặt Trời của chúng ta",
+      "description": "Mặt Trời là một ngôi sao 4,6 tỷ năm tuổi — một quả cầu hydro và heli nóng rực ở trung tâm Hệ Mặt Trời. Lực hấp dẫn của nó giữ cả hệ lại với nhau, và năng lượng của nó duy trì sự sống trên Trái Đất.",
+      "composition": "Khoảng 73% hydro và 25% heli theo khối lượng, cùng một lượng nhỏ các nguyên tố nặng hơn như oxy, carbon, neon và sắt.",
+      "atmosphere": "Phía trên bề mặt nhìn thấy (quang cầu) là sắc cầu và vành nhật hoa, một lớp khí quyển ngoài loãng được nung nóng tới hơn một triệu độ C.",
+      "surface": "Mặt Trời không có bề mặt rắn. Quang cầu của nó, ở khoảng 5.500 °C, phủ đầy các ô đối lưu gọi là hạt granule, những vết đen Mặt Trời tối màu và các vùng sáng faculae do từ trường tạo nên.",
+      "facts": [
+        "Mặt Trời chứa khoảng 99,8% tổng khối lượng của Hệ Mặt Trời.",
+        "Ánh sáng từ bề mặt Mặt Trời mất khoảng 8 phút 20 giây để tới Trái Đất.",
+        "Phản ứng nhiệt hạch trong lõi biến hydro thành heli ở khoảng 15 triệu °C."
+      ],
+      "exploration": [
+        "Parker Solar Probe đã đi qua cách bề mặt Mặt Trời khoảng 6,1 triệu km vào ngày 24 tháng 12 năm 2024 — gần nhất mà một tàu vũ trụ từng đạt được.",
+        "Đài quan sát Động lực học Mặt Trời của NASA đã theo dõi Mặt Trời gần như liên tục từ năm 2010.",
+        "Đài quan sát SOHO của ESA–NASA, phóng năm 1995, cũng đã phát hiện hàng nghìn sao chổi."
+      ]
+    },
+    "mercury": {
+      "name": "Sao Thủy",
+      "tagline": "Hành tinh nhỏ nhất và gần Mặt Trời nhất",
+      "description": "Sao Thủy là hành tinh nhỏ nhất trong Hệ Mặt Trời và gần Mặt Trời nhất. Nó chỉ lớn hơn Mặt Trăng của Trái Đất một chút và quay quanh Mặt Trời mỗi 88 ngày Trái Đất — nhanh hơn bất kỳ hành tinh nào khác.",
+      "composition": "Một hành tinh đá với lõi kim loại rất lớn chiếm khoảng 85% bán kính, bao quanh bởi lớp manti và vỏ đá mỏng.",
+      "atmosphere": "Thay vì khí quyển thực sự, Sao Thủy có một quyển ngoài mỏng gồm các nguyên tử như oxy, natri, hydro, heli và kali, bị gió Mặt Trời và các vụ va chạm của vi thiên thạch bứt ra khỏi bề mặt.",
+      "surface": "Chi chít hố va chạm như Mặt Trăng, với những vách đá dài (lobate scarps) hình thành khi hành tinh nguội đi và co lại. Nhiệt độ dao động từ khoảng 430 °C ban ngày xuống −180 °C ban đêm.",
+      "facts": [
+        "Dù gần Mặt Trời nhất, Sao Thủy không phải hành tinh nóng nhất — Sao Kim mới là hành tinh đó.",
+        "Một ngày Mặt Trời trên Sao Thủy, từ lần mọc này đến lần mọc kế tiếp, kéo dài khoảng 176 ngày Trái Đất.",
+        "Những hố va chạm luôn trong bóng tối gần các cực của Sao Thủy có thể chứa băng nước."
+      ],
+      "exploration": [
+        "Mariner 10 đã bay qua Sao Thủy ba lần vào năm 1974 và 1975.",
+        "MESSENGER trở thành tàu vũ trụ đầu tiên quay quanh Sao Thủy, từ năm 2011 đến 2015.",
+        "Sứ mệnh BepiColombo của ESA–JAXA được phóng năm 2018 để nghiên cứu Sao Thủy từ quỹ đạo."
+      ]
+    },
+    "venus": {
+      "name": "Sao Kim",
+      "tagline": "Người em song sinh nóng bỏng của Trái Đất",
+      "description": "Sao Kim là hành tinh thứ hai tính từ Mặt Trời và có kích thước tương tự Trái Đất, nhưng khí quyển carbon dioxide dày của nó giữ nhiệt trong hiệu ứng nhà kính chạy trốn, khiến nó trở thành hành tinh nóng nhất Hệ Mặt Trời.",
+      "composition": "Một hành tinh đá được cho là có lõi sắt, lớp manti đá và vỏ, với cấu trúc tổng thể tương tự Trái Đất.",
+      "atmosphere": "Khoảng 96,5% là carbon dioxide, với các đám mây axit sulfuric. Áp suất bề mặt gấp khoảng 90 lần trên Trái Đất — tương đương việc ở sâu 900 mét dưới đại dương.",
+      "surface": "Những đồng bằng núi lửa rộng lớn, các vùng cao nguyên và hàng nghìn ngọn núi lửa, ở nhiệt độ trung bình khoảng 464 °C — đủ nóng để làm chảy chì.",
+      "facts": [
+        "Sao Kim tự quay ngược (nghịch hành) so với hầu hết các hành tinh, nên Mặt Trời mọc ở hướng tây.",
+        "Một ngày thiên văn trên Sao Kim (243 ngày Trái Đất) dài hơn một năm của nó (225 ngày Trái Đất).",
+        "Sau Mặt Trăng, Sao Kim là vật thể tự nhiên sáng nhất trên bầu trời đêm của Trái Đất."
+      ],
+      "exploration": [
+        "Mariner 2 thực hiện chuyến bay ngang qua thành công đầu tiên tới một hành tinh khác khi bay qua Sao Kim năm 1962.",
+        "Venera 7 của Liên Xô thực hiện lần hạ cánh mềm đầu tiên trên một hành tinh khác năm 1970; Venera 9 gửi về những bức ảnh đầu tiên từ bề mặt năm 1975.",
+        "Tàu Magellan của NASA đã lập bản đồ khoảng 98% bề mặt bằng radar trong giai đoạn 1990–1994."
+      ]
+    },
+    "earth": {
+      "name": "Trái Đất",
+      "tagline": "Ngôi nhà của chúng ta — thế giới duy nhất được biết là có sự sống",
+      "description": "Trái Đất là hành tinh thứ ba tính từ Mặt Trời và là nơi duy nhất được biết có sự sống. Khoảng 71% bề mặt của nó được nước bao phủ, và khí quyển cùng từ trường bảo vệ sự sống khỏi bức xạ có hại.",
+      "composition": "Một hành tinh đá với lõi trong rắn bằng sắt–niken, lõi ngoài lỏng, lớp manti đá và lớp vỏ mỏng bị chia thành các mảng kiến tạo đang chuyển động.",
+      "atmosphere": "Khoảng 78% nitơ và 21% oxy, cùng argon, carbon dioxide và hơi nước. Nó điều hòa khí hậu và đốt cháy phần lớn các thiên thạch nhỏ trước khi chúng chạm đất.",
+      "surface": "Đại dương, lục địa và băng ở vùng cực. Kiến tạo mảng liên tục định hình lại bề mặt thông qua núi lửa, động đất và quá trình tạo núi.",
+      "facts": [
+        "Trái Đất là hành tinh có khối lượng riêng lớn nhất trong Hệ Mặt Trời.",
+        "Sự tự quay của Trái Đất đang chậm dần, nên trong quá khứ xa xôi một ngày ngắn hơn.",
+        "Trái Đất là hành tinh duy nhất trong Hệ Mặt Trời không được đặt theo tên một vị thần Hy Lạp hay La Mã."
+      ],
+      "exploration": [
+        "Các đội vệ tinh giám sát khí hậu, đại dương, băng và đất liền của Trái Đất từ quỹ đạo.",
+        "Trạm Vũ trụ Quốc tế liên tục có phi hành đoàn kể từ tháng 11 năm 2000.",
+        "Bức ảnh “Earthrise” của Apollo 8 năm 1968 cho thấy Trái Đất mọc lên phía trên đường chân trời Mặt Trăng."
+      ]
+    },
+    "mars": {
+      "name": "Sao Hỏa",
+      "tagline": "Hành tinh Đỏ lạnh lẽo, đầy bụi",
+      "description": "Sao Hỏa là hành tinh thứ tư tính từ Mặt Trời — một thế giới sa mạc lạnh giá có lớp bụi oxit sắt tạo nên màu đỏ. Những thung lũng sông và lòng hồ cổ cho thấy nước lỏng từng chảy trên bề mặt của nó.",
+      "composition": "Một hành tinh đá với lõi đặc gồm sắt, niken và lưu huỳnh, lớp manti đá và lớp vỏ giàu sắt, magiê, nhôm, canxi và kali.",
+      "atmosphere": "Rất loãng — áp suất bề mặt chưa đến 1% so với Trái Đất — và khoảng 95% là carbon dioxide, cùng nitơ và argon. Các cơn bão bụi có thể lan ra bao phủ toàn bộ hành tinh trong nhiều tháng.",
+      "surface": "Là nơi có Olympus Mons, ngọn núi lửa lớn nhất Hệ Mặt Trời, và Valles Marineris, hệ thống hẻm vực dài khoảng 4.000 km. Các chỏm băng cực gồm băng nước và carbon dioxide đóng băng lớn lên rồi thu nhỏ theo mùa.",
+      "facts": [
+        "Olympus Mons cao gấp khoảng ba lần đỉnh Everest.",
+        "Sao Hỏa có hai vệ tinh nhỏ, Phobos và Deimos, có thể là các tiểu hành tinh bị bắt giữ.",
+        "Một ngày trên Sao Hỏa dài khoảng 24,6 giờ, rất gần với một ngày trên Trái Đất."
+      ],
+      "exploration": [
+        "Mariner 4 gửi về những bức ảnh cận cảnh đầu tiên của Sao Hỏa năm 1965.",
+        "Viking 1 và Viking 2 hạ cánh năm 1976 và mang theo các thí nghiệm tìm kiếm dấu hiệu sự sống.",
+        "Các xe tự hành gồm Sojourner, Spirit, Opportunity, Curiosity, Perseverance và Zhurong của Trung Quốc đã khám phá bề mặt."
+      ]
+    },
+    "jupiter": {
+      "name": "Sao Mộc",
+      "tagline": "Gã khổng lồ của Hệ Mặt Trời",
+      "description": "Sao Mộc là hành tinh thứ năm tính từ Mặt Trời và lớn nhất Hệ Mặt Trời — có khối lượng hơn gấp đôi tổng khối lượng của tất cả các hành tinh khác. Những dải màu sặc sỡ của nó là các đám mây amoniac và nước trôi trong bầu khí quyển hydro và heli.",
+      "composition": "Chủ yếu là hydro và heli. Sâu bên trong, hydro bị nén thành trạng thái kim loại lỏng tạo ra một từ trường khổng lồ, và lõi có thể là hỗn hợp đặc, khuếch tán của các nguyên tố nặng hơn.",
+      "atmosphere": "Hydro và heli với các đám mây amoniac, amoni hydrosulfua và nước, sắp xếp thành các đới sáng và đai tối, được dẫn động bởi những cơn gió hàng trăm kilômét mỗi giờ.",
+      "surface": "Sao Mộc không có bề mặt rắn. Vết Đỏ Lớn là một cơn bão khổng lồ rộng hơn Trái Đất, đã được quan sát hơn 150 năm.",
+      "facts": [
+        "Sao Mộc có ngày ngắn nhất trong các hành tinh — khoảng 9,9 giờ.",
+        "Sao Mộc có các vành đai mờ, chủ yếu cấu tạo từ bụi.",
+        "Vệ tinh Ganymede của nó là vệ tinh lớn nhất Hệ Mặt Trời và lớn hơn cả hành tinh Sao Thủy."
+      ],
+      "exploration": [
+        "Pioneer 10 thực hiện chuyến bay ngang qua Sao Mộc đầu tiên năm 1973.",
+        "Galileo quay quanh Sao Mộc từ năm 1995 đến 2003 và thả một tàu thăm dò vào khí quyển của nó.",
+        "Juno đã quay quanh Sao Mộc từ năm 2016, nghiên cứu cấu trúc bên trong, từ trường và các cực của hành tinh."
+      ]
+    },
+    "saturn": {
+      "name": "Sao Thổ",
+      "tagline": "Viên ngọc của Hệ Mặt Trời",
+      "description": "Sao Thổ là hành tinh thứ sáu tính từ Mặt Trời và lớn thứ hai. Đây là một hành tinh khí khổng lồ cấu tạo chủ yếu từ hydro và heli, nổi tiếng với hệ vành đai băng ngoạn mục.",
+      "composition": "Chủ yếu là hydro và heli, với lõi đặc gồm đá và băng được bao quanh bởi các lớp hydro kim loại và hydro phân tử.",
+      "atmosphere": "Hydro và heli với các đám mây băng amoniac. Gió ở tầng khí quyển trên đạt khoảng 1.800 km/h, và một dòng xiết hình lục giác tồn tại lâu dài bao quanh cực bắc.",
+      "surface": "Sao Thổ không có bề mặt rắn. Các vành đai chính của nó trải ra tới khoảng 282.000 km từ hành tinh, nhưng thường chỉ dày khoảng 10 mét.",
+      "facts": [
+        "Khối lượng riêng trung bình của Sao Thổ thấp hơn nước.",
+        "Các vành đai được tạo nên từ vô số mảnh băng và đá, từ những hạt nhỏ xíu đến các khối lớn như núi.",
+        "Sao Thổ có nhiều vệ tinh đã biết hơn bất kỳ hành tinh nào khác."
+      ],
+      "exploration": [
+        "Pioneer 11 (1979), Voyager 1 (1980) và Voyager 2 (1981) thực hiện các chuyến bay ngang qua Sao Thổ đầu tiên.",
+        "Cassini quay quanh Sao Thổ từ năm 2004 đến 2017, và tàu thăm dò Huygens của nó đã hạ cánh xuống Titan năm 2005.",
+        "Trực thăng Dragonfly của NASA được lên kế hoạch bay qua khí quyển Titan và khám phá bề mặt của nó."
+      ]
+    },
+    "uranus": {
+      "name": "Sao Thiên Vương",
+      "tagline": "Hành tinh băng khổng lồ nghiêng ngả",
+      "description": "Sao Thiên Vương là hành tinh thứ bảy tính từ Mặt Trời. Nó nghiêng khoảng 98 độ, nên về cơ bản lăn quanh Mặt Trời theo kiểu nằm nghiêng, tạo ra các mùa cực đoan, mỗi mùa kéo dài khoảng 21 năm.",
+      "composition": "Một hành tinh băng khổng lồ: phần lớn khối lượng là chất lưu nóng, đặc của các vật liệu “băng” — nước, methane và amoniac — nằm trên một lõi đá nhỏ.",
+      "atmosphere": "Hydro và heli với một lượng nhỏ methane, hấp thụ ánh sáng đỏ và tạo cho Sao Thiên Vương màu xanh lục lam. Nhiệt độ thấp tới khoảng −224 °C đã được đo, thuộc hàng lạnh nhất trong các hành tinh.",
+      "surface": "Sao Thiên Vương không có bề mặt rắn. Nó có 13 vành đai mờ đã biết và một từ trường nghiêng khoảng 59 độ so với trục quay.",
+      "facts": [
+        "Sao Thiên Vương là hành tinh đầu tiên được phát hiện bằng kính thiên văn, bởi William Herschel năm 1781.",
+        "Giống Sao Kim, Sao Thiên Vương tự quay từ đông sang tây.",
+        "Các vệ tinh của nó được đặt theo tên nhân vật trong tác phẩm của William Shakespeare và Alexander Pope."
+      ],
+      "exploration": [
+        "Voyager 2 là tàu vũ trụ duy nhất từng ghé thăm Sao Thiên Vương, bay ngang qua vào tháng 1 năm 1986.",
+        "Kính viễn vọng không gian Hubble và James Webb tiếp tục quan sát các vành đai, bão và vệ tinh của nó."
+      ]
+    },
+    "neptune": {
+      "name": "Sao Hải Vương",
+      "tagline": "Thế giới xanh xa xôi đầy gió",
+      "description": "Sao Hải Vương là hành tinh thứ tám và xa Mặt Trời nhất. Hành tinh băng khổng lồ tối tăm, lạnh giá này bị quất bởi những cơn gió siêu thanh, và nó là hành tinh đầu tiên được xác định vị trí nhờ dự đoán toán học thay vì quan sát.",
+      "composition": "Một hành tinh băng khổng lồ với chất lưu nóng, đặc gồm nước, methane và amoniac bao quanh một lõi đá cỡ Trái Đất.",
+      "atmosphere": "Hydro, heli và methane. Gió có thể vượt 2.000 km/h — nhanh nhất từng đo được trên bất kỳ hành tinh nào trong Hệ Mặt Trời.",
+      "surface": "Sao Hải Vương không có bề mặt rắn. Năm 1989, Voyager 2 quan sát Vết Tối Lớn, một cơn bão rộng cỡ Trái Đất, đã biến mất khi Hubble quan sát vào năm 1994.",
+      "facts": [
+        "Sao Hải Vương lần đầu được quan sát năm 1846 bởi Johann Galle, dựa trên các dự đoán của Urbain Le Verrier.",
+        "Một năm trên Sao Hải Vương kéo dài khoảng 165 năm Trái Đất.",
+        "Vệ tinh lớn nhất của nó, Triton, quay ngược chiều và có lẽ là một thiên thể Vành đai Kuiper bị bắt giữ."
+      ],
+      "exploration": [
+        "Voyager 2 là tàu vũ trụ duy nhất từng ghé thăm Sao Hải Vương, bay ngang qua vào tháng 8 năm 1989.",
+        "Năm 2022, Kính viễn vọng Không gian James Webb đã chụp được hình ảnh rõ nhất về các vành đai của Sao Hải Vương trong hơn 30 năm."
+      ]
+    }
+  },
+  "moons": {
+    "moon": {
+      "name": "Mặt Trăng",
+      "description": "Vệ tinh tự nhiên duy nhất của Trái Đất, có lẽ hình thành từ mảnh vỡ sau khi một thiên thể cỡ Sao Hỏa va chạm với Trái Đất non trẻ."
+    },
+    "phobos": {
+      "name": "Phobos",
+      "description": "Vệ tinh lớn hơn trong hai vệ tinh của Sao Hỏa. Nó đang từ từ xoắn vào trong và dự kiến sẽ đâm vào Sao Hỏa hoặc vỡ vụn sau khoảng 50 triệu năm nữa."
+    },
+    "deimos": {
+      "name": "Deimos",
+      "description": "Vệ tinh ngoài, nhỏ hơn của Sao Hỏa — một thiên thể gồ ghề, đầy hố va chạm chỉ rộng khoảng 12 km."
+    },
+    "io": {
+      "name": "Io",
+      "description": "Thế giới có hoạt động núi lửa mạnh nhất Hệ Mặt Trời, với hàng trăm ngọn núi lửa."
+    },
+    "europa": {
+      "name": "Europa",
+      "description": "Một vệ tinh băng với đại dương nước mặn toàn cầu bên dưới lớp vỏ — mục tiêu hàng đầu trong cuộc tìm kiếm sự sống ngoài Trái Đất."
+    },
+    "ganymede": {
+      "name": "Ganymede",
+      "description": "Vệ tinh lớn nhất Hệ Mặt Trời và là vệ tinh duy nhất được biết tự tạo ra từ trường."
+    },
+    "callisto": {
+      "name": "Callisto",
+      "description": "Một trong những thiên thể có nhiều hố va chạm nhất Hệ Mặt Trời, với bề mặt băng cổ xưa."
+    },
+    "titan": {
+      "name": "Titan",
+      "description": "Vệ tinh lớn nhất của Sao Thổ có khí quyển nitơ dày cùng các hồ và biển methane và ethane lỏng."
+    },
+    "enceladus": {
+      "name": "Enceladus",
+      "description": "Một vệ tinh băng nhỏ phun các cột nước từ đại dương dưới bề mặt qua những khe nứt gần cực nam."
+    },
+    "mimas": {
+      "name": "Mimas",
+      "description": "Một vệ tinh nhỏ bị chi phối bởi hố va chạm Herschel, có chiều rộng bằng khoảng một phần ba chính Mimas."
+    },
+    "rhea": {
+      "name": "Rhea",
+      "description": "Vệ tinh lớn thứ hai của Sao Thổ, một thế giới lạnh lẽo, không có khí quyển gồm băng và đá."
+    },
+    "titania": {
+      "name": "Titania",
+      "description": "Vệ tinh lớn nhất của Sao Thiên Vương, bị cắt ngang bởi những thung lũng đứt gãy khổng lồ."
+    },
+    "oberon": {
+      "name": "Oberon",
+      "description": "Vệ tinh ngoài cùng trong các vệ tinh lớn của Sao Thiên Vương, với bề mặt cổ xưa và đầy hố va chạm."
+    },
+    "miranda": {
+      "name": "Miranda",
+      "description": "Một vệ tinh nhỏ có một trong những địa hình kỳ lạ nhất Hệ Mặt Trời, gồm cả những vách đá cao khoảng 20 km."
+    },
+    "triton": {
+      "name": "Triton",
+      "description": "Vệ tinh lớn nhất của Sao Hải Vương quay ngược chiều và có các cột khí giống mạch nước phun bùng ra từ bề mặt nitơ đóng băng."
+    },
+    "proteus": {
+      "name": "Proteus",
+      "description": "Một trong những vệ tinh có hình dạng không đều lớn nhất Hệ Mặt Trời, được Voyager 2 phát hiện năm 1989."
+    }
+  }
+}

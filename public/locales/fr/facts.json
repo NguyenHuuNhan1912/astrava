@@ -1,0 +1,33 @@
+{
+  "eyebrow": "Faits d’astronomie",
+  "title": "Le saviez-vous ?",
+  "another": "Un autre fait",
+  "source": "Source : {{source}}",
+  "position": "Fait {{index}} sur {{total}}",
+  "items": {
+    "venusDay": "Un jour sur Vénus est plus long que son année : il lui faut environ 243 jours terrestres pour tourner une fois sur elle-même, mais seulement environ 225 jours terrestres pour faire le tour du Soleil.",
+    "sunMass": "Le Soleil contient environ 99,8 % de toute la masse du système solaire.",
+    "sunlightTravel": "La lumière du Soleil met environ 8 minutes et 20 secondes pour parvenir jusqu’à la Terre.",
+    "olympusMons": "Olympus Mons, sur Mars, est le plus grand volcan du système solaire — environ trois fois plus haut que le mont Everest.",
+    "greatRedSpot": "La Grande Tache rouge de Jupiter est une tempête plus large que la Terre, observée depuis plus de 150 ans.",
+    "saturnDensity": "Saturne est la seule planète dont la densité moyenne est inférieure à celle de l’eau.",
+    "uranusTilt": "Uranus est inclinée d’environ 98 degrés : elle tourne donc autour du Soleil en roulant sur le côté.",
+    "neptuneWinds": "Neptune connaît les vents les plus rapides mesurés dans le système solaire, à plus de 2 000 km/h.",
+    "moonDrift": "La Lune s’éloigne de la Terre d’environ 3,8 centimètres par an.",
+    "venusHottest": "Vénus, et non Mercure, est la planète la plus chaude, avec une température moyenne de surface d’environ 464 °C.",
+    "lightYear": "Une année-lumière — la distance parcourue par la lumière en un an — équivaut à environ 9 460 milliards de kilomètres.",
+    "proxima": "L’étoile la plus proche du Soleil, Proxima du Centaure, se trouve à environ 4,24 années-lumière.",
+    "milkyWayStars": "La Voie lactée compterait de 100 à 400 milliards d’étoiles.",
+    "universeAge": "L’univers a environ 13,8 milliards d’années.",
+    "voyagerDistance": "Voyager 1, lancée en 1977, est l’objet fabriqué par l’humanité le plus éloigné et voyage dans l’espace interstellaire.",
+    "neutronStar": "Un morceau de matière d’étoile à neutrons de la taille d’un morceau de sucre pèserait environ un milliard de tonnes sur Terre.",
+    "footprints": "Les traces de pas laissées par les astronautes d’Apollo pourraient durer des millions d’années, car la Lune n’a ni vent ni eau pour les éroder.",
+    "issSpeed": "La Station spatiale internationale se déplace à environ 28 000 km/h et fait le tour de la Terre en 90 minutes environ.",
+    "exoplanetCount": "Les astronomes ont confirmé plus de 6 000 planètes en orbite autour d’autres étoiles.",
+    "firstBlackHoleImage": "La première image d’un trou noir — M87*, dans la galaxie Messier 87 — a été publiée par l’Event Horizon Telescope en avril 2019.",
+    "earthName": "La Terre est la seule planète du système solaire qui ne porte pas le nom d’une divinité grecque ou romaine.",
+    "retrogradeRotation": "Vénus et Uranus tournent dans le sens inverse de la plupart des autres planètes.",
+    "jupiterMass": "Jupiter est plus de deux fois plus massive que toutes les autres planètes du système solaire réunies.",
+    "plutoSize": "Pluton est plus petite que la Lune : environ 2 377 km de diamètre, contre 3 475 km pour la Lune."
+  }
+}

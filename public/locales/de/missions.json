@@ -1,0 +1,274 @@
+{
+  "page": {
+    "eyebrow": "Die Menschheit im All",
+    "title": "Weltraummissionen",
+    "intro": "Wegweisende Missionen, die unser Verständnis des Kosmos geprägt haben. Diese Informationen werden lokal kuratiert – die Status beziehen sich auf das angezeigte Datum und sind keine Live-Telemetrie."
+  },
+  "filters": {
+    "status": "Status",
+    "agency": "Agentur",
+    "all": "Alle",
+    "allAgencies": "Alle Agenturen",
+    "results": "{{count}} Missionen",
+    "empty": "Keine Mission entspricht diesen Filtern."
+  },
+  "status": {
+    "active": "Aktiv",
+    "completed": "Abgeschlossen"
+  },
+  "fields": {
+    "agency": "Agentur",
+    "launchDate": "Startdatum",
+    "destination": "Ziel",
+    "status": "Status",
+    "statusAsOf": "Status am {{date}}",
+    "objectives": "Missionsziele",
+    "highlights": "Meilensteine",
+    "launchedAgo": "Gestartet {{time}}",
+    "ended": "Beendet am {{date}}"
+  },
+  "exploreDestination": "Ziel erkunden",
+  "destinations": {
+    "earthOrbit": "Erdumlaufbahn",
+    "moon": "Mond",
+    "mars": "Mars",
+    "jupiter": "Jupiter",
+    "saturn": "Saturn",
+    "sun": "Sonne",
+    "outerPlanets": "Äußere Planeten & interstellarer Raum",
+    "plutoKuiperBelt": "Pluto & der Kuipergürtel",
+    "sunEarthL2": "Sonne-Erde-Lagrange-Punkt L2"
+  },
+  "agencies": {
+    "nasa": {
+      "short": "NASA",
+      "name": "National Aeronautics and Space Administration (USA)"
+    },
+    "esa": {
+      "short": "ESA",
+      "name": "Europäische Weltraumorganisation"
+    },
+    "csa": {
+      "short": "CSA",
+      "name": "Kanadische Weltraumagentur"
+    },
+    "asi": {
+      "short": "ASI",
+      "name": "Italienische Weltraumagentur"
+    },
+    "jaxa": {
+      "short": "JAXA",
+      "name": "Japanische Luft- und Raumfahrtbehörde"
+    },
+    "isro": {
+      "short": "ISRO",
+      "name": "Indische Weltraumforschungsorganisation"
+    },
+    "ussr": {
+      "short": "UdSSR",
+      "name": "Sowjetisches Raumfahrtprogramm"
+    }
+  },
+  "notes": {
+    "artemis": "Stand {{date}} wurde Artemis II – ein bemannter Flug um den Mond – für den Start im Jahr 2026 vorbereitet."
+  },
+  "items": {
+    "sputnik1": {
+      "name": "Sputnik 1",
+      "summary": "Der erste künstliche Satellit. Seine einfachen Funksignale markierten den Beginn des Raumfahrtzeitalters.",
+      "objectives": [
+        "Zeigen, dass ein künstlicher Satellit in eine Erdumlaufbahn gebracht werden kann",
+        "Funksignale senden, die vom Boden aus verfolgt werden konnten",
+        "Die Dichte der oberen Atmosphäre anhand des Bahnzerfalls des Satelliten untersuchen"
+      ],
+      "highlights": [
+        "Am 4. Oktober 1957 vom Kosmodrom Baikonur gestartet",
+        "Sendete etwa drei Wochen lang Funksignale, bis seine Batterien erschöpft waren",
+        "Verglühte im Januar 1958 beim Wiedereintritt in die Atmosphäre"
+      ]
+    },
+    "vostok1": {
+      "name": "Wostok 1",
+      "summary": "Der erste bemannte Raumflug: Kosmonaut Juri Gagarin umrundete die Erde einmal.",
+      "objectives": [
+        "Einen Menschen in die Umlaufbahn bringen und sicher zurückholen",
+        "Untersuchen, wie der menschliche Körper auf Start, Schwerelosigkeit und Wiedereintritt reagiert"
+      ],
+      "highlights": [
+        "Am 12. April 1961 gestartet",
+        "Absolvierte eine einzige Erdumrundung in etwa 108 Minuten",
+        "Gagarin katapultierte sich aus der Kapsel und landete planmäßig am Fallschirm"
+      ]
+    },
+    "apollo11": {
+      "name": "Apollo 11",
+      "summary": "Die erste bemannte Mondlandung. Neil Armstrong und Buzz Aldrin gingen auf der Oberfläche, während Michael Collins im Orbit blieb.",
+      "objectives": [
+        "Astronauten auf dem Mond landen lassen und sicher zur Erde zurückbringen",
+        "Proben von Mondgestein und -boden sammeln",
+        "Wissenschaftliche Experimente auf der Oberfläche aufbauen"
+      ],
+      "highlights": [
+        "Die Mondfähre Eagle landete am 20. Juli 1969 im Meer der Ruhe",
+        "Die Crew brachte etwa 21,5 kg Mondproben mit",
+        "Wasserte am 24. Juli 1969 im Pazifik"
+      ]
+    },
+    "voyager1": {
+      "name": "Voyager 1",
+      "summary": "Gestartet, um Jupiter und Saturn zu erforschen, erreichte Voyager 1 als erste Raumsonde den interstellaren Raum und ist das am weitesten entfernte von Menschen gebaute Objekt.",
+      "objectives": [
+        "Jupiter, Saturn und ihre Monde aus der Nähe untersuchen",
+        "Die äußere Heliosphäre und ihre Grenze zum interstellaren Raum erkunden"
+      ],
+      "highlights": [
+        "Flog 1979 an Jupiter und 1980 an Saturn vorbei",
+        "Nahm 1990 das Bild „Pale Blue Dot“ der Erde auf",
+        "Trat am 25. August 2012 in den interstellaren Raum ein"
+      ]
+    },
+    "voyager2": {
+      "name": "Voyager 2",
+      "summary": "Die einzige Raumsonde, die alle vier Riesenplaneten besucht hat – Jupiter, Saturn, Uranus und Neptun.",
+      "objectives": [
+        "Eine „Grand Tour“ durch die äußeren Planeten absolvieren",
+        "Ihre Atmosphären, Ringe, Magnetfelder und Monde untersuchen",
+        "Die Bedingungen am Rand der Heliosphäre messen"
+      ],
+      "highlights": [
+        "Passierte Jupiter (1979), Saturn (1981), Uranus (1986) und Neptun (1989)",
+        "Ist bis heute die einzige Raumsonde, die Uranus und Neptun besucht hat",
+        "Trat am 5. November 2018 in den interstellaren Raum ein"
+      ]
+    },
+    "hubble": {
+      "name": "Hubble-Weltraumteleskop",
+      "summary": "Ein Weltraumteleskop in niedriger Erdumlaufbahn, das die Astronomie mit seinen Beobachtungen im ultravioletten, sichtbaren und nahinfraroten Licht revolutioniert hat.",
+      "objectives": [
+        "Das Universum jenseits der Störungen durch die Erdatmosphäre beobachten",
+        "Die Expansionsrate des Universums messen",
+        "Untersuchen, wie Galaxien, Sterne und Planeten entstehen und sich entwickeln"
+      ],
+      "highlights": [
+        "Im April 1990 vom Space Shuttle Discovery ausgesetzt",
+        "Zwischen 1993 und 2009 bei fünf Wartungsmissionen von Astronauten repariert und aufgerüstet",
+        "Trug dazu bei, die beschleunigte Expansion des Universums aufzudecken"
+      ]
+    },
+    "cassini": {
+      "name": "Cassini–Huygens",
+      "summary": "Eine gemeinsame Mission von NASA, ESA und der Italienischen Weltraumagentur, die Saturn 13 Jahre lang umkreiste und eine Sonde auf dem Titan landete.",
+      "objectives": [
+        "Saturns Atmosphäre, Ringe und Magnetosphäre untersuchen",
+        "Saturns Monde erforschen, vor allem Titan und Enceladus",
+        "Die Sonde Huygens auf dem Titan landen"
+      ],
+      "highlights": [
+        "Trat 2004 in die Umlaufbahn um Saturn ein",
+        "Huygens landete am 14. Januar 2005 auf dem Titan – die am weitesten entfernte Landung aller Zeiten",
+        "Entdeckte Wasserfontänen, die aus dem Enceladus ausbrechen",
+        "Beendete die Mission am 15. September 2017 mit dem Eintauchen in Saturns Atmosphäre"
+      ]
+    },
+    "newHorizons": {
+      "name": "New Horizons",
+      "summary": "Die erste Mission zu Pluto. Später passierte sie Arrokoth im Kuipergürtel, das am weitesten entfernte jemals aus der Nähe erkundete Objekt.",
+      "objectives": [
+        "Die Oberflächen kartieren und die Geologie von Pluto und seinem Mond Charon untersuchen",
+        "Plutos Atmosphäre untersuchen",
+        "Objekte im Kuipergürtel erkunden"
+      ],
+      "highlights": [
+        "Passierte Pluto am 14. Juli 2015",
+        "Entdeckte die Sputnik Planitia, eine riesige herzförmige Ebene aus Stickstoffeis",
+        "Passierte Arrokoth am 1. Januar 2019"
+      ]
+    },
+    "juno": {
+      "name": "Juno",
+      "summary": "Eine solarbetriebene Raumsonde in polarer Umlaufbahn um Jupiter, die unter die Wolken des Planeten blickt.",
+      "objectives": [
+        "Ursprung und Entwicklung des Jupiter verstehen",
+        "Sein Schwere- und Magnetfeld kartieren",
+        "Wasser und Ammoniak tief in seiner Atmosphäre messen",
+        "Seine Polarlichter untersuchen"
+      ],
+      "highlights": [
+        "Erreichte Jupiter im Juli 2016",
+        "Die erste Raumsonde, die Jupiter aus einer polaren Umlaufbahn erforscht",
+        "Führte während ihrer verlängerten Mission nahe Vorbeiflüge an den Monden Ganymed, Europa und Io durch"
+      ]
+    },
+    "perseverance": {
+      "name": "Mars-Rover Perseverance",
+      "summary": "Ein autogroßer Rover, der den Jezero-Krater, ein urzeitliches Seebett, erkundet, nach Spuren vergangenen mikrobiellen Lebens sucht und Proben sammelt.",
+      "objectives": [
+        "Nach Anzeichen für uraltes mikrobielles Leben suchen",
+        "Klima und Geologie des Mars charakterisieren",
+        "Gesteins- und Bodenproben sammeln und versiegeln, damit sie möglicherweise zur Erde zurückgebracht werden können",
+        "Technologien für die künftige bemannte Erkundung testen"
+      ],
+      "highlights": [
+        "Landete am 18. Februar 2021 im Jezero-Krater",
+        "Hatte den Hubschrauber Ingenuity an Bord, der den ersten kontrollierten Motorflug auf einem anderen Planeten absolvierte",
+        "Sein Experiment MOXIE erzeugte Sauerstoff aus der Marsatmosphäre"
+      ]
+    },
+    "jwst": {
+      "name": "James-Webb-Weltraumteleskop",
+      "summary": "Das größte und leistungsstärkste Weltraumteleskop, das je gestartet wurde. Es beobachtet das Universum im Infrarotlicht aus etwa 1,5 Millionen km Entfernung von der Erde.",
+      "objectives": [
+        "Die ersten Galaxien beobachten, die nach dem Urknall entstanden sind",
+        "Untersuchen, wie Sterne und Planetensysteme entstehen",
+        "Die Atmosphären von Exoplaneten analysieren"
+      ],
+      "highlights": [
+        "Am 25. Dezember 2021 mit einer Ariane-5-Rakete gestartet",
+        "Sein Hauptspiegel mit 6,5 Metern Durchmesser besteht aus 18 goldbeschichteten Segmenten",
+        "Veröffentlichte seine ersten Vollfarbbilder am 12. Juli 2022"
+      ]
+    },
+    "artemis": {
+      "name": "Artemis-Programm",
+      "summary": "Das Programm der NASA, mit internationalen Partnern Menschen zum Mond zurückzubringen und dort als Schritt in Richtung Mars eine dauerhafte Präsenz aufzubauen.",
+      "objectives": [
+        "Astronauten in der Nähe des lunaren Südpols landen lassen",
+        "Gemeinsam mit Partnern eine nachhaltige Mondforschung aufbauen",
+        "Künftige bemannte Missionen zum Mars vorbereiten"
+      ],
+      "highlights": [
+        "Artemis I schickte vom 16. November bis 11. Dezember 2022 die unbemannte Orion-Raumkapsel um den Mond",
+        "Artemis II soll vier Astronauten um den Mond schicken",
+        "Zu den Partnern gehören ESA, JAXA und die Kanadische Weltraumagentur"
+      ]
+    },
+    "parker": {
+      "name": "Parker Solar Probe",
+      "summary": "Die erste Raumsonde, die durch die äußere Atmosphäre der Sonne, die Korona, geflogen ist.",
+      "objectives": [
+        "Nachverfolgen, wie Energie und Wärme durch die Sonnenkorona strömen",
+        "Herausfinden, was den Sonnenwind beschleunigt",
+        "Energiereiche Sonnenteilchen untersuchen"
+      ],
+      "highlights": [
+        "Am 12. August 2018 gestartet",
+        "Passierte die Sonnenoberfläche am 24. Dezember 2024 in etwa 6,1 Millionen km Abstand",
+        "Das schnellste von Menschen gebaute Objekt mit etwa 690.000 km/h"
+      ]
+    },
+    "chandrayaan3": {
+      "name": "Chandrayaan-3",
+      "summary": "Indiens Mondmission, der die erste weiche Landung in der Nähe des Mondsüdpols gelang.",
+      "objectives": [
+        "Eine sichere, weiche Landung auf dem Mond demonstrieren",
+        "Einen Rover auf der Mondoberfläche betreiben",
+        "Wissenschaftliche Experimente vor Ort durchführen"
+      ],
+      "highlights": [
+        "Am 14. Juli 2023 gestartet",
+        "Der Lander Vikram setzte am 23. August 2023 auf und machte Indien zum vierten Land mit einer weichen Mondlandung",
+        "Der Rover Pragyan bestätigte das Vorhandensein von Schwefel in der Nähe des Mondsüdpols"
+      ]
+    }
+  }
+}

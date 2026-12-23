@@ -1,0 +1,233 @@
+{
+  "page": {
+    "eyebrow": "Más allá de los planetas",
+    "title": "Explorador del universo",
+    "intro": "Desde las estrellas más cercanas hasta los agujeros negros supermasivos, explora los principales tipos de objetos del cosmos. Las cifras proceden de la NASA y de investigaciones revisadas por pares; las distancias astronómicas son aproximadas."
+  },
+  "category": {
+    "objectCount": "{{count}} objetos destacados",
+    "explore": "Explorar",
+    "backToUniverse": "Universo",
+    "featured": "Objetos destacados",
+    "openSolarSystem": "Abrir el sistema solar en 3D",
+    "imageCredit": "Imagen: {{credit}}",
+    "otherCategories": "Sigue explorando"
+  },
+  "stats": {
+    "type": "Tipo",
+    "distance": "Distancia a la Tierra",
+    "distanceFromSun": "Distancia al Sol",
+    "diameter": "Diámetro",
+    "mass": "Masa",
+    "discovered": "Descubrimiento",
+    "spectralType": "Tipo espectral",
+    "stars": "Número estimado de estrellas",
+    "moons": "Lunas conocidas",
+    "orbitalPeriod": "Período orbital",
+    "planets": "Planetas conocidos"
+  },
+  "categories": {
+    "solarSystem": {
+      "name": "Sistema solar",
+      "tagline": "Nuestro Sol y todo lo que está ligado a él",
+      "description": "El sistema solar se formó hace unos 4600 millones de años. Además del Sol y los ocho planetas, contiene planetas enanos, cientos de lunas, millones de asteroides e innumerables cometas que llegan mucho más allá de Neptuno."
+    },
+    "stars": {
+      "name": "Estrellas",
+      "tagline": "Hornos nucleares que iluminan el cosmos",
+      "description": "Las estrellas son enormes esferas de gas caliente que brillan al fusionar elementos ligeros en otros más pesados en sus núcleos. El color de una estrella revela su temperatura superficial, y su masa determina cómo vive y cómo muere."
+    },
+    "galaxies": {
+      "name": "Galaxias",
+      "tagline": "Universos isla de estrellas, gas y materia oscura",
+      "description": "Las galaxias son vastos sistemas de estrellas, gas, polvo y materia oscura unidos por la gravedad. Pueden ser espirales, elípticas o irregulares, y la mayoría de las galaxias grandes albergan un agujero negro supermasivo en su centro."
+    },
+    "nebulae": {
+      "name": "Nebulosas",
+      "tagline": "Nubes donde las estrellas nacen y mueren",
+      "description": "Las nebulosas son nubes de gas y polvo. Algunas son viveros estelares donde se forman nuevas estrellas; otras son los restos luminosos de estrellas moribundas, como las nebulosas planetarias y los remanentes de supernova."
+    },
+    "blackHoles": {
+      "name": "Agujeros negros",
+      "tagline": "Donde la gravedad atrapa incluso la luz",
+      "description": "Un agujero negro es una región donde la materia está tan comprimida que nada, ni siquiera la luz, puede escapar de su gravedad. Los agujeros negros de masa estelar se forman cuando colapsan estrellas masivas, mientras que los supermasivos se sitúan en el centro de las galaxias."
+    },
+    "exoplanets": {
+      "name": "Exoplanetas",
+      "tagline": "Mundos que orbitan otras estrellas",
+      "description": "Los exoplanetas son planetas situados fuera de nuestro sistema solar. Los astrónomos han confirmado más de 6000, desde gigantes gaseosos abrasadores hasta mundos rocosos que orbitan en la zona habitable de su estrella."
+    }
+  },
+  "objects": {
+    "pluto": {
+      "name": "Plutón",
+      "kind": "Planeta enano",
+      "description": "Un planeta enano del cinturón de Kuiper con montañas de hielo de agua y una vasta llanura de hielo de nitrógeno. En 2006 pasó de ser considerado planeta a planeta enano."
+    },
+    "ceres": {
+      "name": "Ceres",
+      "kind": "Planeta enano",
+      "description": "El mayor objeto del cinturón de asteroides entre Marte y Júpiter. La sonda Dawn de la NASA encontró brillantes depósitos de sal en el interior de sus cráteres."
+    },
+    "asteroidBelt": {
+      "name": "Cinturón principal de asteroides",
+      "kind": "Región",
+      "description": "Una región entre Marte y Júpiter que contiene millones de cuerpos rocosos. Su masa total es inferior a la de la Luna de la Tierra."
+    },
+    "kuiperBelt": {
+      "name": "Cinturón de Kuiper",
+      "kind": "Región",
+      "description": "Un vasto anillo de cuerpos helados más allá de Neptuno, hogar de Plutón y otros planetas enanos y origen de muchos cometas de período corto."
+    },
+    "oortCloud": {
+      "name": "Nube de Oort",
+      "kind": "Región teórica",
+      "description": "Una capa teórica de objetos helados que rodea el sistema solar y se cree que es el origen de los cometas de período largo. Nunca se ha observado directamente."
+    },
+    "proximaCentauri": {
+      "name": "Próxima Centauri",
+      "kind": "Enana roja",
+      "description": "La estrella más cercana conocida al Sol. Esta pequeña y fría enana roja alberga al menos un planeta, Próxima b, en su zona habitable."
+    },
+    "alphaCentauriA": {
+      "name": "Alfa Centauri A",
+      "kind": "Estrella de tipo solar",
+      "description": "El miembro más brillante del sistema estelar más cercano al Sol. Es ligeramente más grande y brillante que el Sol y orbita junto con su compañera, Alfa Centauri B."
+    },
+    "sirius": {
+      "name": "Sirio",
+      "kind": "Estrella de la secuencia principal",
+      "description": "La estrella más brillante del cielo nocturno. Sirio A tiene aproximadamente el doble de masa que el Sol y está orbitada por una tenue enana blanca, Sirio B."
+    },
+    "betelgeuse": {
+      "name": "Betelgeuse",
+      "kind": "Supergigante roja",
+      "description": "Una supergigante roja en Orión. Si estuviera en el centro de nuestro sistema solar, se extendería más allá de la órbita de Marte. Se espera que termine su vida como supernova."
+    },
+    "vega": {
+      "name": "Vega",
+      "kind": "Estrella de la secuencia principal",
+      "description": "Una de las estrellas más brillantes del cielo boreal. En 1850 se convirtió en la primera estrella, aparte del Sol, en ser fotografiada."
+    },
+    "polaris": {
+      "name": "Polaris",
+      "kind": "Supergigante amarilla",
+      "description": "La Estrella Polar, situada casi directamente sobre el polo norte de la Tierra. Es una variable cefeida pulsante en un sistema estelar múltiple."
+    },
+    "milkyWay": {
+      "name": "Vía Láctea",
+      "kind": "Galaxia espiral barrada",
+      "description": "Nuestra galaxia, que contiene entre 100 000 y 400 000 millones de estrellas según las estimaciones. El sistema solar se encuentra a unos 26 000 años luz de su centro."
+    },
+    "andromeda": {
+      "name": "Galaxia de Andrómeda (M31)",
+      "kind": "Galaxia espiral",
+      "description": "La galaxia grande más cercana a la Vía Láctea y uno de los objetos más lejanos visibles a simple vista."
+    },
+    "triangulum": {
+      "name": "Galaxia del Triángulo (M33)",
+      "kind": "Galaxia espiral",
+      "description": "El tercer miembro más grande del Grupo Local de galaxias, tras Andrómeda y la Vía Láctea, con numerosas regiones activas de formación estelar."
+    },
+    "lmc": {
+      "name": "Gran Nube de Magallanes",
+      "kind": "Galaxia satélite",
+      "description": "Una galaxia satélite de la Vía Láctea visible desde el hemisferio sur. En 1987 albergó SN 1987A, la supernova más cercana observada desde 1604."
+    },
+    "whirlpool": {
+      "name": "Galaxia del Remolino (M51)",
+      "kind": "Galaxia espiral en interacción",
+      "description": "Una clásica galaxia espiral vista de frente cuyos brazos están moldeados por la interacción gravitatoria con su compañera menor, NGC 5195."
+    },
+    "sombrero": {
+      "name": "Galaxia del Sombrero (M104)",
+      "kind": "Galaxia espiral",
+      "description": "Debe su nombre a su brillante bulbo central y su prominente banda de polvo, que le dan el aspecto de un sombrero de ala ancha."
+    },
+    "orion": {
+      "name": "Nebulosa de Orión (M42)",
+      "kind": "Región de formación estelar",
+      "description": "La región de formación estelar grande más cercana a la Tierra, visible a simple vista como una mancha difusa en la espada de Orión."
+    },
+    "eagle": {
+      "name": "Nebulosa del Águila (M16)",
+      "kind": "Región de formación estelar",
+      "description": "Hogar de los «Pilares de la Creación», imponentes columnas de gas y polvo donde se están formando nuevas estrellas."
+    },
+    "crab": {
+      "name": "Nebulosa del Cangrejo (M1)",
+      "kind": "Remanente de supernova",
+      "description": "Los restos en expansión de una estrella cuya explosión registraron los astrónomos en 1054. En su centro se encuentra una estrella de neutrones que gira muy rápido, un púlsar."
+    },
+    "carina": {
+      "name": "Nebulosa de la Quilla",
+      "kind": "Región de formación estelar",
+      "description": "Una de las nebulosas más grandes y brillantes del cielo, hogar de estrellas masivas como Eta Carinae. La imagen de los «Acantilados Cósmicos» de Webb muestra el borde de una joven región de formación estelar en su interior."
+    },
+    "helix": {
+      "name": "Nebulosa de la Hélice",
+      "kind": "Nebulosa planetaria",
+      "description": "Una de las nebulosas planetarias más cercanas a la Tierra: las capas exteriores incandescentes que expulsa una estrella moribunda similar al Sol."
+    },
+    "ring": {
+      "name": "Nebulosa del Anillo (M57)",
+      "kind": "Nebulosa planetaria",
+      "description": "Una envoltura luminosa de gas expulsada por una estrella moribunda en la constelación de Lira."
+    },
+    "sgrA": {
+      "name": "Sagittarius A*",
+      "kind": "Agujero negro supermasivo",
+      "description": "El agujero negro supermasivo en el centro de la Vía Láctea. El Event Horizon Telescope publicó la primera imagen de su sombra en 2022."
+    },
+    "m87": {
+      "name": "M87*",
+      "kind": "Agujero negro supermasivo",
+      "description": "El primer agujero negro fotografiado, por el Event Horizon Telescope en 2019, en el corazón de la galaxia elíptica gigante Messier 87."
+    },
+    "cygnusX1": {
+      "name": "Cygnus X-1",
+      "kind": "Agujero negro de masa estelar",
+      "description": "Una de las primeras fuentes de rayos X ampliamente aceptadas como agujero negro. Extrae material de una masiva estrella compañera azul."
+    },
+    "gaiaBh1": {
+      "name": "Gaia BH1",
+      "kind": "Agujero negro de masa estelar",
+      "description": "Uno de los agujeros negros conocidos más cercanos a la Tierra, descubierto en 2022 a partir del movimiento de su estrella compañera similar al Sol en datos de la misión Gaia de la ESA."
+    },
+    "gw150914": {
+      "name": "GW150914",
+      "kind": "Fusión de agujeros negros",
+      "description": "Las primeras ondas gravitacionales detectadas, registradas por LIGO el 14 de septiembre de 2015, procedentes de la fusión de dos agujeros negros a unos 1300 millones de años luz."
+    },
+    "peg51b": {
+      "name": "51 Pegasi b",
+      "kind": "Júpiter caliente",
+      "description": "El primer exoplaneta hallado en órbita alrededor de una estrella similar al Sol, descubierto en 1995. Sus descubridores compartieron el Premio Nobel de Física de 2019."
+    },
+    "proximaB": {
+      "name": "Próxima Centauri b",
+      "kind": "Probable planeta rocoso",
+      "description": "Un planeta con una masa al menos similar a la de la Tierra que orbita en la zona habitable de la estrella más cercana al Sol."
+    },
+    "trappist1": {
+      "name": "Sistema TRAPPIST-1",
+      "kind": "Sistema planetario",
+      "description": "Siete planetas del tamaño de la Tierra que orbitan una fría estrella enana roja, varios de ellos en su zona habitable."
+    },
+    "k218b": {
+      "name": "K2-18 b",
+      "kind": "Subneptuno",
+      "description": "Un planeta con unas 8,6 veces la masa de la Tierra en la zona habitable de su estrella. Webb detectó metano y dióxido de carbono en su atmósfera en 2023."
+    },
+    "hd209458b": {
+      "name": "HD 209458 b",
+      "kind": "Júpiter caliente",
+      "description": "El primer exoplaneta observado al pasar frente a su estrella (1999) y el primero con una atmósfera detectada."
+    },
+    "kepler186f": {
+      "name": "Kepler-186f",
+      "kind": "Planeta del tamaño de la Tierra",
+      "description": "El primer planeta del tamaño de la Tierra hallado en la zona habitable de otra estrella, descubierto por la misión Kepler de la NASA en 2014."
+    }
+  }
+}

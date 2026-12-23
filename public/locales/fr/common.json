@@ -1,0 +1,188 @@
+{
+  "brand": {
+    "name": "Space Explorer",
+    "tagline": "Un voyage interactif à travers le système solaire et au-delà"
+  },
+  "nav": {
+    "explore": "Explorer",
+    "solarSystem": "Système solaire",
+    "universe": "Univers",
+    "missions": "Missions",
+    "about": "À propos",
+    "compare": "Comparer",
+    "menu": "Menu",
+    "mainNavigation": "Navigation principale",
+    "skipToContent": "Aller au contenu",
+    "home": "Accueil de Space Explorer"
+  },
+  "actions": {
+    "search": "Rechercher",
+    "close": "Fermer",
+    "explorePlanet": "Explorer la planète",
+    "exploreDetail": "Explorer en détail",
+    "viewIn3d": "Voir en 3D",
+    "back": "Retour",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "resetCamera": "Réinitialiser la caméra",
+    "zoomIn": "Zoom avant",
+    "zoomOut": "Zoom arrière",
+    "resume": "Reprendre les orbites",
+    "pause": "Mettre les orbites en pause",
+    "settings": "Réglages de la scène",
+    "retry": "Réessayer",
+    "learnMore": "En savoir plus",
+    "openMenu": "Ouvrir le menu",
+    "jumpToToday": "Revenir à aujourd’hui",
+    "showShortcuts": "Raccourcis clavier",
+    "goHome": "Retour au système solaire",
+    "clearFilters": "Effacer les filtres",
+    "viewDetails": "Voir les détails",
+    "openSource": "Ouvrir la page source",
+    "deselect": "Désélectionner"
+  },
+  "language": {
+    "label": "Langue",
+    "changed": "Langue changée : {{language}}"
+  },
+  "sound": {
+    "enable": "Activer le son d’ambiance",
+    "disable": "Désactiver le son d’ambiance",
+    "unavailable": "L’audio n’est pas disponible dans ce navigateur",
+    "on": "Son d’ambiance activé",
+    "off": "Son d’ambiance désactivé"
+  },
+  "fullscreen": {
+    "enter": "Passer en plein écran",
+    "exit": "Quitter le plein écran",
+    "unsupported": "Le plein écran n’est pas pris en charge sur cet appareil",
+    "failed": "Impossible de changer de mode plein écran"
+  },
+  "explore": {
+    "modeLabel": "Mode d’exploration",
+    "modeOverview": "Vue d’ensemble du système",
+    "modeFocus": "Suivi de {{name}}",
+    "modeTravel": "En route vers {{name}}",
+    "scaleNotice": "Échelle non respectée",
+    "scaleNoticeDetail": "Les distances et les tailles sont compressées afin que chaque planète reste visible. Les positions sont calculées à partir des éléments orbitaux réels pour la date simulée.",
+    "simulatedDate": "Date simulée",
+    "speedValue": "{{value}} jours/s",
+    "paused": "En pause",
+    "hint": "Glisser pour tourner · Molette pour zoomer · Clic droit + glisser pour déplacer · Cliquer sur une planète",
+    "hintTouch": "Glisser pour tourner · Pincer pour zoomer · Deux doigts pour déplacer · Toucher une planète",
+    "loadingScene": "Préparation du système solaire…",
+    "textureFallback": "Certaines textures n’ont pas pu être chargées ; des surfaces procédurales sont affichées à la place.",
+    "contextLost": "La vue 3D a été interrompue par le pilote graphique.",
+    "webglUnavailable": "Les graphismes 3D ne sont pas disponibles",
+    "webglUnavailableDetail": "Votre navigateur ou votre appareil ne prend pas en charge WebGL. Vous pouvez toujours parcourir chaque planète et ses données.",
+    "bodyStrip": "Corps célestes"
+  },
+  "settings": {
+    "title": "Réglages de la scène",
+    "display": "Affichage",
+    "simulation": "Simulation",
+    "showOrbits": "Trajectoires orbitales",
+    "showLabels": "Étiquettes",
+    "showAsteroids": "Ceinture d’astéroïdes",
+    "distanceScale": "Espacement des orbites",
+    "sizeScale": "Taille des planètes",
+    "timeSpeed": "Vitesse du temps",
+    "quality": "Qualité de rendu",
+    "qualityAuto": "Auto",
+    "qualityHigh": "Élevée",
+    "qualityMedium": "Équilibrée",
+    "qualityLow": "Performance",
+    "units": "Unités",
+    "unitsMetric": "Métriques",
+    "unitsImperial": "Impériales",
+    "reset": "Rétablir les valeurs par défaut"
+  },
+  "search": {
+    "title": "Rechercher dans l’univers",
+    "placeholder": "Rechercher planètes, lunes, étoiles, galaxies…",
+    "noResults": "Aucun résultat pour « {{query}} »",
+    "hint": "Essayez « Saturne », « Europe », « Andromède » ou « Voyager »",
+    "navigate": "pour naviguer",
+    "select": "pour sélectionner",
+    "shortcut": "Rechercher",
+    "available3d": "En 3D",
+    "groups": {
+      "bodies": "Système solaire",
+      "moons": "Lunes",
+      "smallBodies": "Planètes naines et régions",
+      "stars": "Étoiles",
+      "galaxies": "Galaxies",
+      "nebulae": "Nébuleuses",
+      "blackHoles": "Trous noirs",
+      "exoplanets": "Exoplanètes",
+      "missions": "Missions",
+      "categories": "Catégories"
+    }
+  },
+  "shortcuts": {
+    "title": "Raccourcis clavier",
+    "search": "Ouvrir la recherche",
+    "close": "Fermer le panneau / désélectionner",
+    "reset": "Réinitialiser la caméra",
+    "pause": "Mettre en pause ou reprendre les orbites",
+    "zoom": "Zoom avant / arrière",
+    "selectBody": "Cibler le Soleil (0) ou les planètes 1–8",
+    "labels": "Afficher / masquer les étiquettes",
+    "orbits": "Afficher / masquer les trajectoires orbitales",
+    "fullscreen": "Activer / quitter le plein écran",
+    "help": "Afficher cette aide",
+    "prevNext": "Planète précédente / suivante (vue détaillée)"
+  },
+  "units": {
+    "au": "{{value}} ua",
+    "auRange": "{{min}}–{{max}} ua",
+    "lightYears": "{{value}} années-lumière",
+    "lightMinutes": "{{value}} minutes-lumière",
+    "solarMasses": "{{value}} masses solaires",
+    "earthMasses": "{{value}} masses terrestres",
+    "approx": "≈ {{value}}",
+    "retrograde": "rétrograde",
+    "acceleration": "{{value}} m/s²",
+    "density": "{{value}} kg/m³",
+    "speed": "{{value}} km/s",
+    "degrees": "{{value}}°",
+    "relativeEarth": "{{value}} × Terre",
+    "range": "{{min}}–{{max}}",
+    "years": "{{value}} ans"
+  },
+  "loading": {
+    "generic": "Chargement…"
+  },
+  "errors": {
+    "title": "Une erreur s’est produite",
+    "generic": "Une erreur inattendue est survenue.",
+    "notFoundTitle": "Perdu dans l’espace",
+    "notFoundBody": "La page que vous cherchez a dérivé au-delà des bords de la carte.",
+    "objectNotFound": "Nous n’avons pas trouvé cet objet."
+  },
+  "footer": {
+    "credits": "Textures des planètes © Solar System Scope (CC BY 4.0) · Images avec l’aimable autorisation de la NASA, de l’ESA, de l’ASC et du STScI",
+    "dataNote": "Visualisation pédagogique — échelle non respectée."
+  },
+  "about": {
+    "eyebrow": "À propos du projet",
+    "title": "Un univers miniature dans votre navigateur",
+    "intro": "Space Explorer est une expérience d’astronomie interactive. Parcourez un modèle 3D du système solaire, comparez les planètes, découvrez l’univers lointain et suivez les grandes missions spatiales — en dix langues.",
+    "scaleTitle": "Échelle et précision",
+    "scaleBody": "Les distances dans le système solaire sont énormes comparées aux planètes elles-mêmes : à l’échelle réelle, la Terre orbiterait à plus de 100 diamètres solaires du Soleil et serait à peine visible. Pour que chaque monde reste visible, la scène 3D compresse les distances et les tailles. Les positions des planètes sont calculées à partir des éléments orbitaux J2000 publiés par le JPL de la NASA, et les vitesses orbitales suivent les périodes orbitales réelles, tandis que la rotation sur elles-mêmes est ralentie pour rester lisible.",
+    "dataTitle": "Sources des données",
+    "dataBody": "Les données planétaires proviennent de la NASA Planetary Fact Sheet et de NASA Science. Le nombre de lunes correspond aux découvertes confirmées au {{date}}. Les statuts des missions sont un instantané sélectionné, et non de la télémétrie en direct.",
+    "sources": {
+      "factSheet": "NASA Planetary Fact Sheet",
+      "jpl": "NASA JPL — Positions approximatives des planètes",
+      "science": "NASA Science — Système solaire et univers",
+      "exoplanetArchive": "NASA Exoplanet Archive"
+    },
+    "creditsTitle": "Crédits des images et des textures",
+    "texturesCredit": "Textures des planètes : Solar System Scope, d’après les données des missions de la NASA — sous licence CC BY 4.0.",
+    "imagesCredit": "Photographies astronomiques et illustrations d’artistes : NASA, ESA, CSA, STScI, JPL-Caltech, SDO et Space Science Institute, via la NASA Image and Video Library.",
+    "techTitle": "Conçu avec",
+    "shortcutsTitle": "Raccourcis clavier",
+    "snapshot": "Instantané des données : {{date}}"
+  }
+}

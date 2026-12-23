@@ -1,0 +1,188 @@
+{
+  "brand": {
+    "name": "Space Explorer",
+    "tagline": "Eine interaktive Reise durch das Sonnensystem und darüber hinaus"
+  },
+  "nav": {
+    "explore": "Entdecken",
+    "solarSystem": "Sonnensystem",
+    "universe": "Universum",
+    "missions": "Missionen",
+    "about": "Über",
+    "compare": "Vergleichen",
+    "menu": "Menü",
+    "mainNavigation": "Hauptnavigation",
+    "skipToContent": "Zum Inhalt springen",
+    "home": "Space Explorer Startseite"
+  },
+  "actions": {
+    "search": "Suchen",
+    "close": "Schließen",
+    "explorePlanet": "Planet erkunden",
+    "exploreDetail": "Im Detail erkunden",
+    "viewIn3d": "In 3D ansehen",
+    "back": "Zurück",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "resetCamera": "Kamera zurücksetzen",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern",
+    "resume": "Umlaufbahnen fortsetzen",
+    "pause": "Umlaufbahnen pausieren",
+    "settings": "Szeneneinstellungen",
+    "retry": "Erneut versuchen",
+    "learnMore": "Mehr erfahren",
+    "openMenu": "Menü öffnen",
+    "jumpToToday": "Zu heute springen",
+    "showShortcuts": "Tastenkürzel",
+    "goHome": "Zurück zum Sonnensystem",
+    "clearFilters": "Filter löschen",
+    "viewDetails": "Details ansehen",
+    "openSource": "Quellseite öffnen",
+    "deselect": "Auswahl aufheben"
+  },
+  "language": {
+    "label": "Sprache",
+    "changed": "Sprache geändert zu {{language}}"
+  },
+  "sound": {
+    "enable": "Umgebungsklang einschalten",
+    "disable": "Umgebungsklang ausschalten",
+    "unavailable": "Audio ist in diesem Browser nicht verfügbar",
+    "on": "Umgebungsklang an",
+    "off": "Umgebungsklang aus"
+  },
+  "fullscreen": {
+    "enter": "Vollbild starten",
+    "exit": "Vollbild beenden",
+    "unsupported": "Vollbild wird auf diesem Gerät nicht unterstützt",
+    "failed": "Vollbildmodus konnte nicht gewechselt werden"
+  },
+  "explore": {
+    "modeLabel": "Erkundungsmodus",
+    "modeOverview": "Systemübersicht",
+    "modeFocus": "Folge {{name}}",
+    "modeTravel": "Reise zu {{name}}",
+    "scaleNotice": "Nicht maßstabsgetreu",
+    "scaleNoticeDetail": "Entfernungen und Größen sind komprimiert, damit jeder Planet sichtbar bleibt. Die Positionen werden aus echten Bahnelementen für das simulierte Datum berechnet.",
+    "simulatedDate": "Simuliertes Datum",
+    "speedValue": "{{value}} Tage/s",
+    "paused": "Pausiert",
+    "hint": "Ziehen zum Drehen · Scrollen zum Zoomen · Rechtsklick-Ziehen zum Verschieben · Planet anklicken",
+    "hintTouch": "Ziehen zum Drehen · Pinch zum Zoomen · Zwei Finger zum Verschieben · Planet antippen",
+    "loadingScene": "Das Sonnensystem wird vorbereitet …",
+    "textureFallback": "Einige Texturen konnten nicht geladen werden, daher werden prozedurale Oberflächen angezeigt.",
+    "contextLost": "Die 3D-Ansicht wurde durch den Grafiktreiber unterbrochen.",
+    "webglUnavailable": "3D-Grafik nicht verfügbar",
+    "webglUnavailableDetail": "Dein Browser oder Gerät unterstützt kein WebGL. Du kannst trotzdem alle Planeten und ihre Daten durchstöbern.",
+    "bodyStrip": "Himmelskörper"
+  },
+  "settings": {
+    "title": "Szeneneinstellungen",
+    "display": "Anzeige",
+    "simulation": "Simulation",
+    "showOrbits": "Umlaufbahnen",
+    "showLabels": "Beschriftungen",
+    "showAsteroids": "Asteroidengürtel",
+    "distanceScale": "Bahnabstand",
+    "sizeScale": "Planetengröße",
+    "timeSpeed": "Zeitgeschwindigkeit",
+    "quality": "Renderqualität",
+    "qualityAuto": "Auto",
+    "qualityHigh": "Hoch",
+    "qualityMedium": "Ausgewogen",
+    "qualityLow": "Leistung",
+    "units": "Einheiten",
+    "unitsMetric": "Metrisch",
+    "unitsImperial": "Imperial",
+    "reset": "Standard wiederherstellen"
+  },
+  "search": {
+    "title": "Das Universum durchsuchen",
+    "placeholder": "Planeten, Monde, Sterne, Galaxien suchen …",
+    "noResults": "Keine Ergebnisse für „{{query}}“",
+    "hint": "Probiere „Saturn“, „Europa“, „Andromeda“ oder „Voyager“",
+    "navigate": "zum Navigieren",
+    "select": "zum Auswählen",
+    "shortcut": "Suchen",
+    "available3d": "In 3D",
+    "groups": {
+      "bodies": "Sonnensystem",
+      "moons": "Monde",
+      "smallBodies": "Zwergplaneten & Regionen",
+      "stars": "Sterne",
+      "galaxies": "Galaxien",
+      "nebulae": "Nebel",
+      "blackHoles": "Schwarze Löcher",
+      "exoplanets": "Exoplaneten",
+      "missions": "Missionen",
+      "categories": "Kategorien"
+    }
+  },
+  "shortcuts": {
+    "title": "Tastenkürzel",
+    "search": "Suche öffnen",
+    "close": "Panel schließen / Auswahl aufheben",
+    "reset": "Kamera zurücksetzen",
+    "pause": "Umlaufbahnen pausieren oder fortsetzen",
+    "zoom": "Vergrößern / Verkleinern",
+    "selectBody": "Sonne (0) oder Planeten 1–8 fokussieren",
+    "labels": "Beschriftungen umschalten",
+    "orbits": "Umlaufbahnen umschalten",
+    "fullscreen": "Vollbild umschalten",
+    "help": "Diese Hilfe anzeigen",
+    "prevNext": "Vorheriger / nächster Planet (Detailansicht)"
+  },
+  "units": {
+    "au": "{{value}} AE",
+    "auRange": "{{min}}–{{max}} AE",
+    "lightYears": "{{value}} Lichtjahre",
+    "lightMinutes": "{{value}} Lichtminuten",
+    "solarMasses": "{{value}} Sonnenmassen",
+    "earthMasses": "{{value}} Erdmassen",
+    "approx": "≈ {{value}}",
+    "retrograde": "rückläufig",
+    "acceleration": "{{value}} m/s²",
+    "density": "{{value}} kg/m³",
+    "speed": "{{value}} km/s",
+    "degrees": "{{value}}°",
+    "relativeEarth": "{{value}} × Erde",
+    "range": "{{min}}–{{max}}",
+    "years": "{{value}} Jahre"
+  },
+  "loading": {
+    "generic": "Wird geladen …"
+  },
+  "errors": {
+    "title": "Etwas ist schiefgelaufen",
+    "generic": "Ein unerwarteter Fehler ist aufgetreten.",
+    "notFoundTitle": "Verloren im All",
+    "notFoundBody": "Die gesuchte Seite ist über den Rand der Karte hinausgedriftet.",
+    "objectNotFound": "Dieses Objekt konnten wir nicht finden."
+  },
+  "footer": {
+    "credits": "Planetentexturen © Solar System Scope (CC BY 4.0) · Bildmaterial mit freundlicher Genehmigung von NASA, ESA, CSA und STScI",
+    "dataNote": "Lehrreiche Visualisierung – nicht maßstabsgetreu."
+  },
+  "about": {
+    "eyebrow": "Über das Projekt",
+    "title": "Ein Miniaturuniversum in deinem Browser",
+    "intro": "Space Explorer ist ein interaktives Astronomie-Erlebnis. Fliege durch ein 3D-Modell des Sonnensystems, vergleiche Planeten, entdecke das weitere Universum und verfolge bahnbrechende Missionen – in zehn Sprachen.",
+    "scaleTitle": "Maßstab und Genauigkeit",
+    "scaleBody": "Die Entfernungen im Sonnensystem sind im Vergleich zu den Planeten selbst gewaltig: Im echten Maßstab würde die Erde die Sonne in mehr als 100 Sonnendurchmessern Abstand umkreisen und wäre kaum sichtbar. Damit jede Welt sichtbar bleibt, komprimiert die 3D-Szene Entfernungen und Größen. Die Planetenpositionen werden aus den J2000-Bahnelementen der NASA JPL berechnet, und die Bahngeschwindigkeiten folgen den echten Umlaufzeiten, während die Achsrotation zur besseren Lesbarkeit verlangsamt ist.",
+    "dataTitle": "Datenquellen",
+    "dataBody": "Die Planetendaten stammen aus dem NASA Planetary Fact Sheet und von NASA Science. Die Mondzahlen geben bestätigte Entdeckungen Stand {{date}} wieder. Die Missionsstatus sind eine kuratierte Momentaufnahme, keine Live-Telemetrie.",
+    "sources": {
+      "factSheet": "NASA Planetary Fact Sheet",
+      "jpl": "NASA JPL — Näherungspositionen der Planeten",
+      "science": "NASA Science — Sonnensystem und Universum",
+      "exoplanetArchive": "NASA Exoplanet Archive"
+    },
+    "creditsTitle": "Bild- und Texturnachweise",
+    "texturesCredit": "Planetentexturen: Solar System Scope, basierend auf NASA-Missionsdaten – lizenziert unter CC BY 4.0.",
+    "imagesCredit": "Astronomische Fotografien und Künstlerillustrationen: NASA, ESA, CSA, STScI, JPL-Caltech, SDO und das Space Science Institute, über die NASA Image and Video Library.",
+    "techTitle": "Entwickelt mit",
+    "shortcutsTitle": "Tastenkürzel",
+    "snapshot": "Datenstand: {{date}}"
+  }
+}

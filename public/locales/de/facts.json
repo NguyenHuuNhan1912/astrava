@@ -1,0 +1,33 @@
+{
+  "eyebrow": "Astronomie-Fakten",
+  "title": "Schon gewusst?",
+  "another": "Noch ein Fakt",
+  "source": "Quelle: {{source}}",
+  "position": "Fakt {{index}} von {{total}}",
+  "items": {
+    "venusDay": "Ein Tag auf der Venus ist länger als ihr Jahr: Für eine Drehung um die eigene Achse braucht sie etwa 243 Erdtage, für einen Umlauf um die Sonne aber nur etwa 225 Erdtage.",
+    "sunMass": "Die Sonne enthält etwa 99,8 % der gesamten Masse des Sonnensystems.",
+    "sunlightTravel": "Sonnenlicht braucht etwa 8 Minuten und 20 Sekunden von der Sonne zur Erde.",
+    "olympusMons": "Der Olympus Mons auf dem Mars ist der größte Vulkan des Sonnensystems – etwa dreimal so hoch wie der Mount Everest.",
+    "greatRedSpot": "Der Große Rote Fleck des Jupiter ist ein Sturm, der breiter als die Erde ist und seit mehr als 150 Jahren beobachtet wird.",
+    "saturnDensity": "Saturn ist der einzige Planet, dessen mittlere Dichte geringer ist als die von Wasser.",
+    "uranusTilt": "Uranus ist um etwa 98 Grad geneigt und umrundet die Sonne daher auf der Seite rollend.",
+    "neptuneWinds": "Neptun hat die schnellsten gemessenen Winde im Sonnensystem – mit mehr als 2.000 km/h.",
+    "moonDrift": "Der Mond entfernt sich jedes Jahr um etwa 3,8 Zentimeter von der Erde.",
+    "venusHottest": "Nicht der Merkur, sondern die Venus ist der heißeste Planet, mit einer durchschnittlichen Oberflächentemperatur von etwa 464 °C.",
+    "lightYear": "Ein Lichtjahr – die Strecke, die das Licht in einem Jahr zurücklegt – beträgt etwa 9,46 Billionen Kilometer.",
+    "proxima": "Der Sonne nächster Stern, Proxima Centauri, ist etwa 4,24 Lichtjahre entfernt.",
+    "milkyWayStars": "Die Milchstraße enthält schätzungsweise 100 bis 400 Milliarden Sterne.",
+    "universeAge": "Das Universum ist etwa 13,8 Milliarden Jahre alt.",
+    "voyagerDistance": "Voyager 1, gestartet 1977, ist das am weitesten entfernte von Menschen gebaute Objekt und reist durch den interstellaren Raum.",
+    "neutronStar": "Ein zuckerwürfelgroßes Stück Neutronensternmaterie würde auf der Erde etwa eine Milliarde Tonnen wiegen.",
+    "footprints": "Die Fußspuren der Apollo-Astronauten könnten Millionen von Jahren überdauern, da es auf dem Mond weder Wind noch Wasser gibt, die sie abtragen.",
+    "issSpeed": "Die Internationale Raumstation fliegt mit etwa 28.000 km/h und umkreist die Erde ungefähr alle 90 Minuten.",
+    "exoplanetCount": "Astronomen haben mehr als 6.000 Planeten bestätigt, die andere Sterne umkreisen.",
+    "firstBlackHoleImage": "Das erste Bild eines Schwarzen Lochs – M87* in der Galaxie Messier 87 – wurde im April 2019 vom Event Horizon Telescope veröffentlicht.",
+    "earthName": "Die Erde ist der einzige Planet im Sonnensystem, der nicht nach einer griechischen oder römischen Gottheit benannt ist.",
+    "retrogradeRotation": "Venus und Uranus drehen sich entgegengesetzt zu den meisten anderen Planeten.",
+    "jupiterMass": "Jupiter hat mehr als doppelt so viel Masse wie alle anderen Planeten des Sonnensystems zusammen.",
+    "plutoSize": "Pluto ist kleiner als der Erdmond: Er misst etwa 2.377 km im Durchmesser, der Mond dagegen 3.475 km."
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "classification": {
+    "star": "Étoile naine jaune (G2V)",
+    "terrestrial": "Planète tellurique",
+    "gasGiant": "Géante gazeuse",
+    "iceGiant": "Géante de glaces",
+    "moon": "Satellite naturel"
+  },
+  "stats": {
+    "diameter": "Diamètre",
+    "mass": "Masse",
+    "distance": "Distance au Soleil",
+    "orbitalPeriod": "Période orbitale",
+    "rotationPeriod": "Période de rotation",
+    "dayLength": "Durée du jour",
+    "temperature": "Température moyenne",
+    "surfaceTemperature": "Température de surface",
+    "coreTemperature": "Température du noyau",
+    "moons": "Lunes connues",
+    "gravity": "Gravité de surface",
+    "density": "Densité moyenne",
+    "escapeVelocity": "Vitesse de libération",
+    "axialTilt": "Inclinaison de l’axe",
+    "age": "Âge",
+    "parent": "Orbite autour de",
+    "orbitDistance": "Distance à la planète",
+    "discovered": "Découverte",
+    "discoveredBy": "{{year}} · {{name}}",
+    "prehistoric": "Connue depuis l’Antiquité",
+    "eccentricity": "Excentricité orbitale"
+  },
+  "sections": {
+    "overview": "Présentation",
+    "keyStats": "Chiffres clés",
+    "composition": "Composition",
+    "atmosphere": "Atmosphère",
+    "surface": "Surface et reliefs",
+    "moons": "Lunes remarquables",
+    "facts": "Faits intéressants",
+    "exploration": "Exploration",
+    "missions": "Missions associées",
+    "noMoons": "{{name}} n’a aucune lune connue."
+  },
+  "panel": {
+    "title": "Informations sur le corps céleste",
+    "moonOf": "Lune de {{planet}}",
+    "exploreParent": "Explorer {{planet}}",
+    "moonCountNote": "Le nombre de lunes correspond aux découvertes confirmées au {{date}}."
+  },
+  "detail": {
+    "backToSystem": "Système solaire",
+    "dragHint": "Glisser pour tourner · Molette ou pincement pour zoomer",
+    "scaleNote": "Les distances et les tailles des lunes sont compressées pour la visibilité.",
+    "showMoons": "Afficher les lunes",
+    "planetNav": "Navigation entre les planètes",
+    "position": "{{index}} sur {{total}}"
+  },
+  "overview": {
+    "eyebrow": "Notre voisinage cosmique",
+    "title": "Le système solaire",
+    "intro": "Une étoile, huit planètes et des centaines de lunes, formées il y a environ 4,6 milliards d’années à partir d’un nuage de gaz et de poussière en effondrement. Choisissez un monde pour l’explorer de près.",
+    "sizeTitle": "Tailles relatives réelles",
+    "sizeIntro": "Ici, les planètes sont dessinées à la même échelle, d’après leurs diamètres équatoriaux réels. Le Soleil serait presque dix fois plus large que Jupiter.",
+    "compareCta": "Comparer les planètes",
+    "openExplorer": "Ouvrir l’explorateur 3D",
+    "tabs": {
+      "overview": "Présentation",
+      "compare": "Comparer"
+    }
+  },
+  "compare": {
+    "eyebrow": "Côte à côte",
+    "title": "Comparer les planètes",
+    "intro": "Choisissez au moins deux planètes pour comparer leurs propriétés physiques et orbitales. Les valeurs proviennent de la NASA Planetary Fact Sheet.",
+    "select": "Planètes à comparer",
+    "minimum": "Sélectionnez au moins deux planètes à comparer.",
+    "logScale": "Échelle logarithmique",
+    "logScaleHint": "Utile lorsque les valeurs diffèrent de plusieurs ordres de grandeur, comme la masse.",
+    "sizeTitle": "Comparaison des tailles (à l’échelle)",
+    "chartsTitle": "Graphiques",
+    "tableTitle": "Tableau de données",
+    "property": "Propriété",
+    "selectedCount": "{{count}} sélectionnée(s)",
+    "temperatureNote": "Les températures sont des valeurs moyennes ; Vénus est plus chaude que Mercure en raison de son épaisse atmosphère.",
+    "rotationNote": "Les périodes de rotation sont indiquées en valeur absolue ; Vénus et Uranus tournent dans le sens rétrograde."
+  },
+  "bodies": {
+    "sun": {
+      "name": "Soleil",
+      "tagline": "L’étoile au cœur de notre système solaire",
+      "description": "Le Soleil est une étoile vieille de 4,6 milliards d’années — une boule brûlante d’hydrogène et d’hélium incandescents au centre de notre système solaire. Sa gravité maintient la cohésion du système solaire, et son énergie entretient la vie sur Terre.",
+      "composition": "Environ 73 % d’hydrogène et 25 % d’hélium en masse, avec de petites quantités d’éléments plus lourds comme l’oxygène, le carbone, le néon et le fer.",
+      "atmosphere": "Au-dessus de la surface visible (la photosphère) se trouvent la chromosphère et la couronne, une atmosphère externe ténue chauffée à plus d’un million de degrés Celsius.",
+      "surface": "Le Soleil n’a pas de surface solide. Sa photosphère, à environ 5 500 °C, est couverte de cellules de convection appelées granules, de taches solaires sombres et de facules brillantes façonnées par les champs magnétiques.",
+      "facts": [
+        "Le Soleil contient environ 99,8 % de la masse totale du système solaire.",
+        "La lumière de la surface du Soleil met environ 8 minutes et 20 secondes à atteindre la Terre.",
+        "La fusion nucléaire dans le noyau transforme l’hydrogène en hélium à environ 15 millions de °C."
+      ],
+      "exploration": [
+        "Parker Solar Probe est passée à environ 6,1 millions de km de la surface solaire le 24 décembre 2024 — l’approche la plus proche jamais réalisée par un engin spatial.",
+        "Le Solar Dynamics Observatory de la NASA observe le Soleil presque sans interruption depuis 2010.",
+        "L’observatoire SOHO de l’ESA et de la NASA, lancé en 1995, a également découvert des milliers de comètes."
+      ]
+    },
+    "mercury": {
+      "name": "Mercure",
+      "tagline": "La plus petite planète, la plus proche du Soleil",
+      "description": "Mercure est la plus petite planète de notre système solaire et la plus proche du Soleil. Elle est à peine plus grande que la Lune et tourne autour du Soleil en 88 jours terrestres — plus vite que toute autre planète.",
+      "composition": "Une planète rocheuse dotée d’un très grand noyau métallique, qui s’étend sur environ 85 % de son rayon, entouré d’un manteau rocheux et d’une croûte minces.",
+      "atmosphere": "Au lieu d’une véritable atmosphère, Mercure possède une mince exosphère d’atomes tels que l’oxygène, le sodium, l’hydrogène, l’hélium et le potassium, arrachés à la surface par le vent solaire et les impacts de micrométéoroïdes.",
+      "surface": "Très cratérisée comme la Lune, avec de longues falaises (escarpements lobés) formées lorsque la planète s’est refroidie et contractée. Les températures passent d’environ 430 °C le jour à −180 °C la nuit.",
+      "facts": [
+        "Bien qu’elle soit la plus proche du Soleil, Mercure n’est pas la planète la plus chaude — c’est Vénus.",
+        "Un jour solaire sur Mercure, d’un lever de Soleil au suivant, dure environ 176 jours terrestres.",
+        "Des cratères en ombre permanente près des pôles de Mercure pourraient contenir de la glace d’eau."
+      ],
+      "exploration": [
+        "Mariner 10 a effectué trois survols de Mercure en 1974 et 1975.",
+        "MESSENGER est devenue la première sonde à orbiter autour de Mercure, de 2011 à 2015.",
+        "La mission BepiColombo de l’ESA et de la JAXA, lancée en 2018, doit étudier Mercure depuis son orbite."
+      ]
+    },
+    "venus": {
+      "name": "Vénus",
+      "tagline": "La jumelle brûlante de la Terre",
+      "description": "Vénus est la deuxième planète à partir du Soleil, de taille similaire à la Terre, mais son épaisse atmosphère de dioxyde de carbone retient la chaleur dans un effet de serre incontrôlé, ce qui en fait la planète la plus chaude du système solaire.",
+      "composition": "Une planète rocheuse qui aurait un noyau de fer, un manteau rocheux et une croûte, de structure globale similaire à celle de la Terre.",
+      "atmosphere": "Environ 96,5 % de dioxyde de carbone, avec des nuages d’acide sulfurique. La pression au sol est environ 90 fois celle de la Terre — comparable à celle que l’on subit à 900 mètres de profondeur dans l’océan.",
+      "surface": "De vastes plaines volcaniques, des régions de hauts plateaux et des milliers de volcans, à une température moyenne d’environ 464 °C — assez chaude pour faire fondre le plomb.",
+      "facts": [
+        "Vénus tourne à l’envers (rotation rétrograde) par rapport à la plupart des planètes : le Soleil s’y lève donc à l’ouest.",
+        "Un jour sidéral sur Vénus (243 jours terrestres) est plus long que son année (225 jours terrestres).",
+        "Après la Lune, Vénus est l’objet naturel le plus brillant du ciel nocturne terrestre."
+      ],
+      "exploration": [
+        "Mariner 2 a réalisé le premier survol réussi d’une autre planète en passant près de Vénus en 1962.",
+        "La sonde soviétique Venera 7 a réalisé le premier atterrissage en douceur sur une autre planète en 1970 ; Venera 9 a transmis les premières images de la surface en 1975.",
+        "Magellan, de la NASA, a cartographié environ 98 % de la surface au radar entre 1990 et 1994."
+      ]
+    },
+    "earth": {
+      "name": "Terre",
+      "tagline": "Notre foyer — le seul monde connu abritant la vie",
+      "description": "La Terre est la troisième planète à partir du Soleil et le seul endroit connu où existe la vie. Environ 71 % de sa surface est recouverte d’eau, et son atmosphère ainsi que son champ magnétique protègent la vie des rayonnements nocifs.",
+      "composition": "Une planète rocheuse avec un noyau interne solide de fer et de nickel, un noyau externe liquide, un manteau rocheux et une fine croûte fragmentée en plaques tectoniques mobiles.",
+      "atmosphere": "Environ 78 % d’azote et 21 % d’oxygène, avec de l’argon, du dioxyde de carbone et de la vapeur d’eau. Elle tempère le climat et consume la plupart des petits météoroïdes avant qu’ils n’atteignent le sol.",
+      "surface": "Océans, continents et glaces polaires. La tectonique des plaques remodèle sans cesse la surface par les volcans, les séismes et la formation des montagnes.",
+      "facts": [
+        "La Terre est la planète la plus dense du système solaire.",
+        "La rotation de la Terre ralentit peu à peu ; les jours étaient donc plus courts dans un passé lointain.",
+        "La Terre est la seule planète du système solaire qui ne porte pas le nom d’une divinité grecque ou romaine."
+      ],
+      "exploration": [
+        "Des flottes de satellites surveillent depuis l’orbite le climat, les océans, les glaces et les terres de la Terre.",
+        "La Station spatiale internationale est occupée en permanence par un équipage depuis novembre 2000.",
+        "La photographie « Earthrise » d’Apollo 8, en 1968, montrait la Terre se levant au-dessus de l’horizon lunaire."
+      ]
+    },
+    "mars": {
+      "name": "Mars",
+      "tagline": "La Planète rouge, froide et poussiéreuse",
+      "description": "Mars est la quatrième planète à partir du Soleil — un monde désertique et froid dont la poussière d’oxyde de fer lui donne sa teinte rougeâtre. D’anciennes vallées fluviales et des lits de lacs montrent que de l’eau liquide a jadis coulé à sa surface.",
+      "composition": "Une planète rocheuse dotée d’un noyau dense de fer, de nickel et de soufre, d’un manteau rocheux et d’une croûte riche en fer, magnésium, aluminium, calcium et potassium.",
+      "atmosphere": "Très ténue — moins de 1 % de la pression de surface terrestre — et composée à environ 95 % de dioxyde de carbone, avec de l’azote et de l’argon. Les tempêtes de poussière peuvent s’étendre à toute la planète pendant des mois.",
+      "surface": "Elle abrite Olympus Mons, le plus grand volcan du système solaire, et Valles Marineris, un réseau de canyons long d’environ 4 000 km. Les calottes polaires de glace d’eau et de dioxyde de carbone gelé croissent et décroissent au fil des saisons.",
+      "facts": [
+        "Olympus Mons est environ trois fois plus haut que le mont Everest.",
+        "Mars possède deux petites lunes, Phobos et Deimos, qui pourraient être des astéroïdes capturés.",
+        "Un jour sur Mars dure environ 24,6 heures, très proche d’un jour terrestre."
+      ],
+      "exploration": [
+        "Mariner 4 a transmis les premières images rapprochées de Mars en 1965.",
+        "Viking 1 et Viking 2 se sont posées en 1976 et embarquaient des expériences de recherche de traces de vie.",
+        "Des rovers comme Sojourner, Spirit, Opportunity, Curiosity, Perseverance et le Zhurong chinois ont exploré la surface."
+      ]
+    },
+    "jupiter": {
+      "name": "Jupiter",
+      "tagline": "Le géant du système solaire",
+      "description": "Jupiter est la cinquième planète à partir du Soleil et la plus grande du système solaire — plus de deux fois plus massive que toutes les autres planètes réunies. Ses bandes colorées sont des nuages d’ammoniac et d’eau qui dérivent dans une atmosphère d’hydrogène et d’hélium.",
+      "composition": "Principalement de l’hydrogène et de l’hélium. En profondeur, l’hydrogène est comprimé à l’état liquide métallique, ce qui génère un champ magnétique énorme, et le noyau pourrait être un mélange dense et diffus d’éléments plus lourds.",
+      "atmosphere": "Hydrogène et hélium avec des nuages d’ammoniac, d’hydrosulfure d’ammonium et d’eau, répartis en zones claires et en bandes sombres et entraînés par des vents de plusieurs centaines de kilomètres par heure.",
+      "surface": "Jupiter n’a pas de surface solide. La Grande Tache rouge est une gigantesque tempête plus large que la Terre, observée depuis plus de 150 ans.",
+      "facts": [
+        "Jupiter a le jour le plus court de toutes les planètes — environ 9,9 heures.",
+        "Jupiter possède de faibles anneaux, composés surtout de poussière.",
+        "Sa lune Ganymède est la plus grande lune du système solaire et elle est plus grosse que la planète Mercure."
+      ],
+      "exploration": [
+        "Pioneer 10 a réalisé le premier survol de Jupiter en 1973.",
+        "Galileo a orbité autour de Jupiter de 1995 à 2003 et a largué une sonde dans son atmosphère.",
+        "Juno orbite autour de Jupiter depuis 2016 et étudie son intérieur, son champ magnétique et ses pôles."
+      ]
+    },
+    "saturn": {
+      "name": "Saturne",
+      "tagline": "Le joyau du système solaire",
+      "description": "Saturne est la sixième planète à partir du Soleil et la deuxième par la taille. C’est une géante gazeuse composée principalement d’hydrogène et d’hélium, célèbre pour son spectaculaire système d’anneaux de glace.",
+      "composition": "Principalement de l’hydrogène et de l’hélium, avec un noyau dense de roche et de glace entouré de couches d’hydrogène métallique et moléculaire.",
+      "atmosphere": "Hydrogène et hélium avec des nuages de glace d’ammoniac. Les vents de la haute atmosphère atteignent environ 1 800 km/h, et un courant-jet hexagonal de longue durée encercle le pôle nord.",
+      "surface": "Saturne n’a pas de surface solide. Ses anneaux principaux s’étendent jusqu’à environ 282 000 km de la planète, mais ils n’ont généralement qu’une dizaine de mètres d’épaisseur.",
+      "facts": [
+        "La densité moyenne de Saturne est inférieure à celle de l’eau.",
+        "Les anneaux sont constitués d’innombrables morceaux de glace et de roche, des grains minuscules aux blocs aussi gros que des montagnes.",
+        "Saturne possède plus de lunes connues que toute autre planète."
+      ],
+      "exploration": [
+        "Pioneer 11 (1979), Voyager 1 (1980) et Voyager 2 (1981) ont réalisé les premiers survols de Saturne.",
+        "Cassini a orbité autour de Saturne de 2004 à 2017, et sa sonde Huygens s’est posée sur Titan en 2005.",
+        "Le giravion Dragonfly de la NASA doit voler dans l’atmosphère de Titan et explorer sa surface."
+      ]
+    },
+    "uranus": {
+      "name": "Uranus",
+      "tagline": "La géante de glaces inclinée",
+      "description": "Uranus est la septième planète à partir du Soleil. Elle est inclinée d’environ 98 degrés et roule donc pour ainsi dire sur le côté autour du Soleil, ce qui lui vaut des saisons extrêmes, durant chacune environ 21 ans.",
+      "composition": "Une géante de glaces : l’essentiel de sa masse est un fluide chaud et dense de matériaux « glacés » — eau, méthane et ammoniac — au-dessus d’un petit noyau rocheux.",
+      "atmosphere": "Hydrogène et hélium avec un peu de méthane, qui absorbe la lumière rouge et donne à Uranus sa couleur bleu-vert. Des températures aussi basses qu’environ −224 °C ont été mesurées, parmi les plus froides de toutes les planètes.",
+      "surface": "Uranus n’a pas de surface solide. Elle possède 13 anneaux ténus connus et un champ magnétique incliné d’environ 59 degrés par rapport à son axe de rotation.",
+      "facts": [
+        "Uranus a été la première planète découverte au télescope, par William Herschel en 1781.",
+        "Comme Vénus, Uranus tourne d’est en ouest.",
+        "Ses lunes portent des noms de personnages des œuvres de William Shakespeare et d’Alexander Pope."
+      ],
+      "exploration": [
+        "Voyager 2 est la seule sonde à avoir visité Uranus, qu’elle a survolée en janvier 1986.",
+        "Les télescopes spatiaux Hubble et James Webb continuent d’observer ses anneaux, ses tempêtes et ses lunes."
+      ]
+    },
+    "neptune": {
+      "name": "Neptune",
+      "tagline": "Le monde bleu, venteux et lointain",
+      "description": "Neptune est la huitième planète et la plus éloignée du Soleil. Cette géante de glaces sombre et froide est battue par des vents supersoniques, et elle a été la première planète localisée par prédiction mathématique plutôt que par observation.",
+      "composition": "Une géante de glaces avec un fluide chaud et dense d’eau, de méthane et d’ammoniac entourant un noyau rocheux à peu près de la taille de la Terre.",
+      "atmosphere": "Hydrogène, hélium et méthane. Les vents peuvent dépasser 2 000 km/h — les plus rapides jamais mesurés sur une planète du système solaire.",
+      "surface": "Neptune n’a pas de surface solide. En 1989, Voyager 2 a observé la Grande Tache sombre, une tempête à peu près aussi large que la Terre, qui avait disparu lorsque Hubble a regardé en 1994.",
+      "facts": [
+        "Neptune a été observée pour la première fois en 1846 par Johann Galle, à partir des prédictions d’Urbain Le Verrier.",
+        "Une année sur Neptune dure environ 165 années terrestres.",
+        "Sa plus grande lune, Triton, orbite à rebours et est probablement un objet capturé de la ceinture de Kuiper."
+      ],
+      "exploration": [
+        "Voyager 2 est la seule sonde à avoir visité Neptune, qu’elle a survolée en août 1989.",
+        "En 2022, le télescope spatial James Webb a obtenu la vue la plus nette des anneaux de Neptune depuis plus de 30 ans."
+      ]
+    }
+  },
+  "moons": {
+    "moon": {
+      "name": "Lune",
+      "description": "Unique satellite naturel de la Terre, probablement formé à partir de débris après la collision d’un corps de la taille de Mars avec la jeune Terre."
+    },
+    "phobos": {
+      "name": "Phobos",
+      "description": "La plus grande des deux lunes de Mars. Elle se rapproche lentement de la planète en spirale et devrait s’écraser sur Mars ou se désintégrer dans environ 50 millions d’années."
+    },
+    "deimos": {
+      "name": "Deimos",
+      "description": "La plus petite et la plus externe des lunes de Mars — un corps irrégulier et cratérisé d’environ 12 km de large seulement."
+    },
+    "io": {
+      "name": "Io",
+      "description": "Le monde le plus actif volcaniquement du système solaire, avec des centaines de volcans."
+    },
+    "europa": {
+      "name": "Europe",
+      "description": "Une lune glacée dotée d’un océan global d’eau salée sous sa croûte — une cible de choix dans la recherche de vie au-delà de la Terre."
+    },
+    "ganymede": {
+      "name": "Ganymède",
+      "description": "La plus grande lune du système solaire et la seule connue pour générer son propre champ magnétique."
+    },
+    "callisto": {
+      "name": "Callisto",
+      "description": "L’un des objets les plus cratérisés du système solaire, à la surface glacée très ancienne."
+    },
+    "titan": {
+      "name": "Titan",
+      "description": "La plus grande lune de Saturne possède une épaisse atmosphère d’azote ainsi que des lacs et des mers de méthane et d’éthane liquides."
+    },
+    "enceladus": {
+      "name": "Encelade",
+      "description": "Une petite lune glacée qui projette des panaches d’eau issus d’un océan souterrain par des fractures proches de son pôle sud."
+    },
+    "mimas": {
+      "name": "Mimas",
+      "description": "Une petite lune dominée par le cratère Herschel, large d’environ un tiers de Mimas elle-même."
+    },
+    "rhea": {
+      "name": "Rhéa",
+      "description": "La deuxième plus grande lune de Saturne, un monde froid et dépourvu d’atmosphère, fait de glace et de roche."
+    },
+    "titania": {
+      "name": "Titania",
+      "description": "La plus grande lune d’Uranus, sillonnée d’énormes vallées de failles."
+    },
+    "oberon": {
+      "name": "Obéron",
+      "description": "La plus externe des grandes lunes d’Uranus, à la surface ancienne et très cratérisée."
+    },
+    "miranda": {
+      "name": "Miranda",
+      "description": "Une petite lune au paysage parmi les plus étranges du système solaire, avec notamment des falaises d’environ 20 km de haut."
+    },
+    "triton": {
+      "name": "Triton",
+      "description": "La plus grande lune de Neptune orbite à rebours et présente des panaches de type geyser jaillissant de sa surface d’azote gelé."
+    },
+    "proteus": {
+      "name": "Protée",
+      "description": "L’une des plus grandes lunes de forme irrégulière du système solaire, découverte par Voyager 2 en 1989."
+    }
+  }
+}

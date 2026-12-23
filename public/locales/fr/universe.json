@@ -1,0 +1,233 @@
+{
+  "page": {
+    "eyebrow": "Au-delà des planètes",
+    "title": "Explorateur de l’univers",
+    "intro": "Des étoiles les plus proches aux trous noirs supermassifs, explorez les grandes familles d’objets du cosmos. Les chiffres proviennent de la NASA et de travaux évalués par des pairs ; les distances astronomiques sont approximatives."
+  },
+  "category": {
+    "objectCount": "{{count}} objets remarquables",
+    "explore": "Explorer",
+    "backToUniverse": "Univers",
+    "featured": "Objets remarquables",
+    "openSolarSystem": "Ouvrir le système solaire en 3D",
+    "imageCredit": "Image : {{credit}}",
+    "otherCategories": "Continuer l’exploration"
+  },
+  "stats": {
+    "type": "Type",
+    "distance": "Distance à la Terre",
+    "distanceFromSun": "Distance au Soleil",
+    "diameter": "Diamètre",
+    "mass": "Masse",
+    "discovered": "Découverte",
+    "spectralType": "Type spectral",
+    "stars": "Nombre estimé d’étoiles",
+    "moons": "Lunes connues",
+    "orbitalPeriod": "Période orbitale",
+    "planets": "Planètes connues"
+  },
+  "categories": {
+    "solarSystem": {
+      "name": "Système solaire",
+      "tagline": "Notre Soleil et tout ce qui lui est lié",
+      "description": "Le système solaire s’est formé il y a environ 4,6 milliards d’années. Outre le Soleil et huit planètes, il comprend des planètes naines, des centaines de lunes, des millions d’astéroïdes et d’innombrables comètes qui s’étendent bien au-delà de Neptune."
+    },
+    "stars": {
+      "name": "Étoiles",
+      "tagline": "Des fournaises nucléaires qui éclairent le cosmos",
+      "description": "Les étoiles sont d’immenses boules de gaz chaud qui brillent en fusionnant des éléments légers en éléments plus lourds dans leur cœur. La couleur d’une étoile révèle sa température de surface, et sa masse détermine comment elle vit et meurt."
+    },
+    "galaxies": {
+      "name": "Galaxies",
+      "tagline": "Des univers-îles d’étoiles, de gaz et de matière noire",
+      "description": "Les galaxies sont de vastes ensembles d’étoiles, de gaz, de poussière et de matière noire maintenus par la gravité. Elles se présentent sous des formes spirales, elliptiques ou irrégulières, et la plupart des grandes galaxies abritent un trou noir supermassif en leur centre."
+    },
+    "nebulae": {
+      "name": "Nébuleuses",
+      "tagline": "Des nuages où les étoiles naissent et meurent",
+      "description": "Les nébuleuses sont des nuages de gaz et de poussière. Certaines sont des pouponnières stellaires où se forment de nouvelles étoiles ; d’autres sont les restes lumineux d’étoiles mourantes, comme les nébuleuses planétaires et les rémanents de supernova."
+    },
+    "blackHoles": {
+      "name": "Trous noirs",
+      "tagline": "Là où la gravité piège même la lumière",
+      "description": "Un trou noir est une région où la matière est si comprimée que rien, pas même la lumière, ne peut échapper à sa gravité. Les trous noirs de masse stellaire se forment lorsque des étoiles massives s’effondrent, tandis que les trous noirs supermassifs se trouvent au centre des galaxies."
+    },
+    "exoplanets": {
+      "name": "Exoplanètes",
+      "tagline": "Des mondes en orbite autour d’autres étoiles",
+      "description": "Les exoplanètes sont des planètes situées au-delà de notre système solaire. Les astronomes en ont confirmé plus de 6 000, des géantes gazeuses brûlantes aux mondes rocheux en orbite dans la zone habitable de leur étoile."
+    }
+  },
+  "objects": {
+    "pluto": {
+      "name": "Pluton",
+      "kind": "Planète naine",
+      "description": "Une planète naine de la ceinture de Kuiper, avec des montagnes de glace d’eau et une vaste plaine de glace d’azote. Elle est passée du statut de planète à celui de planète naine en 2006."
+    },
+    "ceres": {
+      "name": "Cérès",
+      "kind": "Planète naine",
+      "description": "Le plus grand objet de la ceinture d’astéroïdes entre Mars et Jupiter. La sonde Dawn de la NASA a trouvé de brillants dépôts de sel dans ses cratères."
+    },
+    "asteroidBelt": {
+      "name": "Ceinture principale d’astéroïdes",
+      "kind": "Région",
+      "description": "Une région entre Mars et Jupiter qui contient des millions de corps rocheux. Sa masse totale est inférieure à celle de la Lune."
+    },
+    "kuiperBelt": {
+      "name": "Ceinture de Kuiper",
+      "kind": "Région",
+      "description": "Un vaste anneau de corps glacés au-delà de Neptune, où se trouvent Pluton et d’autres planètes naines, et source de nombreuses comètes à courte période."
+    },
+    "oortCloud": {
+      "name": "Nuage d’Oort",
+      "kind": "Région théorique",
+      "description": "Une enveloppe théorique d’objets glacés entourant le système solaire, considérée comme la source des comètes à longue période. Elle n’a jamais été observée directement."
+    },
+    "proximaCentauri": {
+      "name": "Proxima du Centaure",
+      "kind": "Naine rouge",
+      "description": "L’étoile connue la plus proche du Soleil. Cette petite naine rouge, froide, abrite au moins une planète, Proxima b, dans sa zone habitable."
+    },
+    "alphaCentauriA": {
+      "name": "Alpha Centauri A",
+      "kind": "Étoile de type solaire",
+      "description": "Le membre le plus brillant du système stellaire le plus proche du Soleil. Elle est légèrement plus grande et plus lumineuse que le Soleil et orbite avec sa compagne, Alpha Centauri B."
+    },
+    "sirius": {
+      "name": "Sirius",
+      "kind": "Étoile de la séquence principale",
+      "description": "L’étoile la plus brillante du ciel nocturne. Sirius A est environ deux fois plus massive que le Soleil et est accompagnée d’une faible naine blanche, Sirius B."
+    },
+    "betelgeuse": {
+      "name": "Bételgeuse",
+      "kind": "Supergéante rouge",
+      "description": "Une supergéante rouge dans Orion. Placée au centre de notre système solaire, elle s’étendrait au-delà de l’orbite de Mars. Elle devrait terminer sa vie en supernova."
+    },
+    "vega": {
+      "name": "Véga",
+      "kind": "Étoile de la séquence principale",
+      "description": "L’une des étoiles les plus brillantes du ciel boréal. En 1850, elle est devenue la première étoile autre que le Soleil à être photographiée."
+    },
+    "polaris": {
+      "name": "Polaris",
+      "kind": "Supergéante jaune",
+      "description": "L’étoile Polaire, située presque exactement au-dessus du pôle Nord terrestre. C’est une variable céphéide pulsante au sein d’un système stellaire multiple."
+    },
+    "milkyWay": {
+      "name": "Voie lactée",
+      "kind": "Galaxie spirale barrée",
+      "description": "Notre galaxie, qui compterait de 100 à 400 milliards d’étoiles. Le système solaire se trouve à environ 26 000 années-lumière de son centre."
+    },
+    "andromeda": {
+      "name": "Galaxie d’Andromède (M31)",
+      "kind": "Galaxie spirale",
+      "description": "La grande galaxie la plus proche de la Voie lactée et l’un des objets les plus lointains visibles à l’œil nu."
+    },
+    "triangulum": {
+      "name": "Galaxie du Triangle (M33)",
+      "kind": "Galaxie spirale",
+      "description": "Le troisième plus grand membre du Groupe local de galaxies, après Andromède et la Voie lactée, avec de nombreuses régions actives de formation d’étoiles."
+    },
+    "lmc": {
+      "name": "Grand Nuage de Magellan",
+      "kind": "Galaxie satellite",
+      "description": "Une galaxie satellite de la Voie lactée visible depuis l’hémisphère Sud. En 1987, elle a vu exploser SN 1987A, la supernova la plus proche observée depuis 1604."
+    },
+    "whirlpool": {
+      "name": "Galaxie du Tourbillon (M51)",
+      "kind": "Galaxie spirale en interaction",
+      "description": "Une galaxie spirale vue de face, d’aspect classique, dont les bras sont façonnés par l’interaction gravitationnelle avec sa plus petite compagne, NGC 5195."
+    },
+    "sombrero": {
+      "name": "Galaxie du Sombrero (M104)",
+      "kind": "Galaxie spirale",
+      "description": "Nommée ainsi pour son brillant bulbe central et sa bande de poussière marquée, qui lui donnent l’allure d’un chapeau à large bord."
+    },
+    "orion": {
+      "name": "Nébuleuse d’Orion (M42)",
+      "kind": "Région de formation d’étoiles",
+      "description": "La grande région de formation d’étoiles la plus proche de la Terre, visible à l’œil nu comme une tache floue dans l’épée d’Orion."
+    },
+    "eagle": {
+      "name": "Nébuleuse de l’Aigle (M16)",
+      "kind": "Région de formation d’étoiles",
+      "description": "Siège des « Piliers de la création », d’imposantes colonnes de gaz et de poussière où se forment de nouvelles étoiles."
+    },
+    "crab": {
+      "name": "Nébuleuse du Crabe (M1)",
+      "kind": "Rémanent de supernova",
+      "description": "Les restes en expansion d’une étoile dont l’explosion fut consignée par des astronomes en 1054. Une étoile à neutrons en rotation rapide — un pulsar — se trouve en son centre."
+    },
+    "carina": {
+      "name": "Nébuleuse de la Carène",
+      "kind": "Région de formation d’étoiles",
+      "description": "L’une des nébuleuses les plus grandes et les plus brillantes du ciel, qui abrite des étoiles massives comme Eta Carinae. L’image « Cosmic Cliffs » de Webb montre le bord d’une jeune région de formation d’étoiles en son sein."
+    },
+    "helix": {
+      "name": "Nébuleuse de l’Hélice",
+      "kind": "Nébuleuse planétaire",
+      "description": "L’une des nébuleuses planétaires les plus proches de la Terre : les couches externes lumineuses rejetées par une étoile mourante semblable au Soleil."
+    },
+    "ring": {
+      "name": "Nébuleuse de l’Anneau (M57)",
+      "kind": "Nébuleuse planétaire",
+      "description": "Une enveloppe lumineuse de gaz expulsée par une étoile mourante dans la constellation de la Lyre."
+    },
+    "sgrA": {
+      "name": "Sagittarius A*",
+      "kind": "Trou noir supermassif",
+      "description": "Le trou noir supermassif au centre de la Voie lactée. L’Event Horizon Telescope a publié la première image de son ombre en 2022."
+    },
+    "m87": {
+      "name": "M87*",
+      "kind": "Trou noir supermassif",
+      "description": "Le premier trou noir jamais imagé, par l’Event Horizon Telescope en 2019, au cœur de la galaxie elliptique géante Messier 87."
+    },
+    "cygnusX1": {
+      "name": "Cygnus X-1",
+      "kind": "Trou noir de masse stellaire",
+      "description": "L’une des premières sources de rayons X largement reconnues comme un trou noir. Il arrache de la matière à une étoile compagne bleue massive."
+    },
+    "gaiaBh1": {
+      "name": "Gaia BH1",
+      "kind": "Trou noir de masse stellaire",
+      "description": "L’un des trous noirs connus les plus proches de la Terre, découvert en 2022 grâce au mouvement de son étoile compagne semblable au Soleil dans les données de la mission Gaia de l’ESA."
+    },
+    "gw150914": {
+      "name": "GW150914",
+      "kind": "Fusion de trous noirs",
+      "description": "Les premières ondes gravitationnelles jamais détectées, enregistrées par LIGO le 14 septembre 2015, issues de la fusion de deux trous noirs situés à environ 1,3 milliard d’années-lumière."
+    },
+    "peg51b": {
+      "name": "51 Pegasi b",
+      "kind": "Jupiter chaud",
+      "description": "La première exoplanète découverte en orbite autour d’une étoile semblable au Soleil, en 1995. Ses découvreurs ont partagé le prix Nobel de physique 2019."
+    },
+    "proximaB": {
+      "name": "Proxima Centauri b",
+      "kind": "Planète probablement rocheuse",
+      "description": "Une planète au moins aussi massive que la Terre, en orbite dans la zone habitable de l’étoile la plus proche du Soleil."
+    },
+    "trappist1": {
+      "name": "Système TRAPPIST-1",
+      "kind": "Système planétaire",
+      "description": "Sept planètes de la taille de la Terre en orbite autour d’une naine rouge froide, dont plusieurs dans sa zone habitable."
+    },
+    "k218b": {
+      "name": "K2-18 b",
+      "kind": "Sous-Neptune",
+      "description": "Une planète environ 8,6 fois plus massive que la Terre, dans la zone habitable de son étoile. Webb a détecté du méthane et du dioxyde de carbone dans son atmosphère en 2023."
+    },
+    "hd209458b": {
+      "name": "HD 209458 b",
+      "kind": "Jupiter chaud",
+      "description": "La première exoplanète observée en transit devant son étoile (1999) et la première dont l’atmosphère a été détectée."
+    },
+    "kepler186f": {
+      "name": "Kepler-186f",
+      "kind": "Planète de la taille de la Terre",
+      "description": "La première planète de la taille de la Terre découverte dans la zone habitable d’une autre étoile, par la mission Kepler de la NASA en 2014."
+    }
+  }
+}

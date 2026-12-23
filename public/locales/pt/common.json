@@ -1,0 +1,188 @@
+{
+  "brand": {
+    "name": "Space Explorer",
+    "tagline": "Uma viagem interativa pelo sistema solar e além"
+  },
+  "nav": {
+    "explore": "Explorar",
+    "solarSystem": "Sistema Solar",
+    "universe": "Universo",
+    "missions": "Missões",
+    "about": "Sobre",
+    "compare": "Comparar",
+    "menu": "Menu",
+    "mainNavigation": "Navegação principal",
+    "skipToContent": "Ir para o conteúdo",
+    "home": "Página inicial do Space Explorer"
+  },
+  "actions": {
+    "search": "Pesquisar",
+    "close": "Fechar",
+    "explorePlanet": "Explorar planeta",
+    "exploreDetail": "Explorar em detalhe",
+    "viewIn3d": "Ver em 3D",
+    "back": "Voltar",
+    "previous": "Anterior",
+    "next": "Seguinte",
+    "resetCamera": "Repor câmera",
+    "zoomIn": "Aumentar zoom",
+    "zoomOut": "Diminuir zoom",
+    "resume": "Retomar órbitas",
+    "pause": "Pausar órbitas",
+    "settings": "Configurações da cena",
+    "retry": "Tentar novamente",
+    "learnMore": "Saiba mais",
+    "openMenu": "Abrir menu",
+    "jumpToToday": "Ir para hoje",
+    "showShortcuts": "Atalhos de teclado",
+    "goHome": "Voltar ao sistema solar",
+    "clearFilters": "Limpar filtros",
+    "viewDetails": "Ver detalhes",
+    "openSource": "Abrir página de origem",
+    "deselect": "Desmarcar"
+  },
+  "language": {
+    "label": "Idioma",
+    "changed": "Idioma alterado para {{language}}"
+  },
+  "sound": {
+    "enable": "Ativar som ambiente",
+    "disable": "Desativar som ambiente",
+    "unavailable": "O áudio não está disponível neste navegador",
+    "on": "Som ambiente ativado",
+    "off": "Som ambiente desativado"
+  },
+  "fullscreen": {
+    "enter": "Entrar em tela cheia",
+    "exit": "Sair da tela cheia",
+    "unsupported": "A tela cheia não é compatível com este dispositivo",
+    "failed": "Não foi possível alternar o modo de tela cheia"
+  },
+  "explore": {
+    "modeLabel": "Modo de exploração",
+    "modeOverview": "Visão geral do sistema",
+    "modeFocus": "Acompanhando {{name}}",
+    "modeTravel": "Viajando para {{name}}",
+    "scaleNotice": "Fora de escala",
+    "scaleNoticeDetail": "As distâncias e os tamanhos são comprimidos para que todos os planetas permaneçam visíveis. As posições são calculadas a partir de elementos orbitais reais para a data simulada.",
+    "simulatedDate": "Data simulada",
+    "speedValue": "{{value}} dias/s",
+    "paused": "Em pausa",
+    "hint": "Arraste para girar · Role para aproximar · Arraste com o botão direito para mover · Clique num planeta",
+    "hintTouch": "Arraste para girar · Pince para aproximar · Dois dedos para mover · Toque num planeta",
+    "loadingScene": "Preparando o sistema solar…",
+    "textureFallback": "Algumas texturas não puderam ser carregadas, por isso são exibidas superfícies procedurais.",
+    "contextLost": "A visualização 3D foi interrompida pelo driver gráfico.",
+    "webglUnavailable": "Os gráficos 3D não estão disponíveis",
+    "webglUnavailableDetail": "O seu navegador ou dispositivo não é compatível com WebGL. Você ainda pode explorar todos os planetas e os respetivos dados.",
+    "bodyStrip": "Corpos celestes"
+  },
+  "settings": {
+    "title": "Configurações da cena",
+    "display": "Exibição",
+    "simulation": "Simulação",
+    "showOrbits": "Trajetórias orbitais",
+    "showLabels": "Rótulos",
+    "showAsteroids": "Cinturão de asteroides",
+    "distanceScale": "Espaçamento das órbitas",
+    "sizeScale": "Tamanho dos planetas",
+    "timeSpeed": "Velocidade do tempo",
+    "quality": "Qualidade de renderização",
+    "qualityAuto": "Automática",
+    "qualityHigh": "Alta",
+    "qualityMedium": "Equilibrada",
+    "qualityLow": "Desempenho",
+    "units": "Unidades",
+    "unitsMetric": "Métrico",
+    "unitsImperial": "Imperial",
+    "reset": "Restaurar padrões"
+  },
+  "search": {
+    "title": "Pesquisar no universo",
+    "placeholder": "Pesquisar planetas, luas, estrelas, galáxias…",
+    "noResults": "Nenhum resultado para “{{query}}”",
+    "hint": "Experimente “Saturno”, “Europa”, “Andrômeda” ou “Voyager”",
+    "navigate": "para navegar",
+    "select": "para selecionar",
+    "shortcut": "Pesquisar",
+    "available3d": "Em 3D",
+    "groups": {
+      "bodies": "Sistema Solar",
+      "moons": "Luas",
+      "smallBodies": "Planetas anões e regiões",
+      "stars": "Estrelas",
+      "galaxies": "Galáxias",
+      "nebulae": "Nebulosas",
+      "blackHoles": "Buracos negros",
+      "exoplanets": "Exoplanetas",
+      "missions": "Missões",
+      "categories": "Categorias"
+    }
+  },
+  "shortcuts": {
+    "title": "Atalhos de teclado",
+    "search": "Abrir pesquisa",
+    "close": "Fechar painel / desmarcar",
+    "reset": "Repor câmera",
+    "pause": "Pausar ou retomar órbitas",
+    "zoom": "Aumentar / diminuir zoom",
+    "selectBody": "Focar o Sol (0) ou os planetas 1–8",
+    "labels": "Alternar rótulos",
+    "orbits": "Alternar trajetórias orbitais",
+    "fullscreen": "Alternar tela cheia",
+    "help": "Mostrar esta ajuda",
+    "prevNext": "Planeta anterior / seguinte (vista de detalhe)"
+  },
+  "units": {
+    "au": "{{value}} UA",
+    "auRange": "{{min}}–{{max}} UA",
+    "lightYears": "{{value}} anos-luz",
+    "lightMinutes": "{{value}} minutos-luz",
+    "solarMasses": "{{value}} massas solares",
+    "earthMasses": "{{value}} massas terrestres",
+    "approx": "≈ {{value}}",
+    "retrograde": "retrógrado",
+    "acceleration": "{{value}} m/s²",
+    "density": "{{value}} kg/m³",
+    "speed": "{{value}} km/s",
+    "degrees": "{{value}}°",
+    "relativeEarth": "{{value}} × a Terra",
+    "range": "{{min}}–{{max}}",
+    "years": "{{value}} anos"
+  },
+  "loading": {
+    "generic": "Carregando…"
+  },
+  "errors": {
+    "title": "Algo correu mal",
+    "generic": "Ocorreu um erro inesperado.",
+    "notFoundTitle": "Perdido no espaço",
+    "notFoundBody": "A página que você procura derivou para além do limite do mapa.",
+    "objectNotFound": "Não conseguimos encontrar esse objeto."
+  },
+  "footer": {
+    "credits": "Texturas dos planetas © Solar System Scope (CC BY 4.0) · Imagens cortesia da NASA, ESA, CSA e STScI",
+    "dataNote": "Visualização educativa — fora de escala."
+  },
+  "about": {
+    "eyebrow": "Sobre o projeto",
+    "title": "Um universo em miniatura no seu navegador",
+    "intro": "O Space Explorer é uma experiência interativa de astronomia. Voe por um modelo 3D do sistema solar, compare planetas, explore o universo em geral e acompanhe missões marcantes — em dez idiomas.",
+    "scaleTitle": "Escala e precisão",
+    "scaleBody": "As distâncias no sistema solar são enormes em comparação com os próprios planetas: em escala real, a Terra orbitaria a mais de 100 diâmetros solares do Sol e quase não seria visível. Para manter todos os mundos visíveis, a cena 3D comprime distâncias e tamanhos. As posições dos planetas são calculadas a partir dos elementos orbitais J2000 publicados pelo NASA JPL, e as velocidades orbitais seguem os períodos orbitais reais, enquanto a rotação axial é desacelerada para facilitar a leitura.",
+    "dataTitle": "Fontes de dados",
+    "dataBody": "Os dados planetários provêm da NASA Planetary Fact Sheet e da NASA Science. A contagem de luas reflete as descobertas confirmadas até {{date}}. Os estados das missões são um retrato selecionado, não telemetria em tempo real.",
+    "sources": {
+      "factSheet": "NASA Planetary Fact Sheet",
+      "jpl": "NASA JPL — Posições aproximadas dos planetas",
+      "science": "NASA Science — Sistema Solar e Universo",
+      "exoplanetArchive": "NASA Exoplanet Archive"
+    },
+    "creditsTitle": "Créditos de imagens e texturas",
+    "texturesCredit": "Texturas dos planetas: Solar System Scope, com base em dados de missões da NASA — licenciadas sob CC BY 4.0.",
+    "imagesCredit": "Fotografias astronómicas e conceitos artísticos: NASA, ESA, CSA, STScI, JPL-Caltech, SDO e Space Science Institute, através da NASA Image and Video Library.",
+    "techTitle": "Criado com",
+    "shortcutsTitle": "Atalhos de teclado",
+    "snapshot": "Instantâneo dos dados: {{date}}"
+  }
+}

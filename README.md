@@ -1,87 +1,78 @@
-# Welcome to React Router!
+# Space Explorer
 
-A modern, production-ready template for building full-stack React applications using React Router.
+An interactive 3D astronomy experience: fly through a real-time model of the solar
+system, open any planet in detail, compare planets, browse the wider universe and
+follow landmark space missions, in ten languages.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+It is a static single-page app (React Router framework mode with `ssr: false`). It
+has no backend, so it can be hosted on any static file host.
 
-## Features
+## Requirements
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+- Node.js 20.19+ (22 or 24 recommended)
+- npm
+- A browser with WebGL. The app shows a fallback message when WebGL is unavailable.
 
-## Getting Started
-
-### Installation
-
-Install the dependencies:
+## Commands
 
 ```bash
-npm install
-```
-
-### Development
-
-Start the development server with HMR:
-
-```bash
-npm run dev
-```
-
-Your application will be available at `http://localhost:5173`.
-
-## Building for Production
-
-Create a production build:
-
-```bash
-npm run build
+npm install          # install dependencies
+npm run dev          # dev server with HMR at http://localhost:5173
+npm run typecheck    # generate route types and run tsc
+npm run lint         # ESLint
+npm run i18n:check   # check that every language matches the English keys
+npm run check        # typecheck + lint + i18n:check
+npm run build        # production build to build/client
+npm run preview      # serve the production build locally
 ```
 
 ## Deployment
 
-### Docker Deployment
+`npm run build` writes a static site to `build/client`. Serve it from any static host
+and set up a fallback so that unknown paths serve `index.html` (client-side routing).
 
-To build and run using Docker:
+With Docker (nginx, SPA fallback included):
 
 ```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
+docker build -t space-explorer .
+docker run -p 8080:80 space-explorer
 ```
 
-The containerized application can be deployed to any platform that supports Docker, including:
-
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
+## Project structure
 
 ```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
+app/
+  root.tsx, routes.ts        app shell and route config
+  routes/                    one module per page (thin, composes features)
+  features/
+    solar-system/            3D scene: components, shaders, orbit maths, camera, HUD
+    planets/                 planet/moon data, info panel, stat grids
+    comparison/              charts, true-size strip, data table
+    universe/                universe categories and objects
+    missions/                curated mission data, timeline, dialog
+    search/                  global search index and Ctrl/Cmd+K dialog
+    facts/                   astronomy facts card
+    internationalization/    i18next setup and locale-aware formatters
+  components/                shared UI (shadcn/Radix), navigation, layout
+  stores/                    Zustand stores (settings are persisted)
+  hooks/, lib/, types/
+public/
+  locales/<lng>/<ns>.json    translations (en, vi, zh-CN, es, fr, de, ja, ko, pt, hi)
+  textures/, images/         planet textures and astronomy imagery
 ```
 
-## Styling
+## Data and accuracy
 
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
+- Planetary values come from the NASA Planetary Fact Sheet. Planet positions are
+  computed from NASA JPL J2000 Keplerian elements, starting from today's date.
+- Distances and sizes in the 3D scene are compressed so that every planet stays
+  visible. The UI labels the scene as not to scale.
+- Moon counts are as of March 2025. Mission statuses are a curated snapshot
+  (dated in the UI), not live telemetry.
 
----
+## Credits
 
-Built with ❤️ using React Router.
+- Planet textures: [Solar System Scope](https://www.solarsystemscope.com/textures/),
+  based on NASA data, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Astronomy images: NASA, ESA, CSA, STScI, JPL-Caltech, SDO and the Space Science
+  Institute, via the [NASA Image and Video Library](https://images.nasa.gov/).

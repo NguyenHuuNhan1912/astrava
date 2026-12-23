@@ -1,0 +1,315 @@
+{
+  "classification": {
+    "star": "Yellow dwarf star (G2V)",
+    "terrestrial": "Terrestrial planet",
+    "gasGiant": "Gas giant",
+    "iceGiant": "Ice giant",
+    "moon": "Natural satellite"
+  },
+  "stats": {
+    "diameter": "Diameter",
+    "mass": "Mass",
+    "distance": "Distance from the Sun",
+    "orbitalPeriod": "Orbital period",
+    "rotationPeriod": "Rotation period",
+    "dayLength": "Length of day",
+    "temperature": "Average temperature",
+    "surfaceTemperature": "Surface temperature",
+    "coreTemperature": "Core temperature",
+    "moons": "Known moons",
+    "gravity": "Surface gravity",
+    "density": "Mean density",
+    "escapeVelocity": "Escape velocity",
+    "axialTilt": "Axial tilt",
+    "age": "Age",
+    "parent": "Orbits",
+    "orbitDistance": "Distance from planet",
+    "discovered": "Discovered",
+    "discoveredBy": "{{year}} · {{name}}",
+    "prehistoric": "Known since antiquity",
+    "eccentricity": "Orbital eccentricity"
+  },
+  "sections": {
+    "overview": "Overview",
+    "keyStats": "Key statistics",
+    "composition": "Composition",
+    "atmosphere": "Atmosphere",
+    "surface": "Surface & features",
+    "moons": "Notable moons",
+    "facts": "Interesting facts",
+    "exploration": "Exploration",
+    "missions": "Related missions",
+    "noMoons": "{{name}} has no known moons."
+  },
+  "panel": {
+    "title": "Celestial body information",
+    "moonOf": "Moon of {{planet}}",
+    "exploreParent": "Explore {{planet}}",
+    "moonCountNote": "Moon counts reflect confirmed discoveries as of {{date}}."
+  },
+  "detail": {
+    "backToSystem": "Solar system",
+    "dragHint": "Drag to rotate · Scroll or pinch to zoom",
+    "scaleNote": "Moon distances and sizes are compressed for visibility.",
+    "showMoons": "Show moons",
+    "planetNav": "Planet navigation",
+    "position": "{{index}} of {{total}}"
+  },
+  "overview": {
+    "eyebrow": "Our cosmic neighborhood",
+    "title": "The Solar System",
+    "intro": "One star, eight planets and hundreds of moons, formed about 4.6 billion years ago from a collapsing cloud of gas and dust. Choose a world to explore it up close.",
+    "sizeTitle": "True relative sizes",
+    "sizeIntro": "Here the planets are drawn to the same scale, using their real equatorial diameters. The Sun would be almost ten times wider than Jupiter.",
+    "compareCta": "Compare planets",
+    "openExplorer": "Open 3D explorer",
+    "tabs": {
+      "overview": "Overview",
+      "compare": "Compare"
+    }
+  },
+  "compare": {
+    "eyebrow": "Side by side",
+    "title": "Compare planets",
+    "intro": "Pick two or more planets to compare their physical and orbital properties. Values come from the NASA Planetary Fact Sheet.",
+    "select": "Planets to compare",
+    "minimum": "Select at least two planets to compare.",
+    "logScale": "Logarithmic scale",
+    "logScaleHint": "Useful when values differ by orders of magnitude, such as mass.",
+    "sizeTitle": "Size comparison (to scale)",
+    "chartsTitle": "Charts",
+    "tableTitle": "Data table",
+    "property": "Property",
+    "selectedCount": "{{count}} selected",
+    "temperatureNote": "Temperatures are mean values; Venus is hotter than Mercury because of its thick atmosphere.",
+    "rotationNote": "Rotation periods are shown as absolute values; Venus and Uranus rotate in the retrograde direction."
+  },
+  "bodies": {
+    "sun": {
+      "name": "Sun",
+      "tagline": "The star at the heart of our solar system",
+      "description": "The Sun is a 4.6-billion-year-old star — a hot ball of glowing hydrogen and helium at the center of our solar system. Its gravity holds the solar system together, and its energy sustains life on Earth.",
+      "composition": "About 73% hydrogen and 25% helium by mass, with small amounts of heavier elements such as oxygen, carbon, neon and iron.",
+      "atmosphere": "Above the visible surface (the photosphere) lie the chromosphere and the corona, a tenuous outer atmosphere heated to more than one million degrees Celsius.",
+      "surface": "The Sun has no solid surface. Its photosphere, at about 5,500 °C, is covered with convection cells called granules, dark sunspots and bright faculae shaped by magnetic fields.",
+      "facts": [
+        "The Sun contains about 99.8% of the total mass of the solar system.",
+        "Light from the Sun's surface takes about 8 minutes and 20 seconds to reach Earth.",
+        "Nuclear fusion in the core turns hydrogen into helium at about 15 million °C."
+      ],
+      "exploration": [
+        "Parker Solar Probe passed about 6.1 million km from the solar surface on 24 December 2024 — the closest any spacecraft has come.",
+        "NASA's Solar Dynamics Observatory has watched the Sun almost continuously since 2010.",
+        "The ESA–NASA SOHO observatory, launched in 1995, has also discovered thousands of comets."
+      ]
+    },
+    "mercury": {
+      "name": "Mercury",
+      "tagline": "The smallest planet and the closest to the Sun",
+      "description": "Mercury is the smallest planet in our solar system and the closest to the Sun. It is only slightly larger than Earth's Moon and races around the Sun every 88 Earth days — faster than any other planet.",
+      "composition": "A rocky planet with a very large metallic core that extends across about 85% of its radius, surrounded by a thin rocky mantle and crust.",
+      "atmosphere": "Instead of a true atmosphere, Mercury has a thin exosphere of atoms such as oxygen, sodium, hydrogen, helium and potassium, knocked off the surface by the solar wind and micrometeoroid impacts.",
+      "surface": "Heavily cratered like the Moon, with long cliffs (lobate scarps) that formed as the planet cooled and contracted. Temperatures swing from about 430 °C by day to −180 °C at night.",
+      "facts": [
+        "Although it is closest to the Sun, Mercury is not the hottest planet — Venus is.",
+        "A solar day on Mercury, from one sunrise to the next, lasts about 176 Earth days.",
+        "Permanently shadowed craters near Mercury's poles may contain water ice."
+      ],
+      "exploration": [
+        "Mariner 10 made three flybys of Mercury in 1974 and 1975.",
+        "MESSENGER became the first spacecraft to orbit Mercury, from 2011 to 2015.",
+        "The ESA–JAXA mission BepiColombo launched in 2018 to study Mercury from orbit."
+      ]
+    },
+    "venus": {
+      "name": "Venus",
+      "tagline": "Earth's scorching twin",
+      "description": "Venus is the second planet from the Sun and similar in size to Earth, but its thick carbon dioxide atmosphere traps heat in a runaway greenhouse effect, making it the hottest planet in the solar system.",
+      "composition": "A rocky planet thought to have an iron core, a rocky mantle and a crust, similar in overall structure to Earth.",
+      "atmosphere": "About 96.5% carbon dioxide, with clouds of sulfuric acid. The surface pressure is about 90 times that on Earth — similar to being 900 meters deep in the ocean.",
+      "surface": "Vast volcanic plains, highland regions and thousands of volcanoes, at an average of about 464 °C — hot enough to melt lead.",
+      "facts": [
+        "Venus spins backwards (retrograde) compared with most planets, so the Sun rises in the west.",
+        "A sidereal day on Venus (243 Earth days) is longer than its year (225 Earth days).",
+        "After the Moon, Venus is the brightest natural object in Earth's night sky."
+      ],
+      "exploration": [
+        "Mariner 2 made the first successful flyby of another planet when it passed Venus in 1962.",
+        "The Soviet Venera 7 made the first soft landing on another planet in 1970; Venera 9 returned the first images from the surface in 1975.",
+        "NASA's Magellan mapped about 98% of the surface with radar between 1990 and 1994."
+      ]
+    },
+    "earth": {
+      "name": "Earth",
+      "tagline": "Our home — the only world known to harbor life",
+      "description": "Earth is the third planet from the Sun and the only place known to host life. About 71% of its surface is covered by water, and its atmosphere and magnetic field shield life from harmful radiation.",
+      "composition": "A rocky planet with a solid iron–nickel inner core, a liquid outer core, a rocky mantle and a thin crust broken into moving tectonic plates.",
+      "atmosphere": "About 78% nitrogen and 21% oxygen, with argon, carbon dioxide and water vapor. It moderates the climate and burns up most small meteoroids before they reach the ground.",
+      "surface": "Oceans, continents and polar ice. Plate tectonics continually reshapes the surface through volcanoes, earthquakes and mountain building.",
+      "facts": [
+        "Earth is the densest planet in the solar system.",
+        "Earth's rotation is gradually slowing, so days were shorter in the distant past.",
+        "Earth is the only planet in the solar system not named after a Greek or Roman deity."
+      ],
+      "exploration": [
+        "Fleets of satellites monitor Earth's climate, oceans, ice and land from orbit.",
+        "The International Space Station has been continuously crewed since November 2000.",
+        "Apollo 8's 1968 'Earthrise' photograph showed Earth rising above the lunar horizon."
+      ]
+    },
+    "mars": {
+      "name": "Mars",
+      "tagline": "The cold, dusty Red Planet",
+      "description": "Mars is the fourth planet from the Sun — a cold desert world whose iron-oxide dust gives it a reddish color. Ancient river valleys and lake beds show that liquid water once flowed across its surface.",
+      "composition": "A rocky planet with a dense core of iron, nickel and sulfur, a rocky mantle and a crust rich in iron, magnesium, aluminum, calcium and potassium.",
+      "atmosphere": "Very thin — less than 1% of Earth's surface pressure — and about 95% carbon dioxide, with nitrogen and argon. Dust storms can grow to cover the whole planet for months.",
+      "surface": "Home to Olympus Mons, the largest volcano in the solar system, and Valles Marineris, a canyon system about 4,000 km long. Polar caps of water ice and frozen carbon dioxide grow and shrink with the seasons.",
+      "facts": [
+        "Olympus Mons is about three times taller than Mount Everest.",
+        "Mars has two small moons, Phobos and Deimos, which may be captured asteroids.",
+        "A day on Mars lasts about 24.6 hours, very close to an Earth day."
+      ],
+      "exploration": [
+        "Mariner 4 returned the first close-up images of Mars in 1965.",
+        "Viking 1 and Viking 2 landed in 1976 and carried experiments to search for signs of life.",
+        "Rovers including Sojourner, Spirit, Opportunity, Curiosity, Perseverance and China's Zhurong have explored the surface."
+      ]
+    },
+    "jupiter": {
+      "name": "Jupiter",
+      "tagline": "The giant of the solar system",
+      "description": "Jupiter is the fifth planet from the Sun and the largest in the solar system — more than twice as massive as all the other planets combined. Its colorful bands are clouds of ammonia and water drifting in an atmosphere of hydrogen and helium.",
+      "composition": "Mostly hydrogen and helium. Deep inside, hydrogen is squeezed into a liquid metallic state that generates an enormous magnetic field, and the core may be a dense, diffuse mix of heavier elements.",
+      "atmosphere": "Hydrogen and helium with clouds of ammonia, ammonium hydrosulfide and water, arranged in light zones and dark belts and driven by winds of hundreds of kilometers per hour.",
+      "surface": "Jupiter has no solid surface. The Great Red Spot is a giant storm wider than Earth that has been observed for more than 150 years.",
+      "facts": [
+        "Jupiter has the shortest day of any planet — about 9.9 hours.",
+        "Jupiter has faint rings made mostly of dust.",
+        "Its moon Ganymede is the largest moon in the solar system and is bigger than the planet Mercury."
+      ],
+      "exploration": [
+        "Pioneer 10 made the first flyby of Jupiter in 1973.",
+        "Galileo orbited Jupiter from 1995 to 2003 and dropped a probe into its atmosphere.",
+        "Juno has orbited Jupiter since 2016, studying its interior, magnetic field and poles."
+      ]
+    },
+    "saturn": {
+      "name": "Saturn",
+      "tagline": "The jewel of the solar system",
+      "description": "Saturn is the sixth planet from the Sun and the second largest. It is a gas giant made mostly of hydrogen and helium, famous for its spectacular system of icy rings.",
+      "composition": "Mostly hydrogen and helium, with a dense core of rock and ice surrounded by layers of metallic and molecular hydrogen.",
+      "atmosphere": "Hydrogen and helium with ammonia ice clouds. Winds in the upper atmosphere reach about 1,800 km/h, and a long-lived hexagon-shaped jet stream circles the north pole.",
+      "surface": "Saturn has no solid surface. Its main rings extend up to about 282,000 km from the planet, yet they are typically only about 10 meters thick.",
+      "facts": [
+        "Saturn's average density is lower than that of water.",
+        "The rings are made of countless pieces of ice and rock, from tiny grains to chunks as big as mountains.",
+        "Saturn has more known moons than any other planet."
+      ],
+      "exploration": [
+        "Pioneer 11 (1979), Voyager 1 (1980) and Voyager 2 (1981) made the first flybys of Saturn.",
+        "Cassini orbited Saturn from 2004 to 2017, and its Huygens probe landed on Titan in 2005.",
+        "NASA's Dragonfly rotorcraft is planned to fly through Titan's atmosphere and explore its surface."
+      ]
+    },
+    "uranus": {
+      "name": "Uranus",
+      "tagline": "The tilted ice giant",
+      "description": "Uranus is the seventh planet from the Sun. It is tilted by about 98 degrees, so it essentially rolls around the Sun on its side, giving it extreme seasons that each last about 21 years.",
+      "composition": "An ice giant: most of its mass is a hot, dense fluid of 'icy' materials — water, methane and ammonia — above a small rocky core.",
+      "atmosphere": "Hydrogen and helium with a small amount of methane, which absorbs red light and gives Uranus its blue-green color. Temperatures as low as about −224 °C have been measured, among the coldest of any planet.",
+      "surface": "Uranus has no solid surface. It has 13 known faint rings and a magnetic field tilted about 59 degrees from its rotation axis.",
+      "facts": [
+        "Uranus was the first planet discovered with a telescope, by William Herschel in 1781.",
+        "Like Venus, Uranus rotates from east to west.",
+        "Its moons are named after characters from the works of William Shakespeare and Alexander Pope."
+      ],
+      "exploration": [
+        "Voyager 2 is the only spacecraft to have visited Uranus, flying past in January 1986.",
+        "The Hubble and James Webb space telescopes continue to observe its rings, storms and moons."
+      ]
+    },
+    "neptune": {
+      "name": "Neptune",
+      "tagline": "The windy, distant blue world",
+      "description": "Neptune is the eighth and most distant planet from the Sun. This dark, cold ice giant is whipped by supersonic winds, and it was the first planet located through mathematical prediction rather than by observation.",
+      "composition": "An ice giant with a hot, dense fluid of water, methane and ammonia surrounding a rocky core about the size of Earth.",
+      "atmosphere": "Hydrogen, helium and methane. Winds can exceed 2,000 km/h — the fastest measured on any planet in the solar system.",
+      "surface": "Neptune has no solid surface. In 1989 Voyager 2 observed the Great Dark Spot, a storm about as wide as Earth, which had vanished by the time Hubble looked in 1994.",
+      "facts": [
+        "Neptune was first observed in 1846 by Johann Galle, using predictions made by Urbain Le Verrier.",
+        "One year on Neptune lasts about 165 Earth years.",
+        "Its largest moon, Triton, orbits backwards and is probably a captured Kuiper Belt object."
+      ],
+      "exploration": [
+        "Voyager 2 is the only spacecraft to have visited Neptune, flying past in August 1989.",
+        "In 2022 the James Webb Space Telescope captured the clearest view of Neptune's rings in more than 30 years."
+      ]
+    }
+  },
+  "moons": {
+    "moon": {
+      "name": "Moon",
+      "description": "Earth's only natural satellite, probably formed from debris after a Mars-sized body collided with the young Earth."
+    },
+    "phobos": {
+      "name": "Phobos",
+      "description": "The larger of Mars's two moons. It is slowly spiraling inward and is expected to crash into Mars or break apart in about 50 million years."
+    },
+    "deimos": {
+      "name": "Deimos",
+      "description": "Mars's smaller, outer moon — a lumpy, cratered body only about 12 km across."
+    },
+    "io": {
+      "name": "Io",
+      "description": "The most volcanically active world in the solar system, with hundreds of volcanoes."
+    },
+    "europa": {
+      "name": "Europa",
+      "description": "An icy moon with a global ocean of salty water beneath its crust — a prime target in the search for life beyond Earth."
+    },
+    "ganymede": {
+      "name": "Ganymede",
+      "description": "The largest moon in the solar system and the only moon known to generate its own magnetic field."
+    },
+    "callisto": {
+      "name": "Callisto",
+      "description": "One of the most heavily cratered objects in the solar system, with an ancient icy surface."
+    },
+    "titan": {
+      "name": "Titan",
+      "description": "Saturn's largest moon has a thick nitrogen atmosphere and lakes and seas of liquid methane and ethane."
+    },
+    "enceladus": {
+      "name": "Enceladus",
+      "description": "A small icy moon that sprays plumes of water from a subsurface ocean through fractures near its south pole."
+    },
+    "mimas": {
+      "name": "Mimas",
+      "description": "A small moon dominated by Herschel crater, which is about one third as wide as Mimas itself."
+    },
+    "rhea": {
+      "name": "Rhea",
+      "description": "Saturn's second-largest moon, a cold, airless world of ice and rock."
+    },
+    "titania": {
+      "name": "Titania",
+      "description": "The largest moon of Uranus, crossed by enormous fault valleys."
+    },
+    "oberon": {
+      "name": "Oberon",
+      "description": "The outermost of Uranus's major moons, with an old and heavily cratered surface."
+    },
+    "miranda": {
+      "name": "Miranda",
+      "description": "A small moon with one of the strangest landscapes in the solar system, including cliffs about 20 km high."
+    },
+    "triton": {
+      "name": "Triton",
+      "description": "Neptune's largest moon orbits backwards and has geyser-like plumes erupting from its frozen nitrogen surface."
+    },
+    "proteus": {
+      "name": "Proteus",
+      "description": "One of the largest irregularly shaped moons in the solar system, discovered by Voyager 2 in 1989."
+    }
+  }
+}

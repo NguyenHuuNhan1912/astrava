@@ -1,0 +1,274 @@
+{
+  "page": {
+    "eyebrow": "Humanity in space",
+    "title": "Space missions",
+    "intro": "Landmark missions that shaped our understanding of the cosmos. This information is curated locally — statuses describe the date shown and are not live telemetry."
+  },
+  "filters": {
+    "status": "Status",
+    "agency": "Agency",
+    "all": "All",
+    "allAgencies": "All agencies",
+    "results": "{{count}} missions",
+    "empty": "No missions match these filters."
+  },
+  "status": {
+    "active": "Active",
+    "completed": "Completed"
+  },
+  "fields": {
+    "agency": "Agency",
+    "launchDate": "Launch date",
+    "destination": "Destination",
+    "status": "Status",
+    "statusAsOf": "Status as of {{date}}",
+    "objectives": "Mission objectives",
+    "highlights": "Milestones",
+    "launchedAgo": "Launched {{time}}",
+    "ended": "Ended {{date}}"
+  },
+  "exploreDestination": "Explore destination",
+  "destinations": {
+    "earthOrbit": "Earth orbit",
+    "moon": "Moon",
+    "mars": "Mars",
+    "jupiter": "Jupiter",
+    "saturn": "Saturn",
+    "sun": "Sun",
+    "outerPlanets": "Outer planets & interstellar space",
+    "plutoKuiperBelt": "Pluto & the Kuiper Belt",
+    "sunEarthL2": "Sun–Earth Lagrange point L2"
+  },
+  "agencies": {
+    "nasa": {
+      "short": "NASA",
+      "name": "National Aeronautics and Space Administration (United States)"
+    },
+    "esa": {
+      "short": "ESA",
+      "name": "European Space Agency"
+    },
+    "csa": {
+      "short": "CSA",
+      "name": "Canadian Space Agency"
+    },
+    "asi": {
+      "short": "ASI",
+      "name": "Italian Space Agency"
+    },
+    "jaxa": {
+      "short": "JAXA",
+      "name": "Japan Aerospace Exploration Agency"
+    },
+    "isro": {
+      "short": "ISRO",
+      "name": "Indian Space Research Organisation"
+    },
+    "ussr": {
+      "short": "USSR",
+      "name": "Soviet space program"
+    }
+  },
+  "notes": {
+    "artemis": "As of {{date}}, Artemis II — a crewed flight around the Moon — was being prepared for launch in 2026."
+  },
+  "items": {
+    "sputnik1": {
+      "name": "Sputnik 1",
+      "summary": "The first artificial satellite. Its simple radio beeps marked the beginning of the Space Age.",
+      "objectives": [
+        "Show that an artificial satellite could be placed into Earth orbit",
+        "Transmit radio signals that could be tracked from the ground",
+        "Study the density of the upper atmosphere from the satellite's orbital decay"
+      ],
+      "highlights": [
+        "Launched on 4 October 1957 from the Baikonur Cosmodrome",
+        "Transmitted radio signals for about three weeks until its batteries ran out",
+        "Re-entered the atmosphere in January 1958"
+      ]
+    },
+    "vostok1": {
+      "name": "Vostok 1",
+      "summary": "The first human spaceflight: cosmonaut Yuri Gagarin completed one orbit of Earth.",
+      "objectives": [
+        "Send a human into orbit and return him safely",
+        "Study how the human body responds to launch, weightlessness and re-entry"
+      ],
+      "highlights": [
+        "Launched on 12 April 1961",
+        "Completed a single orbit of Earth in about 108 minutes",
+        "Gagarin ejected from the capsule and landed by parachute, as planned"
+      ]
+    },
+    "apollo11": {
+      "name": "Apollo 11",
+      "summary": "The first crewed landing on the Moon. Neil Armstrong and Buzz Aldrin walked on the surface while Michael Collins orbited above.",
+      "objectives": [
+        "Land astronauts on the Moon and return them safely to Earth",
+        "Collect samples of lunar rock and soil",
+        "Deploy scientific experiments on the surface"
+      ],
+      "highlights": [
+        "The lunar module Eagle landed in the Sea of Tranquility on 20 July 1969",
+        "The crew brought back about 21.5 kg of lunar samples",
+        "Splashed down in the Pacific Ocean on 24 July 1969"
+      ]
+    },
+    "voyager1": {
+      "name": "Voyager 1",
+      "summary": "Launched to study Jupiter and Saturn, Voyager 1 became the first spacecraft to reach interstellar space and is the most distant human-made object.",
+      "objectives": [
+        "Study Jupiter, Saturn and their moons up close",
+        "Explore the outer heliosphere and its boundary with interstellar space"
+      ],
+      "highlights": [
+        "Flew past Jupiter in 1979 and Saturn in 1980",
+        "Took the 'Pale Blue Dot' image of Earth in 1990",
+        "Crossed into interstellar space on 25 August 2012"
+      ]
+    },
+    "voyager2": {
+      "name": "Voyager 2",
+      "summary": "The only spacecraft to have visited all four giant planets — Jupiter, Saturn, Uranus and Neptune.",
+      "objectives": [
+        "Carry out a 'grand tour' of the outer planets",
+        "Study their atmospheres, rings, magnetic fields and moons",
+        "Measure conditions at the edge of the heliosphere"
+      ],
+      "highlights": [
+        "Flew past Jupiter (1979), Saturn (1981), Uranus (1986) and Neptune (1989)",
+        "Remains the only spacecraft to have visited Uranus and Neptune",
+        "Entered interstellar space on 5 November 2018"
+      ]
+    },
+    "hubble": {
+      "name": "Hubble Space Telescope",
+      "summary": "A space telescope in low Earth orbit that has transformed astronomy with its ultraviolet, visible and near-infrared observations.",
+      "objectives": [
+        "Observe the universe above the blurring effects of Earth's atmosphere",
+        "Measure the expansion rate of the universe",
+        "Study how galaxies, stars and planets form and evolve"
+      ],
+      "highlights": [
+        "Deployed from Space Shuttle Discovery in April 1990",
+        "Repaired and upgraded by astronauts during five servicing missions between 1993 and 2009",
+        "Helped reveal that the expansion of the universe is accelerating"
+      ]
+    },
+    "cassini": {
+      "name": "Cassini–Huygens",
+      "summary": "A joint NASA, ESA and Italian Space Agency mission that orbited Saturn for 13 years and landed a probe on Titan.",
+      "objectives": [
+        "Study Saturn's atmosphere, rings and magnetosphere",
+        "Investigate Saturn's moons, especially Titan and Enceladus",
+        "Land the Huygens probe on Titan"
+      ],
+      "highlights": [
+        "Entered orbit around Saturn in 2004",
+        "Huygens landed on Titan on 14 January 2005 — the most distant landing ever made",
+        "Discovered plumes of water erupting from Enceladus",
+        "Ended by diving into Saturn's atmosphere on 15 September 2017"
+      ]
+    },
+    "newHorizons": {
+      "name": "New Horizons",
+      "summary": "The first mission to Pluto. It later flew past Arrokoth in the Kuiper Belt, the most distant object ever explored up close.",
+      "objectives": [
+        "Map the surfaces and study the geology of Pluto and its moon Charon",
+        "Study Pluto's atmosphere",
+        "Explore objects in the Kuiper Belt"
+      ],
+      "highlights": [
+        "Flew past Pluto on 14 July 2015",
+        "Revealed Sputnik Planitia, a vast heart-shaped plain of nitrogen ice",
+        "Flew past Arrokoth on 1 January 2019"
+      ]
+    },
+    "juno": {
+      "name": "Juno",
+      "summary": "A solar-powered spacecraft in polar orbit around Jupiter, probing beneath the planet's clouds.",
+      "objectives": [
+        "Understand Jupiter's origin and evolution",
+        "Map its gravity and magnetic fields",
+        "Measure water and ammonia deep in its atmosphere",
+        "Study its polar auroras"
+      ],
+      "highlights": [
+        "Arrived at Jupiter in July 2016",
+        "The first spacecraft to study Jupiter from a polar orbit",
+        "Made close flybys of the moons Ganymede, Europa and Io during its extended mission"
+      ]
+    },
+    "perseverance": {
+      "name": "Mars Perseverance Rover",
+      "summary": "A car-sized rover exploring Jezero Crater, an ancient lake bed, searching for signs of past microbial life and collecting samples.",
+      "objectives": [
+        "Search for signs of ancient microbial life",
+        "Characterize the climate and geology of Mars",
+        "Collect and seal rock and soil samples for possible return to Earth",
+        "Test technologies for future human exploration"
+      ],
+      "highlights": [
+        "Landed in Jezero Crater on 18 February 2021",
+        "Carried the Ingenuity helicopter, which made the first powered, controlled flight on another planet",
+        "Its MOXIE experiment produced oxygen from the Martian atmosphere"
+      ]
+    },
+    "jwst": {
+      "name": "James Webb Space Telescope",
+      "summary": "The largest and most powerful space telescope ever launched, observing the universe in infrared light from about 1.5 million km away from Earth.",
+      "objectives": [
+        "Observe the first galaxies that formed after the Big Bang",
+        "Study how stars and planetary systems form",
+        "Analyze the atmospheres of exoplanets"
+      ],
+      "highlights": [
+        "Launched on an Ariane 5 rocket on 25 December 2021",
+        "Its 6.5-meter primary mirror is made of 18 gold-coated segments",
+        "Released its first full-color images on 12 July 2022"
+      ]
+    },
+    "artemis": {
+      "name": "Artemis Program",
+      "summary": "NASA's program, with international partners, to return humans to the Moon and build a long-term presence there as a step toward Mars.",
+      "objectives": [
+        "Land astronauts near the lunar south pole",
+        "Establish sustainable lunar exploration together with partners",
+        "Prepare for future crewed missions to Mars"
+      ],
+      "highlights": [
+        "Artemis I flew the uncrewed Orion spacecraft around the Moon from 16 November to 11 December 2022",
+        "Artemis II is planned to send four astronauts around the Moon",
+        "Partners include ESA, JAXA and the Canadian Space Agency"
+      ]
+    },
+    "parker": {
+      "name": "Parker Solar Probe",
+      "summary": "The first spacecraft to fly through the Sun's outer atmosphere, the corona.",
+      "objectives": [
+        "Trace how energy and heat move through the solar corona",
+        "Discover what accelerates the solar wind",
+        "Study solar energetic particles"
+      ],
+      "highlights": [
+        "Launched on 12 August 2018",
+        "Passed about 6.1 million km from the solar surface on 24 December 2024",
+        "The fastest human-made object, reaching about 690,000 km/h"
+      ]
+    },
+    "chandrayaan3": {
+      "name": "Chandrayaan-3",
+      "summary": "India's lunar mission that made the first soft landing near the Moon's south pole.",
+      "objectives": [
+        "Demonstrate a safe, soft landing on the Moon",
+        "Operate a rover on the lunar surface",
+        "Conduct scientific experiments on site"
+      ],
+      "highlights": [
+        "Launched on 14 July 2023",
+        "The Vikram lander touched down on 23 August 2023, making India the fourth country to soft-land on the Moon",
+        "The Pragyan rover confirmed the presence of sulfur near the lunar south pole"
+      ]
+    }
+  }
+}

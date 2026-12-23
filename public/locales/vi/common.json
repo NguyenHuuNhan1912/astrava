@@ -1,0 +1,188 @@
+{
+  "brand": {
+    "name": "Space Explorer",
+    "tagline": "Hành trình tương tác xuyên Hệ Mặt Trời và xa hơn nữa"
+  },
+  "nav": {
+    "explore": "Khám phá",
+    "solarSystem": "Hệ Mặt Trời",
+    "universe": "Vũ trụ",
+    "missions": "Sứ mệnh",
+    "about": "Giới thiệu",
+    "compare": "So sánh",
+    "menu": "Menu",
+    "mainNavigation": "Điều hướng chính",
+    "skipToContent": "Chuyển đến nội dung",
+    "home": "Trang chủ Space Explorer"
+  },
+  "actions": {
+    "search": "Tìm kiếm",
+    "close": "Đóng",
+    "explorePlanet": "Khám phá hành tinh",
+    "exploreDetail": "Khám phá chi tiết",
+    "viewIn3d": "Xem trong 3D",
+    "back": "Quay lại",
+    "previous": "Trước",
+    "next": "Tiếp",
+    "resetCamera": "Đặt lại camera",
+    "zoomIn": "Phóng to",
+    "zoomOut": "Thu nhỏ",
+    "resume": "Tiếp tục quỹ đạo",
+    "pause": "Tạm dừng quỹ đạo",
+    "settings": "Cài đặt cảnh",
+    "retry": "Thử lại",
+    "learnMore": "Tìm hiểu thêm",
+    "openMenu": "Mở menu",
+    "jumpToToday": "Về hôm nay",
+    "showShortcuts": "Phím tắt",
+    "goHome": "Quay lại Hệ Mặt Trời",
+    "clearFilters": "Xóa bộ lọc",
+    "viewDetails": "Xem chi tiết",
+    "openSource": "Mở trang nguồn",
+    "deselect": "Bỏ chọn"
+  },
+  "language": {
+    "label": "Ngôn ngữ",
+    "changed": "Đã chuyển ngôn ngữ sang {{language}}"
+  },
+  "sound": {
+    "enable": "Bật âm thanh nền",
+    "disable": "Tắt âm thanh nền",
+    "unavailable": "Trình duyệt này không hỗ trợ âm thanh",
+    "on": "Âm thanh nền đã bật",
+    "off": "Âm thanh nền đã tắt"
+  },
+  "fullscreen": {
+    "enter": "Vào toàn màn hình",
+    "exit": "Thoát toàn màn hình",
+    "unsupported": "Thiết bị này không hỗ trợ toàn màn hình",
+    "failed": "Không thể chuyển chế độ toàn màn hình"
+  },
+  "explore": {
+    "modeLabel": "Chế độ khám phá",
+    "modeOverview": "Tổng quan hệ thống",
+    "modeFocus": "Đang theo dõi {{name}}",
+    "modeTravel": "Đang bay tới {{name}}",
+    "scaleNotice": "Không theo tỷ lệ thực",
+    "scaleNoticeDetail": "Khoảng cách và kích thước được nén lại để mọi hành tinh đều hiển thị rõ. Vị trí được tính từ các yếu tố quỹ đạo thực cho ngày mô phỏng.",
+    "simulatedDate": "Ngày mô phỏng",
+    "speedValue": "{{value}} ngày/giây",
+    "paused": "Đã tạm dừng",
+    "hint": "Kéo để xoay · Cuộn để thu phóng · Kéo chuột phải để di chuyển · Nhấp vào một hành tinh",
+    "hintTouch": "Kéo để xoay · Chụm để thu phóng · Hai ngón để di chuyển · Chạm vào một hành tinh",
+    "loadingScene": "Đang chuẩn bị Hệ Mặt Trời…",
+    "textureFallback": "Một số kết cấu không tải được nên bề mặt được tạo thủ tục sẽ hiển thị thay thế.",
+    "contextLost": "Khung nhìn 3D bị trình điều khiển đồ họa làm gián đoạn.",
+    "webglUnavailable": "Không có đồ họa 3D",
+    "webglUnavailableDetail": "Trình duyệt hoặc thiết bị của bạn không hỗ trợ WebGL. Bạn vẫn có thể xem mọi hành tinh và dữ liệu của chúng.",
+    "bodyStrip": "Thiên thể"
+  },
+  "settings": {
+    "title": "Cài đặt cảnh",
+    "display": "Hiển thị",
+    "simulation": "Mô phỏng",
+    "showOrbits": "Đường quỹ đạo",
+    "showLabels": "Nhãn",
+    "showAsteroids": "Vành đai tiểu hành tinh",
+    "distanceScale": "Khoảng cách quỹ đạo",
+    "sizeScale": "Kích thước hành tinh",
+    "timeSpeed": "Tốc độ thời gian",
+    "quality": "Chất lượng kết xuất",
+    "qualityAuto": "Tự động",
+    "qualityHigh": "Cao",
+    "qualityMedium": "Cân bằng",
+    "qualityLow": "Hiệu năng",
+    "units": "Đơn vị",
+    "unitsMetric": "Hệ mét",
+    "unitsImperial": "Hệ Anh – Mỹ",
+    "reset": "Khôi phục mặc định"
+  },
+  "search": {
+    "title": "Tìm kiếm trong vũ trụ",
+    "placeholder": "Tìm hành tinh, vệ tinh, sao, thiên hà…",
+    "noResults": "Không có kết quả cho “{{query}}”",
+    "hint": "Thử “Sao Thổ”, “Europa”, “Andromeda” hoặc “Voyager”",
+    "navigate": "để di chuyển",
+    "select": "để chọn",
+    "shortcut": "Tìm kiếm",
+    "available3d": "Có 3D",
+    "groups": {
+      "bodies": "Hệ Mặt Trời",
+      "moons": "Vệ tinh",
+      "smallBodies": "Hành tinh lùn & vùng",
+      "stars": "Sao",
+      "galaxies": "Thiên hà",
+      "nebulae": "Tinh vân",
+      "blackHoles": "Lỗ đen",
+      "exoplanets": "Ngoại hành tinh",
+      "missions": "Sứ mệnh",
+      "categories": "Danh mục"
+    }
+  },
+  "shortcuts": {
+    "title": "Phím tắt",
+    "search": "Mở tìm kiếm",
+    "close": "Đóng bảng / bỏ chọn",
+    "reset": "Đặt lại camera",
+    "pause": "Tạm dừng hoặc tiếp tục quỹ đạo",
+    "zoom": "Phóng to / thu nhỏ",
+    "selectBody": "Chọn Mặt Trời (0) hoặc hành tinh 1–8",
+    "labels": "Bật/tắt nhãn",
+    "orbits": "Bật/tắt đường quỹ đạo",
+    "fullscreen": "Bật/tắt toàn màn hình",
+    "help": "Hiện trợ giúp này",
+    "prevNext": "Hành tinh trước / sau (chế độ chi tiết)"
+  },
+  "units": {
+    "au": "{{value}} AU",
+    "auRange": "{{min}}–{{max}} AU",
+    "lightYears": "{{value}} năm ánh sáng",
+    "lightMinutes": "{{value}} phút ánh sáng",
+    "solarMasses": "{{value}} khối lượng Mặt Trời",
+    "earthMasses": "{{value}} khối lượng Trái Đất",
+    "approx": "≈ {{value}}",
+    "retrograde": "nghịch hành",
+    "acceleration": "{{value}} m/s²",
+    "density": "{{value}} kg/m³",
+    "speed": "{{value}} km/s",
+    "degrees": "{{value}}°",
+    "relativeEarth": "{{value}} × Trái Đất",
+    "range": "{{min}}–{{max}}",
+    "years": "{{value}} năm"
+  },
+  "loading": {
+    "generic": "Đang tải…"
+  },
+  "errors": {
+    "title": "Đã xảy ra sự cố",
+    "generic": "Đã xảy ra lỗi không mong muốn.",
+    "notFoundTitle": "Lạc giữa không gian",
+    "notFoundBody": "Trang bạn đang tìm đã trôi ra ngoài rìa bản đồ.",
+    "objectNotFound": "Chúng tôi không tìm thấy đối tượng đó."
+  },
+  "footer": {
+    "credits": "Kết cấu hành tinh © Solar System Scope (CC BY 4.0) · Hình ảnh do NASA, ESA, CSA và STScI cung cấp",
+    "dataNote": "Mô phỏng phục vụ giáo dục — không theo tỷ lệ thực."
+  },
+  "about": {
+    "eyebrow": "Về dự án",
+    "title": "Một vũ trụ thu nhỏ ngay trong trình duyệt",
+    "intro": "Space Explorer là trải nghiệm thiên văn tương tác. Bay qua mô hình 3D của Hệ Mặt Trời, so sánh các hành tinh, khám phá vũ trụ rộng lớn hơn và theo dõi những sứ mệnh mang tính bước ngoặt — bằng mười ngôn ngữ.",
+    "scaleTitle": "Tỷ lệ và độ chính xác",
+    "scaleBody": "Khoảng cách trong Hệ Mặt Trời là khổng lồ so với kích thước các hành tinh: theo tỷ lệ thực, Trái Đất sẽ quay quanh Mặt Trời ở khoảng cách hơn 100 lần đường kính Mặt Trời và gần như không thể nhìn thấy. Để mọi thế giới đều hiển thị, cảnh 3D nén khoảng cách và kích thước. Vị trí các hành tinh được tính từ các yếu tố quỹ đạo J2000 do NASA JPL công bố, tốc độ quỹ đạo tuân theo chu kỳ quỹ đạo thực, còn chuyển động tự quay được làm chậm lại để dễ quan sát.",
+    "dataTitle": "Nguồn dữ liệu",
+    "dataBody": "Dữ liệu hành tinh lấy từ NASA Planetary Fact Sheet và NASA Science. Số lượng vệ tinh phản ánh các phát hiện đã được xác nhận tính đến {{date}}. Trạng thái sứ mệnh là bản tổng hợp tại một thời điểm, không phải dữ liệu đo từ xa trực tiếp.",
+    "sources": {
+      "factSheet": "NASA Planetary Fact Sheet",
+      "jpl": "NASA JPL — Vị trí gần đúng của các hành tinh",
+      "science": "NASA Science — Hệ Mặt Trời và Vũ trụ",
+      "exoplanetArchive": "NASA Exoplanet Archive"
+    },
+    "creditsTitle": "Ghi công hình ảnh và kết cấu",
+    "texturesCredit": "Kết cấu hành tinh: Solar System Scope, dựa trên dữ liệu sứ mệnh của NASA — cấp phép theo CC BY 4.0.",
+    "imagesCredit": "Ảnh thiên văn và hình minh họa của họa sĩ: NASA, ESA, CSA, STScI, JPL-Caltech, SDO và Space Science Institute, qua Thư viện Hình ảnh và Video của NASA.",
+    "techTitle": "Xây dựng bằng",
+    "shortcutsTitle": "Phím tắt",
+    "snapshot": "Dữ liệu tại thời điểm: {{date}}"
+  }
+}

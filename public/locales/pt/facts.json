@@ -1,0 +1,33 @@
+{
+  "eyebrow": "Curiosidades de astronomia",
+  "title": "Você sabia?",
+  "another": "Outra curiosidade",
+  "source": "Fonte: {{source}}",
+  "position": "Curiosidade {{index}} de {{total}}",
+  "items": {
+    "venusDay": "Um dia em Vênus é mais longo do que o seu ano: leva cerca de 243 dias terrestres para girar uma vez em torno do seu eixo, mas apenas cerca de 225 dias terrestres para orbitar o Sol.",
+    "sunMass": "O Sol contém cerca de 99,8% de toda a massa do sistema solar.",
+    "sunlightTravel": "A luz do Sol leva cerca de 8 minutos e 20 segundos para viajar do Sol até a Terra.",
+    "olympusMons": "O Monte Olimpo, em Marte, é o maior vulcão do sistema solar — cerca de três vezes mais alto do que o Monte Everest.",
+    "greatRedSpot": "A Grande Mancha Vermelha de Júpiter é uma tempestade mais larga do que a Terra, observada há mais de 150 anos.",
+    "saturnDensity": "Saturno é o único planeta cuja densidade média é inferior à da água.",
+    "uranusTilt": "Urano é inclinado cerca de 98 graus, por isso orbita o Sol rolando de lado.",
+    "neptuneWinds": "Netuno tem os ventos mais rápidos medidos no sistema solar, com mais de 2.000 km/h.",
+    "moonDrift": "A Lua afasta-se da Terra cerca de 3,8 centímetros por ano.",
+    "venusHottest": "Vênus, e não Mercúrio, é o planeta mais quente, com uma temperatura média à superfície de cerca de 464 °C.",
+    "lightYear": "Um ano-luz — a distância que a luz percorre num ano — equivale a cerca de 9,46 trilhões de quilômetros.",
+    "proxima": "A estrela mais próxima do Sol, Proxima Centauri, está a cerca de 4,24 anos-luz.",
+    "milkyWayStars": "A Via Láctea contém entre 100 e 400 bilhões de estrelas, segundo as estimativas.",
+    "universeAge": "O universo tem cerca de 13,8 bilhões de anos.",
+    "voyagerDistance": "A Voyager 1, lançada em 1977, é o objeto feito pelo ser humano mais distante e viaja pelo espaço interestelar.",
+    "neutronStar": "Um pedaço de matéria de estrela de nêutrons do tamanho de um cubo de açúcar pesaria cerca de um bilhão de toneladas na Terra.",
+    "footprints": "As pegadas deixadas pelos astronautas da Apollo podem durar milhões de anos, porque a Lua não tem vento nem água que as erodam.",
+    "issSpeed": "A Estação Espacial Internacional viaja a cerca de 28.000 km/h e dá a volta à Terra aproximadamente a cada 90 minutos.",
+    "exoplanetCount": "Os astrônomos confirmaram mais de 6.000 planetas em órbita de outras estrelas.",
+    "firstBlackHoleImage": "A primeira imagem de um buraco negro — M87*, na galáxia Messier 87 — foi divulgada pelo Event Horizon Telescope em abril de 2019.",
+    "earthName": "A Terra é o único planeta do sistema solar que não recebeu o nome de uma divindade grega ou romana.",
+    "retrogradeRotation": "Vênus e Urano giram em sentido oposto ao da maioria dos outros planetas.",
+    "jupiterMass": "Júpiter tem mais do dobro da massa de todos os outros planetas do sistema solar juntos.",
+    "plutoSize": "Plutão é menor do que a Lua da Terra: cerca de 2.377 km de diâmetro, contra 3.475 km da Lua."
+  }
+}

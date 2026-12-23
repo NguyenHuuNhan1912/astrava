@@ -1,0 +1,188 @@
+{
+  "brand": {
+    "name": "Space Explorer",
+    "tagline": "An interactive journey through the solar system and beyond"
+  },
+  "nav": {
+    "explore": "Explore",
+    "solarSystem": "Solar System",
+    "universe": "Universe",
+    "missions": "Missions",
+    "about": "About",
+    "compare": "Compare",
+    "menu": "Menu",
+    "mainNavigation": "Main navigation",
+    "skipToContent": "Skip to content",
+    "home": "Space Explorer home"
+  },
+  "actions": {
+    "search": "Search",
+    "close": "Close",
+    "explorePlanet": "Explore planet",
+    "exploreDetail": "Explore in detail",
+    "viewIn3d": "View in 3D",
+    "back": "Back",
+    "previous": "Previous",
+    "next": "Next",
+    "resetCamera": "Reset camera",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "resume": "Resume orbits",
+    "pause": "Pause orbits",
+    "settings": "Scene settings",
+    "retry": "Try again",
+    "learnMore": "Learn more",
+    "openMenu": "Open menu",
+    "jumpToToday": "Jump to today",
+    "showShortcuts": "Keyboard shortcuts",
+    "goHome": "Back to the solar system",
+    "clearFilters": "Clear filters",
+    "viewDetails": "View details",
+    "openSource": "Open source page",
+    "deselect": "Deselect"
+  },
+  "language": {
+    "label": "Language",
+    "changed": "Language changed to {{language}}"
+  },
+  "sound": {
+    "enable": "Turn ambient sound on",
+    "disable": "Turn ambient sound off",
+    "unavailable": "Audio is not available in this browser",
+    "on": "Ambient sound on",
+    "off": "Ambient sound off"
+  },
+  "fullscreen": {
+    "enter": "Enter fullscreen",
+    "exit": "Exit fullscreen",
+    "unsupported": "Fullscreen is not supported on this device",
+    "failed": "Could not switch fullscreen mode"
+  },
+  "explore": {
+    "modeLabel": "Exploration mode",
+    "modeOverview": "System overview",
+    "modeFocus": "Following {{name}}",
+    "modeTravel": "Travelling to {{name}}",
+    "scaleNotice": "Not to scale",
+    "scaleNoticeDetail": "Distances and sizes are compressed so every planet stays visible. Positions are calculated from real orbital elements for the simulated date.",
+    "simulatedDate": "Simulated date",
+    "speedValue": "{{value}} days/s",
+    "paused": "Paused",
+    "hint": "Drag to rotate · Scroll to zoom · Right-drag to pan · Click a planet",
+    "hintTouch": "Drag to rotate · Pinch to zoom · Two fingers to pan · Tap a planet",
+    "loadingScene": "Preparing the solar system…",
+    "textureFallback": "Some textures could not be loaded, so procedural surfaces are shown instead.",
+    "contextLost": "The 3D view was interrupted by the graphics driver.",
+    "webglUnavailable": "3D graphics are unavailable",
+    "webglUnavailableDetail": "Your browser or device does not support WebGL. You can still browse every planet and its data.",
+    "bodyStrip": "Celestial bodies"
+  },
+  "settings": {
+    "title": "Scene settings",
+    "display": "Display",
+    "simulation": "Simulation",
+    "showOrbits": "Orbit paths",
+    "showLabels": "Labels",
+    "showAsteroids": "Asteroid belt",
+    "distanceScale": "Orbit spacing",
+    "sizeScale": "Planet size",
+    "timeSpeed": "Time speed",
+    "quality": "Render quality",
+    "qualityAuto": "Auto",
+    "qualityHigh": "High",
+    "qualityMedium": "Balanced",
+    "qualityLow": "Performance",
+    "units": "Units",
+    "unitsMetric": "Metric",
+    "unitsImperial": "Imperial",
+    "reset": "Restore defaults"
+  },
+  "search": {
+    "title": "Search the universe",
+    "placeholder": "Search planets, moons, stars, galaxies…",
+    "noResults": "No results for “{{query}}”",
+    "hint": "Try “Saturn”, “Europa”, “Andromeda” or “Voyager”",
+    "navigate": "to navigate",
+    "select": "to select",
+    "shortcut": "Search",
+    "available3d": "In 3D",
+    "groups": {
+      "bodies": "Solar system",
+      "moons": "Moons",
+      "smallBodies": "Dwarf planets & regions",
+      "stars": "Stars",
+      "galaxies": "Galaxies",
+      "nebulae": "Nebulae",
+      "blackHoles": "Black holes",
+      "exoplanets": "Exoplanets",
+      "missions": "Missions",
+      "categories": "Categories"
+    }
+  },
+  "shortcuts": {
+    "title": "Keyboard shortcuts",
+    "search": "Open search",
+    "close": "Close panel / deselect",
+    "reset": "Reset camera",
+    "pause": "Pause or resume orbits",
+    "zoom": "Zoom in / out",
+    "selectBody": "Focus the Sun (0) or planets 1–8",
+    "labels": "Toggle labels",
+    "orbits": "Toggle orbit paths",
+    "fullscreen": "Toggle fullscreen",
+    "help": "Show this help",
+    "prevNext": "Previous / next planet (detail view)"
+  },
+  "units": {
+    "au": "{{value}} AU",
+    "auRange": "{{min}}–{{max}} AU",
+    "lightYears": "{{value}} light-years",
+    "lightMinutes": "{{value}} light-minutes",
+    "solarMasses": "{{value}} solar masses",
+    "earthMasses": "{{value}} Earth masses",
+    "approx": "≈ {{value}}",
+    "retrograde": "retrograde",
+    "acceleration": "{{value}} m/s²",
+    "density": "{{value}} kg/m³",
+    "speed": "{{value}} km/s",
+    "degrees": "{{value}}°",
+    "relativeEarth": "{{value}} × Earth",
+    "range": "{{min}}–{{max}}",
+    "years": "{{value}} years"
+  },
+  "loading": {
+    "generic": "Loading…"
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "generic": "An unexpected error occurred.",
+    "notFoundTitle": "Lost in space",
+    "notFoundBody": "The page you are looking for has drifted beyond the edge of the map.",
+    "objectNotFound": "We couldn't find that object."
+  },
+  "footer": {
+    "credits": "Planet textures © Solar System Scope (CC BY 4.0) · Imagery courtesy of NASA, ESA, CSA and STScI",
+    "dataNote": "Educational visualization — not to scale."
+  },
+  "about": {
+    "eyebrow": "About the project",
+    "title": "A miniature universe in your browser",
+    "intro": "Space Explorer is an interactive astronomy experience. Fly through a 3D model of the solar system, compare planets, browse the wider universe and follow landmark missions — in ten languages.",
+    "scaleTitle": "Scale and accuracy",
+    "scaleBody": "Distances in the solar system are enormous compared with the planets themselves: at true scale, Earth would orbit more than 100 Sun-widths away from the Sun and would be barely visible. To keep every world visible, the 3D scene compresses distances and sizes. Planet positions are calculated from J2000 orbital elements published by NASA JPL, and orbital speeds follow real orbital periods, while axial rotation is slowed down for readability.",
+    "dataTitle": "Data sources",
+    "dataBody": "Planetary data comes from the NASA Planetary Fact Sheet and NASA Science. Moon counts reflect confirmed discoveries as of {{date}}. Mission statuses are a curated snapshot, not live telemetry.",
+    "sources": {
+      "factSheet": "NASA Planetary Fact Sheet",
+      "jpl": "NASA JPL — Approximate positions of the planets",
+      "science": "NASA Science — Solar System and Universe",
+      "exoplanetArchive": "NASA Exoplanet Archive"
+    },
+    "creditsTitle": "Image and texture credits",
+    "texturesCredit": "Planet textures: Solar System Scope, based on NASA mission data — licensed under CC BY 4.0.",
+    "imagesCredit": "Astronomical photographs and artist concepts: NASA, ESA, CSA, STScI, JPL-Caltech, SDO and the Space Science Institute, via the NASA Image and Video Library.",
+    "techTitle": "Built with",
+    "shortcutsTitle": "Keyboard shortcuts",
+    "snapshot": "Data snapshot: {{date}}"
+  }
+}

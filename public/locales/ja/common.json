@@ -1,0 +1,188 @@
+{
+  "brand": {
+    "name": "Space Explorer",
+    "tagline": "太陽系とその先へ、インタラクティブな宇宙の旅"
+  },
+  "nav": {
+    "explore": "探索",
+    "solarSystem": "太陽系",
+    "universe": "宇宙",
+    "missions": "ミッション",
+    "about": "概要",
+    "compare": "比較",
+    "menu": "メニュー",
+    "mainNavigation": "メインナビゲーション",
+    "skipToContent": "本文へスキップ",
+    "home": "Space Explorer ホーム"
+  },
+  "actions": {
+    "search": "検索",
+    "close": "閉じる",
+    "explorePlanet": "惑星を探索",
+    "exploreDetail": "詳しく見る",
+    "viewIn3d": "3Dで見る",
+    "back": "戻る",
+    "previous": "前へ",
+    "next": "次へ",
+    "resetCamera": "カメラをリセット",
+    "zoomIn": "拡大",
+    "zoomOut": "縮小",
+    "resume": "公転を再開",
+    "pause": "公転を一時停止",
+    "settings": "シーン設定",
+    "retry": "もう一度試す",
+    "learnMore": "詳細を見る",
+    "openMenu": "メニューを開く",
+    "jumpToToday": "今日に移動",
+    "showShortcuts": "キーボードショートカット",
+    "goHome": "太陽系に戻る",
+    "clearFilters": "フィルターをクリア",
+    "viewDetails": "詳細を見る",
+    "openSource": "出典ページを開く",
+    "deselect": "選択を解除"
+  },
+  "language": {
+    "label": "言語",
+    "changed": "言語を{{language}}に変更しました"
+  },
+  "sound": {
+    "enable": "環境音をオンにする",
+    "disable": "環境音をオフにする",
+    "unavailable": "このブラウザでは音声を利用できません",
+    "on": "環境音をオンにしました",
+    "off": "環境音をオフにしました"
+  },
+  "fullscreen": {
+    "enter": "全画面表示にする",
+    "exit": "全画面表示を終了",
+    "unsupported": "このデバイスは全画面表示に対応していません",
+    "failed": "全画面表示を切り替えられませんでした"
+  },
+  "explore": {
+    "modeLabel": "探索モード",
+    "modeOverview": "太陽系の全体表示",
+    "modeFocus": "{{name}}を追跡中",
+    "modeTravel": "{{name}}へ移動中",
+    "scaleNotice": "縮尺は正確ではありません",
+    "scaleNoticeDetail": "すべての惑星が見えるよう、距離と大きさを圧縮して表示しています。位置はシミュレーション日付の実際の軌道要素から計算しています。",
+    "simulatedDate": "シミュレーション日付",
+    "speedValue": "{{value}} 日/秒",
+    "paused": "一時停止中",
+    "hint": "ドラッグで回転 · スクロールでズーム · 右ドラッグで移動 · 惑星をクリック",
+    "hintTouch": "ドラッグで回転 · ピンチでズーム · 2本指で移動 · 惑星をタップ",
+    "loadingScene": "太陽系を準備しています…",
+    "textureFallback": "一部のテクスチャを読み込めなかったため、代わりに自動生成した表面を表示しています。",
+    "contextLost": "グラフィックドライバーにより3D表示が中断されました。",
+    "webglUnavailable": "3Dグラフィックスを利用できません",
+    "webglUnavailableDetail": "お使いのブラウザまたはデバイスはWebGLに対応していません。すべての惑星とそのデータは引き続きご覧いただけます。",
+    "bodyStrip": "天体"
+  },
+  "settings": {
+    "title": "シーン設定",
+    "display": "表示",
+    "simulation": "シミュレーション",
+    "showOrbits": "軌道",
+    "showLabels": "ラベル",
+    "showAsteroids": "小惑星帯",
+    "distanceScale": "軌道の間隔",
+    "sizeScale": "惑星の大きさ",
+    "timeSpeed": "時間の速さ",
+    "quality": "描画品質",
+    "qualityAuto": "自動",
+    "qualityHigh": "高",
+    "qualityMedium": "バランス",
+    "qualityLow": "パフォーマンス優先",
+    "units": "単位",
+    "unitsMetric": "メートル法",
+    "unitsImperial": "ヤード・ポンド法",
+    "reset": "初期設定に戻す"
+  },
+  "search": {
+    "title": "宇宙を検索",
+    "placeholder": "惑星、衛星、恒星、銀河を検索…",
+    "noResults": "「{{query}}」の検索結果はありません",
+    "hint": "「土星」「エウロパ」「アンドロメダ」「ボイジャー」などを試してみてください",
+    "navigate": "で移動",
+    "select": "で選択",
+    "shortcut": "検索",
+    "available3d": "3D対応",
+    "groups": {
+      "bodies": "太陽系",
+      "moons": "衛星",
+      "smallBodies": "準惑星・領域",
+      "stars": "恒星",
+      "galaxies": "銀河",
+      "nebulae": "星雲",
+      "blackHoles": "ブラックホール",
+      "exoplanets": "系外惑星",
+      "missions": "ミッション",
+      "categories": "カテゴリー"
+    }
+  },
+  "shortcuts": {
+    "title": "キーボードショートカット",
+    "search": "検索を開く",
+    "close": "パネルを閉じる / 選択を解除",
+    "reset": "カメラをリセット",
+    "pause": "公転の一時停止 / 再開",
+    "zoom": "拡大 / 縮小",
+    "selectBody": "太陽 (0) または惑星 1–8 に注目",
+    "labels": "ラベルの表示切り替え",
+    "orbits": "軌道の表示切り替え",
+    "fullscreen": "全画面表示の切り替え",
+    "help": "このヘルプを表示",
+    "prevNext": "前 / 次の惑星 (詳細表示)"
+  },
+  "units": {
+    "au": "{{value}} au",
+    "auRange": "{{min}}–{{max}} au",
+    "lightYears": "{{value}} 光年",
+    "lightMinutes": "{{value}} 光分",
+    "solarMasses": "太陽質量の{{value}}倍",
+    "earthMasses": "地球質量の{{value}}倍",
+    "approx": "約 {{value}}",
+    "retrograde": "逆行",
+    "acceleration": "{{value}} m/s²",
+    "density": "{{value}} kg/m³",
+    "speed": "{{value}} km/s",
+    "degrees": "{{value}}°",
+    "relativeEarth": "地球の{{value}}倍",
+    "range": "{{min}}～{{max}}",
+    "years": "{{value}}年"
+  },
+  "loading": {
+    "generic": "読み込み中…"
+  },
+  "errors": {
+    "title": "問題が発生しました",
+    "generic": "予期しないエラーが発生しました。",
+    "notFoundTitle": "宇宙で迷子になりました",
+    "notFoundBody": "お探しのページは、地図の果てへ漂っていってしまったようです。",
+    "objectNotFound": "その天体は見つかりませんでした。"
+  },
+  "footer": {
+    "credits": "惑星テクスチャ © Solar System Scope (CC BY 4.0) · 画像提供: NASA、ESA、CSA、STScI",
+    "dataNote": "教育目的の可視化です。縮尺は正確ではありません。"
+  },
+  "about": {
+    "eyebrow": "プロジェクトについて",
+    "title": "ブラウザの中の小さな宇宙",
+    "intro": "Space Explorer は、インタラクティブな天文体験です。太陽系の3Dモデルの中を飛び回り、惑星を比べ、より広い宇宙を見渡し、歴史に残るミッションをたどれます。10の言語に対応しています。",
+    "scaleTitle": "縮尺と正確さ",
+    "scaleBody": "太陽系の距離は、惑星自体の大きさに比べてはるかに大きなものです。実際の縮尺では、地球は太陽の直径の100倍以上も離れた場所を公転し、ほとんど見えなくなってしまいます。すべての天体を見えるようにするため、3Dシーンでは距離と大きさを圧縮しています。惑星の位置はNASA JPLが公開しているJ2000軌道要素から計算し、公転速度は実際の公転周期に従っています。一方、自転は見やすいように遅くしています。",
+    "dataTitle": "データの出典",
+    "dataBody": "惑星のデータはNASA Planetary Fact SheetとNASA Scienceによるものです。衛星の数は、{{date}}時点で確認されている発見数を反映しています。ミッションの状況は厳選した時点のスナップショットであり、リアルタイムのテレメトリではありません。",
+    "sources": {
+      "factSheet": "NASA Planetary Fact Sheet",
+      "jpl": "NASA JPL — 惑星の近似位置",
+      "science": "NASA Science — 太陽系と宇宙",
+      "exoplanetArchive": "NASA Exoplanet Archive"
+    },
+    "creditsTitle": "画像とテクスチャのクレジット",
+    "texturesCredit": "惑星テクスチャ: Solar System Scope。NASAのミッションデータに基づき、CC BY 4.0のライセンスで提供されています。",
+    "imagesCredit": "天体写真とアーティストによる想像図: NASA、ESA、CSA、STScI、JPL-Caltech、SDO、Space Science Institute (NASA Image and Video Library経由)。",
+    "techTitle": "使用技術",
+    "shortcutsTitle": "キーボードショートカット",
+    "snapshot": "データのスナップショット: {{date}}"
+  }
+}

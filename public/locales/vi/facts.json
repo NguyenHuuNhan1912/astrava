@@ -1,0 +1,33 @@
+{
+  "eyebrow": "Sự thật thiên văn",
+  "title": "Bạn có biết?",
+  "another": "Sự thật khác",
+  "source": "Nguồn: {{source}}",
+  "position": "Sự thật {{index}} trên {{total}}",
+  "items": {
+    "venusDay": "Một ngày trên Sao Kim dài hơn một năm của nó: mất khoảng 243 ngày Trái Đất để tự quay một vòng quanh trục, nhưng chỉ khoảng 225 ngày Trái Đất để quay quanh Mặt Trời.",
+    "sunMass": "Mặt Trời chứa khoảng 99,8% tổng khối lượng của Hệ Mặt Trời.",
+    "sunlightTravel": "Ánh sáng Mặt Trời mất khoảng 8 phút 20 giây để đi từ Mặt Trời đến Trái Đất.",
+    "olympusMons": "Olympus Mons trên Sao Hỏa là ngọn núi lửa lớn nhất Hệ Mặt Trời — cao gấp khoảng ba lần đỉnh Everest.",
+    "greatRedSpot": "Vết Đỏ Lớn của Sao Mộc là một cơn bão rộng hơn Trái Đất, đã được quan sát hơn 150 năm.",
+    "saturnDensity": "Sao Thổ là hành tinh duy nhất có khối lượng riêng trung bình thấp hơn nước.",
+    "uranusTilt": "Sao Thiên Vương nghiêng khoảng 98 độ nên nó quay quanh Mặt Trời như đang lăn nghiêng.",
+    "neptuneWinds": "Sao Hải Vương có những cơn gió nhanh nhất từng đo được trong Hệ Mặt Trời, vượt 2.000 km/h.",
+    "moonDrift": "Mặt Trăng đang dần rời xa Trái Đất khoảng 3,8 centimet mỗi năm.",
+    "venusHottest": "Sao Kim, chứ không phải Sao Thủy, là hành tinh nóng nhất, với nhiệt độ bề mặt trung bình khoảng 464 °C.",
+    "lightYear": "Một năm ánh sáng — quãng đường ánh sáng đi được trong một năm — dài khoảng 9,46 nghìn tỷ kilômét.",
+    "proxima": "Ngôi sao gần Mặt Trời nhất, Proxima Centauri, cách chúng ta khoảng 4,24 năm ánh sáng.",
+    "milkyWayStars": "Dải Ngân Hà chứa ước tính từ 100 đến 400 tỷ ngôi sao.",
+    "universeAge": "Vũ trụ có tuổi khoảng 13,8 tỷ năm.",
+    "voyagerDistance": "Voyager 1, phóng năm 1977, là vật thể nhân tạo ở xa nhất và đang du hành trong không gian giữa các vì sao.",
+    "neutronStar": "Một mẩu vật chất sao neutron cỡ viên đường sẽ nặng khoảng một tỷ tấn trên Trái Đất.",
+    "footprints": "Dấu chân các phi hành gia Apollo để lại có thể tồn tại hàng triệu năm, vì Mặt Trăng không có gió hay nước để làm chúng mòn đi.",
+    "issSpeed": "Trạm Vũ trụ Quốc tế di chuyển với tốc độ khoảng 28.000 km/h và quay quanh Trái Đất khoảng mỗi 90 phút.",
+    "exoplanetCount": "Các nhà thiên văn đã xác nhận hơn 6.000 hành tinh quay quanh những ngôi sao khác.",
+    "firstBlackHoleImage": "Bức ảnh đầu tiên về một lỗ đen — M87*, trong thiên hà Messier 87 — được Event Horizon Telescope công bố vào tháng 4 năm 2019.",
+    "earthName": "Trái Đất là hành tinh duy nhất trong Hệ Mặt Trời không được đặt theo tên một vị thần Hy Lạp hay La Mã.",
+    "retrogradeRotation": "Sao Kim và Sao Thiên Vương tự quay theo chiều ngược với hầu hết các hành tinh khác.",
+    "jupiterMass": "Sao Mộc có khối lượng lớn hơn hai lần tổng khối lượng của tất cả các hành tinh còn lại trong Hệ Mặt Trời.",
+    "plutoSize": "Sao Diêm Vương nhỏ hơn Mặt Trăng của Trái Đất: đường kính khoảng 2.377 km, so với 3.475 km của Mặt Trăng."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "eyebrow": "Datos astronómicos",
+  "title": "¿Sabías que…?",
+  "another": "Otro dato",
+  "source": "Fuente: {{source}}",
+  "position": "Dato {{index}} de {{total}}",
+  "items": {
+    "venusDay": "Un día en Venus es más largo que su año: tarda unos 243 días terrestres en girar una vez sobre su eje, pero solo unos 225 días terrestres en orbitar alrededor del Sol.",
+    "sunMass": "El Sol contiene alrededor del 99,8 % de toda la masa del sistema solar.",
+    "sunlightTravel": "La luz del Sol tarda unos 8 minutos y 20 segundos en viajar desde el Sol hasta la Tierra.",
+    "olympusMons": "El Monte Olimpo de Marte es el mayor volcán del sistema solar: unas tres veces más alto que el Everest.",
+    "greatRedSpot": "La Gran Mancha Roja de Júpiter es una tormenta más ancha que la Tierra que se observa desde hace más de 150 años.",
+    "saturnDensity": "Saturno es el único planeta cuya densidad media es inferior a la del agua.",
+    "uranusTilt": "Urano está inclinado unos 98 grados, por lo que orbita alrededor del Sol rodando sobre su costado.",
+    "neptuneWinds": "Neptuno tiene los vientos más rápidos medidos en el sistema solar, de más de 2000 km/h.",
+    "moonDrift": "La Luna se aleja de la Tierra unos 3,8 centímetros cada año.",
+    "venusHottest": "Venus, y no Mercurio, es el planeta más caliente, con una temperatura superficial media de unos 464 °C.",
+    "lightYear": "Un año luz, la distancia que recorre la luz en un año, equivale a unos 9,46 billones de kilómetros.",
+    "proxima": "La estrella más cercana al Sol, Próxima Centauri, está a unos 4,24 años luz.",
+    "milkyWayStars": "Se estima que la Vía Láctea contiene entre 100 000 y 400 000 millones de estrellas.",
+    "universeAge": "El universo tiene unos 13 800 millones de años.",
+    "voyagerDistance": "La Voyager 1, lanzada en 1977, es el objeto fabricado por el ser humano más lejano y viaja por el espacio interestelar.",
+    "neutronStar": "Un trozo de material de estrella de neutrones del tamaño de un terrón de azúcar pesaría en la Tierra unos mil millones de toneladas.",
+    "footprints": "Las huellas que dejaron los astronautas del Apolo podrían durar millones de años, porque en la Luna no hay viento ni agua que las erosionen.",
+    "issSpeed": "La Estación Espacial Internacional viaja a unos 28 000 km/h y da la vuelta a la Tierra aproximadamente cada 90 minutos.",
+    "exoplanetCount": "Los astrónomos han confirmado más de 6000 planetas que orbitan otras estrellas.",
+    "firstBlackHoleImage": "La primera imagen de un agujero negro, M87*, en la galaxia Messier 87, fue publicada por el Event Horizon Telescope en abril de 2019.",
+    "earthName": "La Tierra es el único planeta del sistema solar que no lleva el nombre de una deidad griega o romana.",
+    "retrogradeRotation": "Venus y Urano giran en sentido contrario al de la mayoría de los demás planetas.",
+    "jupiterMass": "Júpiter tiene más del doble de masa que todos los demás planetas del sistema solar juntos.",
+    "plutoSize": "Plutón es más pequeño que la Luna de la Tierra: unos 2377 km de diámetro, frente a los 3475 km de la Luna."
+  }
+}

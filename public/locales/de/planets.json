@@ -1,0 +1,315 @@
+{
+  "classification": {
+    "star": "Gelber Zwergstern (G2V)",
+    "terrestrial": "Gesteinsplanet",
+    "gasGiant": "Gasriese",
+    "iceGiant": "Eisriese",
+    "moon": "Natürlicher Satellit"
+  },
+  "stats": {
+    "diameter": "Durchmesser",
+    "mass": "Masse",
+    "distance": "Entfernung von der Sonne",
+    "orbitalPeriod": "Umlaufzeit",
+    "rotationPeriod": "Rotationsperiode",
+    "dayLength": "Tageslänge",
+    "temperature": "Durchschnittstemperatur",
+    "surfaceTemperature": "Oberflächentemperatur",
+    "coreTemperature": "Kerntemperatur",
+    "moons": "Bekannte Monde",
+    "gravity": "Oberflächenschwerkraft",
+    "density": "Mittlere Dichte",
+    "escapeVelocity": "Fluchtgeschwindigkeit",
+    "axialTilt": "Achsneigung",
+    "age": "Alter",
+    "parent": "Umkreist",
+    "orbitDistance": "Entfernung vom Planeten",
+    "discovered": "Entdeckt",
+    "discoveredBy": "{{year}} · {{name}}",
+    "prehistoric": "Seit der Antike bekannt",
+    "eccentricity": "Bahnexzentrizität"
+  },
+  "sections": {
+    "overview": "Überblick",
+    "keyStats": "Wichtige Daten",
+    "composition": "Zusammensetzung",
+    "atmosphere": "Atmosphäre",
+    "surface": "Oberfläche & Merkmale",
+    "moons": "Bemerkenswerte Monde",
+    "facts": "Interessante Fakten",
+    "exploration": "Erforschung",
+    "missions": "Verwandte Missionen",
+    "noMoons": "{{name}} hat keine bekannten Monde."
+  },
+  "panel": {
+    "title": "Informationen zum Himmelskörper",
+    "moonOf": "Mond von {{planet}}",
+    "exploreParent": "{{planet}} erkunden",
+    "moonCountNote": "Die Mondzahlen geben bestätigte Entdeckungen Stand {{date}} wieder."
+  },
+  "detail": {
+    "backToSystem": "Sonnensystem",
+    "dragHint": "Ziehen zum Drehen · Scrollen oder Pinch zum Zoomen",
+    "scaleNote": "Mondentfernungen und -größen sind zur besseren Sichtbarkeit komprimiert.",
+    "showMoons": "Monde anzeigen",
+    "planetNav": "Planetennavigation",
+    "position": "{{index}} von {{total}}"
+  },
+  "overview": {
+    "eyebrow": "Unsere kosmische Nachbarschaft",
+    "title": "Das Sonnensystem",
+    "intro": "Ein Stern, acht Planeten und Hunderte von Monden, vor etwa 4,6 Milliarden Jahren aus einer kollabierenden Wolke aus Gas und Staub entstanden. Wähle eine Welt, um sie aus der Nähe zu erkunden.",
+    "sizeTitle": "Wahre relative Größen",
+    "sizeIntro": "Hier sind die Planeten im gleichen Maßstab dargestellt, mit ihren echten Äquatordurchmessern. Die Sonne wäre fast zehnmal so breit wie Jupiter.",
+    "compareCta": "Planeten vergleichen",
+    "openExplorer": "3D-Explorer öffnen",
+    "tabs": {
+      "overview": "Überblick",
+      "compare": "Vergleich"
+    }
+  },
+  "compare": {
+    "eyebrow": "Nebeneinander",
+    "title": "Planeten vergleichen",
+    "intro": "Wähle zwei oder mehr Planeten, um ihre physikalischen und orbitalen Eigenschaften zu vergleichen. Die Werte stammen aus dem NASA Planetary Fact Sheet.",
+    "select": "Zu vergleichende Planeten",
+    "minimum": "Wähle mindestens zwei Planeten zum Vergleichen aus.",
+    "logScale": "Logarithmische Skala",
+    "logScaleHint": "Nützlich, wenn sich Werte um Größenordnungen unterscheiden, etwa bei der Masse.",
+    "sizeTitle": "Größenvergleich (maßstabsgetreu)",
+    "chartsTitle": "Diagramme",
+    "tableTitle": "Datentabelle",
+    "property": "Eigenschaft",
+    "selectedCount": "{{count}} ausgewählt",
+    "temperatureNote": "Die Temperaturen sind Mittelwerte; die Venus ist wegen ihrer dichten Atmosphäre heißer als der Merkur.",
+    "rotationNote": "Die Rotationsperioden werden als Absolutwerte angezeigt; Venus und Uranus rotieren rückläufig."
+  },
+  "bodies": {
+    "sun": {
+      "name": "Sonne",
+      "tagline": "Der Stern im Herzen unseres Sonnensystems",
+      "description": "Die Sonne ist ein 4,6 Milliarden Jahre alter Stern – ein heißer, glühender Ball aus Wasserstoff und Helium im Zentrum unseres Sonnensystems. Ihre Schwerkraft hält das Sonnensystem zusammen, und ihre Energie erhält das Leben auf der Erde.",
+      "composition": "Etwa 73 % Wasserstoff und 25 % Helium (Massenanteile), dazu geringe Mengen schwererer Elemente wie Sauerstoff, Kohlenstoff, Neon und Eisen.",
+      "atmosphere": "Über der sichtbaren Oberfläche (der Photosphäre) liegen die Chromosphäre und die Korona, eine dünne äußere Atmosphäre, die auf mehr als eine Million Grad Celsius aufgeheizt ist.",
+      "surface": "Die Sonne hat keine feste Oberfläche. Ihre Photosphäre mit etwa 5.500 °C ist von Konvektionszellen, den sogenannten Granulen, sowie von dunklen Sonnenflecken und hellen Fackeln überzogen, die von Magnetfeldern geformt werden.",
+      "facts": [
+        "Die Sonne enthält etwa 99,8 % der Gesamtmasse des Sonnensystems.",
+        "Das Licht von der Sonnenoberfläche braucht etwa 8 Minuten und 20 Sekunden bis zur Erde.",
+        "Die Kernfusion im Kern wandelt Wasserstoff bei etwa 15 Millionen °C in Helium um."
+      ],
+      "exploration": [
+        "Die Parker Solar Probe kam der Sonnenoberfläche am 24. Dezember 2024 bis auf etwa 6,1 Millionen km nahe – so nah wie keine Raumsonde zuvor.",
+        "Das Solar Dynamics Observatory der NASA beobachtet die Sonne seit 2010 fast ununterbrochen.",
+        "Das ESA-NASA-Observatorium SOHO, 1995 gestartet, hat außerdem Tausende von Kometen entdeckt."
+      ]
+    },
+    "mercury": {
+      "name": "Merkur",
+      "tagline": "Der kleinste Planet und der sonnennächste",
+      "description": "Merkur ist der kleinste Planet unseres Sonnensystems und der Sonne am nächsten. Er ist nur etwas größer als der Erdmond und umrundet die Sonne alle 88 Erdtage – schneller als jeder andere Planet.",
+      "composition": "Ein Gesteinsplanet mit einem sehr großen Metallkern, der sich über etwa 85 % seines Radius erstreckt und von einem dünnen Gesteinsmantel und einer Kruste umgeben ist.",
+      "atmosphere": "Statt einer echten Atmosphäre hat Merkur eine dünne Exosphäre aus Atomen wie Sauerstoff, Natrium, Wasserstoff, Helium und Kalium, die durch den Sonnenwind und Mikrometeoriteneinschläge aus der Oberfläche herausgeschlagen werden.",
+      "surface": "Stark verkratert wie der Mond, mit langen Steilstufen (Lobate Scarps), die entstanden, als der Planet abkühlte und schrumpfte. Die Temperaturen schwanken von etwa 430 °C am Tag bis −180 °C in der Nacht.",
+      "facts": [
+        "Obwohl er der Sonne am nächsten ist, ist Merkur nicht der heißeste Planet – das ist die Venus.",
+        "Ein Sonnentag auf dem Merkur, von einem Sonnenaufgang zum nächsten, dauert etwa 176 Erdtage.",
+        "In dauerhaft beschatteten Kratern nahe den Polen des Merkur könnte Wassereis liegen."
+      ],
+      "exploration": [
+        "Mariner 10 flog 1974 und 1975 dreimal am Merkur vorbei.",
+        "MESSENGER war von 2011 bis 2015 die erste Raumsonde in einer Umlaufbahn um den Merkur.",
+        "Die ESA-JAXA-Mission BepiColombo startete 2018, um den Merkur aus der Umlaufbahn zu erforschen."
+      ]
+    },
+    "venus": {
+      "name": "Venus",
+      "tagline": "Der glühend heiße Zwilling der Erde",
+      "description": "Die Venus ist der zweite Planet von der Sonne und der Erde in der Größe ähnlich, doch ihre dichte Kohlendioxid-Atmosphäre staut die Wärme in einem außer Kontrolle geratenen Treibhauseffekt und macht sie zum heißesten Planeten des Sonnensystems.",
+      "composition": "Ein Gesteinsplanet, der vermutlich einen Eisenkern, einen Gesteinsmantel und eine Kruste besitzt und im Gesamtaufbau der Erde ähnelt.",
+      "atmosphere": "Etwa 96,5 % Kohlendioxid, mit Wolken aus Schwefelsäure. Der Oberflächendruck ist etwa 90-mal so hoch wie auf der Erde – vergleichbar mit 900 Metern Wassertiefe im Ozean.",
+      "surface": "Weite Vulkanebenen, Hochlandregionen und Tausende von Vulkanen, bei durchschnittlich etwa 464 °C – heiß genug, um Blei zu schmelzen.",
+      "facts": [
+        "Die Venus dreht sich im Vergleich zu den meisten Planeten rückwärts (rückläufig), sodass die Sonne im Westen aufgeht.",
+        "Ein siderischer Tag auf der Venus (243 Erdtage) ist länger als ihr Jahr (225 Erdtage).",
+        "Nach dem Mond ist die Venus das hellste natürliche Objekt am Nachthimmel der Erde."
+      ],
+      "exploration": [
+        "Mariner 2 gelang 1962 beim Vorbeiflug an der Venus der erste erfolgreiche Vorbeiflug an einem anderen Planeten.",
+        "Die sowjetische Venera 7 setzte 1970 als erste weich auf einem anderen Planeten auf; Venera 9 lieferte 1975 die ersten Bilder von der Oberfläche.",
+        "Die NASA-Sonde Magellan kartierte zwischen 1990 und 1994 etwa 98 % der Oberfläche per Radar."
+      ]
+    },
+    "earth": {
+      "name": "Erde",
+      "tagline": "Unser Zuhause – die einzige bekannte Welt, die Leben beherbergt",
+      "description": "Die Erde ist der dritte Planet von der Sonne und der einzige bekannte Ort, an dem Leben existiert. Etwa 71 % ihrer Oberfläche sind von Wasser bedeckt, und ihre Atmosphäre und ihr Magnetfeld schützen das Leben vor schädlicher Strahlung.",
+      "composition": "Ein Gesteinsplanet mit einem festen inneren Eisen-Nickel-Kern, einem flüssigen äußeren Kern, einem Gesteinsmantel und einer dünnen Kruste, die in bewegliche tektonische Platten zerbrochen ist.",
+      "atmosphere": "Etwa 78 % Stickstoff und 21 % Sauerstoff, dazu Argon, Kohlendioxid und Wasserdampf. Sie mildert das Klima und lässt die meisten kleinen Meteoroiden verglühen, bevor sie den Boden erreichen.",
+      "surface": "Ozeane, Kontinente und Polareis. Die Plattentektonik formt die Oberfläche durch Vulkane, Erdbeben und Gebirgsbildung fortwährend um.",
+      "facts": [
+        "Die Erde ist der dichteste Planet im Sonnensystem.",
+        "Die Rotation der Erde verlangsamt sich allmählich, daher waren die Tage in der fernen Vergangenheit kürzer.",
+        "Die Erde ist der einzige Planet im Sonnensystem, der nicht nach einer griechischen oder römischen Gottheit benannt ist."
+      ],
+      "exploration": [
+        "Satellitenflotten überwachen Klima, Ozeane, Eis und Land der Erde aus der Umlaufbahn.",
+        "Die Internationale Raumstation ist seit November 2000 durchgehend bemannt.",
+        "Das „Earthrise“-Foto von Apollo 8 aus dem Jahr 1968 zeigte die Erde über dem Mondhorizont aufgehend."
+      ]
+    },
+    "mars": {
+      "name": "Mars",
+      "tagline": "Der kalte, staubige Rote Planet",
+      "description": "Der Mars ist der vierte Planet von der Sonne – eine kalte Wüstenwelt, deren eisenoxidhaltiger Staub ihr eine rötliche Farbe verleiht. Uralte Flusstäler und Seebetten zeigen, dass einst flüssiges Wasser über ihre Oberfläche floss.",
+      "composition": "Ein Gesteinsplanet mit einem dichten Kern aus Eisen, Nickel und Schwefel, einem Gesteinsmantel und einer Kruste, die reich an Eisen, Magnesium, Aluminium, Calcium und Kalium ist.",
+      "atmosphere": "Sehr dünn – weniger als 1 % des Oberflächendrucks der Erde – und zu etwa 95 % Kohlendioxid, dazu Stickstoff und Argon. Staubstürme können monatelang den ganzen Planeten bedecken.",
+      "surface": "Heimat des Olympus Mons, des größten Vulkans im Sonnensystem, und der Valles Marineris, eines etwa 4.000 km langen Canyonsystems. Polkappen aus Wassereis und gefrorenem Kohlendioxid wachsen und schrumpfen mit den Jahreszeiten.",
+      "facts": [
+        "Der Olympus Mons ist etwa dreimal so hoch wie der Mount Everest.",
+        "Der Mars hat zwei kleine Monde, Phobos und Deimos, bei denen es sich möglicherweise um eingefangene Asteroiden handelt.",
+        "Ein Tag auf dem Mars dauert etwa 24,6 Stunden – sehr nah an einem Erdtag."
+      ],
+      "exploration": [
+        "Mariner 4 lieferte 1965 die ersten Nahaufnahmen des Mars.",
+        "Viking 1 und Viking 2 landeten 1976 und führten Experimente zur Suche nach Lebenszeichen mit.",
+        "Rover wie Sojourner, Spirit, Opportunity, Curiosity, Perseverance und Chinas Zhurong haben die Oberfläche erkundet."
+      ]
+    },
+    "jupiter": {
+      "name": "Jupiter",
+      "tagline": "Der Riese des Sonnensystems",
+      "description": "Jupiter ist der fünfte Planet von der Sonne und der größte im Sonnensystem – mehr als doppelt so massereich wie alle anderen Planeten zusammen. Seine bunten Bänder sind Wolken aus Ammoniak und Wasser, die in einer Atmosphäre aus Wasserstoff und Helium treiben.",
+      "composition": "Überwiegend Wasserstoff und Helium. Tief im Inneren wird Wasserstoff in einen flüssigen metallischen Zustand gepresst, der ein enormes Magnetfeld erzeugt, und der Kern könnte eine dichte, diffuse Mischung schwererer Elemente sein.",
+      "atmosphere": "Wasserstoff und Helium mit Wolken aus Ammoniak, Ammoniumhydrogensulfid und Wasser, angeordnet in hellen Zonen und dunklen Gürteln und angetrieben von Winden mit Hunderten Kilometern pro Stunde.",
+      "surface": "Jupiter hat keine feste Oberfläche. Der Große Rote Fleck ist ein gigantischer Sturm, der breiter als die Erde ist und seit mehr als 150 Jahren beobachtet wird.",
+      "facts": [
+        "Jupiter hat von allen Planeten den kürzesten Tag – etwa 9,9 Stunden.",
+        "Jupiter besitzt schwache Ringe, die überwiegend aus Staub bestehen.",
+        "Sein Mond Ganymed ist der größte Mond im Sonnensystem und größer als der Planet Merkur."
+      ],
+      "exploration": [
+        "Pioneer 10 absolvierte 1973 den ersten Vorbeiflug an Jupiter.",
+        "Galileo umkreiste Jupiter von 1995 bis 2003 und setzte eine Sonde in seiner Atmosphäre ab.",
+        "Juno umkreist Jupiter seit 2016 und erforscht sein Inneres, sein Magnetfeld und seine Pole."
+      ]
+    },
+    "saturn": {
+      "name": "Saturn",
+      "tagline": "Das Juwel des Sonnensystems",
+      "description": "Saturn ist der sechste Planet von der Sonne und der zweitgrößte. Er ist ein Gasriese, der überwiegend aus Wasserstoff und Helium besteht, und berühmt für sein spektakuläres System eisiger Ringe.",
+      "composition": "Überwiegend Wasserstoff und Helium, mit einem dichten Kern aus Gestein und Eis, umgeben von Schichten aus metallischem und molekularem Wasserstoff.",
+      "atmosphere": "Wasserstoff und Helium mit Wolken aus Ammoniakeis. Die Winde in der oberen Atmosphäre erreichen etwa 1.800 km/h, und ein langlebiger sechseckiger Jetstream umkreist den Nordpol.",
+      "surface": "Saturn hat keine feste Oberfläche. Seine Hauptringe erstrecken sich bis zu etwa 282.000 km vom Planeten, sind aber typischerweise nur etwa 10 Meter dick.",
+      "facts": [
+        "Die mittlere Dichte des Saturn ist geringer als die von Wasser.",
+        "Die Ringe bestehen aus unzähligen Eis- und Gesteinsbrocken, von winzigen Körnchen bis zu Brocken so groß wie Berge.",
+        "Saturn hat mehr bekannte Monde als jeder andere Planet."
+      ],
+      "exploration": [
+        "Pioneer 11 (1979), Voyager 1 (1980) und Voyager 2 (1981) absolvierten die ersten Vorbeiflüge an Saturn.",
+        "Cassini umkreiste Saturn von 2004 bis 2017, und ihre Sonde Huygens landete 2005 auf dem Titan.",
+        "Der Rotorflieger Dragonfly der NASA soll durch die Atmosphäre des Titan fliegen und seine Oberfläche erkunden."
+      ]
+    },
+    "uranus": {
+      "name": "Uranus",
+      "tagline": "Der gekippte Eisriese",
+      "description": "Uranus ist der siebte Planet von der Sonne. Er ist um etwa 98 Grad geneigt und rollt daher im Wesentlichen auf der Seite liegend um die Sonne, was extreme Jahreszeiten von jeweils etwa 21 Jahren Dauer verursacht.",
+      "composition": "Ein Eisriese: Der Großteil seiner Masse ist ein heißes, dichtes Fluid aus „eisigen“ Stoffen – Wasser, Methan und Ammoniak – über einem kleinen Gesteinskern.",
+      "atmosphere": "Wasserstoff und Helium mit einer kleinen Menge Methan, das rotes Licht absorbiert und Uranus seine blaugrüne Farbe verleiht. Es wurden Temperaturen von bis zu etwa −224 °C gemessen, unter den kältesten aller Planeten.",
+      "surface": "Uranus hat keine feste Oberfläche. Er besitzt 13 bekannte schwache Ringe und ein Magnetfeld, das um etwa 59 Grad gegen seine Rotationsachse geneigt ist.",
+      "facts": [
+        "Uranus war der erste mit einem Teleskop entdeckte Planet, 1781 von William Herschel.",
+        "Wie die Venus rotiert Uranus von Osten nach Westen.",
+        "Seine Monde sind nach Figuren aus den Werken von William Shakespeare und Alexander Pope benannt."
+      ],
+      "exploration": [
+        "Voyager 2 ist die einzige Raumsonde, die Uranus besucht hat, und flog im Januar 1986 vorbei.",
+        "Das Hubble- und das James-Webb-Weltraumteleskop beobachten weiterhin seine Ringe, Stürme und Monde."
+      ]
+    },
+    "neptune": {
+      "name": "Neptun",
+      "tagline": "Die windige, ferne blaue Welt",
+      "description": "Neptun ist der achte und von der Sonne am weitesten entfernte Planet. Dieser dunkle, kalte Eisriese wird von Überschallwinden gepeitscht und war der erste Planet, der durch mathematische Vorhersage statt durch Beobachtung aufgespürt wurde.",
+      "composition": "Ein Eisriese mit einem heißen, dichten Fluid aus Wasser, Methan und Ammoniak, das einen Gesteinskern von etwa der Größe der Erde umgibt.",
+      "atmosphere": "Wasserstoff, Helium und Methan. Die Winde können 2.000 km/h überschreiten – die schnellsten, die auf einem Planeten im Sonnensystem gemessen wurden.",
+      "surface": "Neptun hat keine feste Oberfläche. 1989 beobachtete Voyager 2 den Großen Dunklen Fleck, einen Sturm von etwa der Breite der Erde, der verschwunden war, als Hubble 1994 hinsah.",
+      "facts": [
+        "Neptun wurde 1846 erstmals von Johann Galle beobachtet, anhand der Vorhersagen von Urbain Le Verrier.",
+        "Ein Jahr auf dem Neptun dauert etwa 165 Erdjahre.",
+        "Sein größter Mond, Triton, umkreist ihn rückläufig und ist wahrscheinlich ein eingefangenes Objekt aus dem Kuipergürtel."
+      ],
+      "exploration": [
+        "Voyager 2 ist die einzige Raumsonde, die Neptun besucht hat, und flog im August 1989 vorbei.",
+        "2022 gelang dem James-Webb-Weltraumteleskop die klarste Aufnahme der Neptunringe seit mehr als 30 Jahren."
+      ]
+    }
+  },
+  "moons": {
+    "moon": {
+      "name": "Mond",
+      "description": "Der einzige natürliche Satellit der Erde, vermutlich aus Trümmern entstanden, nachdem ein marsgroßer Körper mit der jungen Erde kollidiert war."
+    },
+    "phobos": {
+      "name": "Phobos",
+      "description": "Der größere der beiden Marsmonde. Er nähert sich langsam spiralförmig dem Mars und wird voraussichtlich in etwa 50 Millionen Jahren auf den Mars stürzen oder auseinanderbrechen."
+    },
+    "deimos": {
+      "name": "Deimos",
+      "description": "Der kleinere, äußere Mond des Mars – ein unförmiger, verkraterter Körper mit nur etwa 12 km Durchmesser."
+    },
+    "io": {
+      "name": "Io",
+      "description": "Die vulkanisch aktivste Welt des Sonnensystems, mit Hunderten von Vulkanen."
+    },
+    "europa": {
+      "name": "Europa",
+      "description": "Ein Eismond mit einem globalen Ozean aus Salzwasser unter seiner Kruste – ein Hauptziel bei der Suche nach Leben jenseits der Erde."
+    },
+    "ganymede": {
+      "name": "Ganymed",
+      "description": "Der größte Mond im Sonnensystem und der einzige bekannte Mond, der ein eigenes Magnetfeld erzeugt."
+    },
+    "callisto": {
+      "name": "Kallisto",
+      "description": "Eines der am stärksten verkraterten Objekte im Sonnensystem, mit einer uralten Eisoberfläche."
+    },
+    "titan": {
+      "name": "Titan",
+      "description": "Saturns größter Mond hat eine dichte Stickstoffatmosphäre sowie Seen und Meere aus flüssigem Methan und Ethan."
+    },
+    "enceladus": {
+      "name": "Enceladus",
+      "description": "Ein kleiner Eismond, der aus einem unterirdischen Ozean durch Spalten nahe seinem Südpol Wasserfontänen versprüht."
+    },
+    "mimas": {
+      "name": "Mimas",
+      "description": "Ein kleiner Mond, der vom Herschel-Krater dominiert wird, der etwa ein Drittel so breit ist wie Mimas selbst."
+    },
+    "rhea": {
+      "name": "Rhea",
+      "description": "Saturns zweitgrößter Mond, eine kalte, luftlose Welt aus Eis und Gestein."
+    },
+    "titania": {
+      "name": "Titania",
+      "description": "Der größte Mond des Uranus, durchzogen von gewaltigen Grabenbrüchen."
+    },
+    "oberon": {
+      "name": "Oberon",
+      "description": "Der äußerste der großen Uranusmonde, mit einer alten, stark verkraterten Oberfläche."
+    },
+    "miranda": {
+      "name": "Miranda",
+      "description": "Ein kleiner Mond mit einer der seltsamsten Landschaften im Sonnensystem, darunter etwa 20 km hohe Klippen."
+    },
+    "triton": {
+      "name": "Triton",
+      "description": "Neptuns größter Mond umkreist ihn rückläufig, und aus seiner gefrorenen Stickstoffoberfläche brechen geysirartige Fontänen aus."
+    },
+    "proteus": {
+      "name": "Proteus",
+      "description": "Einer der größten unregelmäßig geformten Monde im Sonnensystem, 1989 von Voyager 2 entdeckt."
+    }
+  }
+}

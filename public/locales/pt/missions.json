@@ -1,0 +1,274 @@
+{
+  "page": {
+    "eyebrow": "A humanidade no espaço",
+    "title": "Missões espaciais",
+    "intro": "Missões marcantes que moldaram a nossa compreensão do cosmos. Estas informações são selecionadas localmente — os estados descrevem a data indicada e não são telemetria em tempo real."
+  },
+  "filters": {
+    "status": "Estado",
+    "agency": "Agência",
+    "all": "Todas",
+    "allAgencies": "Todas as agências",
+    "results": "{{count}} missões",
+    "empty": "Nenhuma missão corresponde a estes filtros."
+  },
+  "status": {
+    "active": "Ativa",
+    "completed": "Concluída"
+  },
+  "fields": {
+    "agency": "Agência",
+    "launchDate": "Data de lançamento",
+    "destination": "Destino",
+    "status": "Estado",
+    "statusAsOf": "Estado em {{date}}",
+    "objectives": "Objetivos da missão",
+    "highlights": "Marcos",
+    "launchedAgo": "Lançada {{time}}",
+    "ended": "Terminada em {{date}}"
+  },
+  "exploreDestination": "Explorar destino",
+  "destinations": {
+    "earthOrbit": "Órbita da Terra",
+    "moon": "Lua",
+    "mars": "Marte",
+    "jupiter": "Júpiter",
+    "saturn": "Saturno",
+    "sun": "Sol",
+    "outerPlanets": "Planetas exteriores e espaço interestelar",
+    "plutoKuiperBelt": "Plutão e o Cinturão de Kuiper",
+    "sunEarthL2": "Ponto de Lagrange L2 Sol–Terra"
+  },
+  "agencies": {
+    "nasa": {
+      "short": "NASA",
+      "name": "Administração Nacional da Aeronáutica e do Espaço (Estados Unidos)"
+    },
+    "esa": {
+      "short": "ESA",
+      "name": "Agência Espacial Europeia"
+    },
+    "csa": {
+      "short": "CSA",
+      "name": "Agência Espacial Canadense"
+    },
+    "asi": {
+      "short": "ASI",
+      "name": "Agência Espacial Italiana"
+    },
+    "jaxa": {
+      "short": "JAXA",
+      "name": "Agência de Exploração Aeroespacial do Japão"
+    },
+    "isro": {
+      "short": "ISRO",
+      "name": "Organização Indiana de Pesquisa Espacial"
+    },
+    "ussr": {
+      "short": "URSS",
+      "name": "Programa espacial soviético"
+    }
+  },
+  "notes": {
+    "artemis": "Em {{date}}, a Artemis II — um voo tripulado em torno da Lua — estava a ser preparada para lançamento em 2026."
+  },
+  "items": {
+    "sputnik1": {
+      "name": "Sputnik 1",
+      "summary": "O primeiro satélite artificial. Os seus simples sinais de rádio marcaram o início da Era Espacial.",
+      "objectives": [
+        "Demonstrar que um satélite artificial podia ser colocado em órbita da Terra",
+        "Transmitir sinais de rádio que pudessem ser rastreados a partir do solo",
+        "Estudar a densidade da alta atmosfera a partir do decaimento orbital do satélite"
+      ],
+      "highlights": [
+        "Lançado em 4 de outubro de 1957 a partir do Cosmódromo de Baikonur",
+        "Transmitiu sinais de rádio durante cerca de três semanas, até as baterias se esgotarem",
+        "Reentrou na atmosfera em janeiro de 1958"
+      ]
+    },
+    "vostok1": {
+      "name": "Vostok 1",
+      "summary": "O primeiro voo espacial tripulado: o cosmonauta Yuri Gagarin completou uma órbita da Terra.",
+      "objectives": [
+        "Enviar um ser humano para a órbita e trazê-lo de volta em segurança",
+        "Estudar como o corpo humano responde ao lançamento, à ausência de peso e à reentrada"
+      ],
+      "highlights": [
+        "Lançada em 12 de abril de 1961",
+        "Completou uma única órbita da Terra em cerca de 108 minutos",
+        "Gagarin ejetou-se da cápsula e aterrou de paraquedas, como planejado"
+      ]
+    },
+    "apollo11": {
+      "name": "Apollo 11",
+      "summary": "O primeiro pouso tripulado na Lua. Neil Armstrong e Buzz Aldrin caminharam na superfície enquanto Michael Collins orbitava acima.",
+      "objectives": [
+        "Pousar astronautas na Lua e trazê-los de volta em segurança à Terra",
+        "Recolher amostras de rocha e solo lunares",
+        "Instalar experimentos científicos na superfície"
+      ],
+      "highlights": [
+        "O módulo lunar Eagle pousou no Mar da Tranquilidade em 20 de julho de 1969",
+        "A tripulação trouxe cerca de 21,5 kg de amostras lunares",
+        "Amerissou no Oceano Pacífico em 24 de julho de 1969"
+      ]
+    },
+    "voyager1": {
+      "name": "Voyager 1",
+      "summary": "Lançada para estudar Júpiter e Saturno, a Voyager 1 tornou-se a primeira nave a chegar ao espaço interestelar e é o objeto feito pelo ser humano mais distante.",
+      "objectives": [
+        "Estudar de perto Júpiter, Saturno e as suas luas",
+        "Explorar a heliosfera exterior e o seu limite com o espaço interestelar"
+      ],
+      "highlights": [
+        "Sobrevoou Júpiter em 1979 e Saturno em 1980",
+        "Tirou a imagem “Pálido Ponto Azul” da Terra em 1990",
+        "Entrou no espaço interestelar em 25 de agosto de 2012"
+      ]
+    },
+    "voyager2": {
+      "name": "Voyager 2",
+      "summary": "A única nave a visitar os quatro planetas gigantes — Júpiter, Saturno, Urano e Netuno.",
+      "objectives": [
+        "Realizar uma “grande viagem” pelos planetas exteriores",
+        "Estudar as suas atmosferas, anéis, campos magnéticos e luas",
+        "Medir as condições no limite da heliosfera"
+      ],
+      "highlights": [
+        "Sobrevoou Júpiter (1979), Saturno (1981), Urano (1986) e Netuno (1989)",
+        "Continua a ser a única nave a ter visitado Urano e Netuno",
+        "Entrou no espaço interestelar em 5 de novembro de 2018"
+      ]
+    },
+    "hubble": {
+      "name": "Telescópio Espacial Hubble",
+      "summary": "Um telescópio espacial em órbita baixa da Terra que transformou a astronomia com as suas observações em ultravioleta, luz visível e infravermelho próximo.",
+      "objectives": [
+        "Observar o universo acima dos efeitos de distorção da atmosfera da Terra",
+        "Medir a taxa de expansão do universo",
+        "Estudar como as galáxias, as estrelas e os planetas se formam e evoluem"
+      ],
+      "highlights": [
+        "Colocado em órbita pelo ônibus espacial Discovery em abril de 1990",
+        "Reparado e atualizado por astronautas durante cinco missões de manutenção entre 1993 e 2009",
+        "Ajudou a revelar que a expansão do universo está se acelerando"
+      ]
+    },
+    "cassini": {
+      "name": "Cassini–Huygens",
+      "summary": "Uma missão conjunta da NASA, da ESA e da Agência Espacial Italiana que orbitou Saturno durante 13 anos e fez pousar uma sonda em Titã.",
+      "objectives": [
+        "Estudar a atmosfera, os anéis e a magnetosfera de Saturno",
+        "Investigar as luas de Saturno, em especial Titã e Encélado",
+        "Fazer pousar a sonda Huygens em Titã"
+      ],
+      "highlights": [
+        "Entrou em órbita de Saturno em 2004",
+        "A Huygens pousou em Titã em 14 de janeiro de 2005 — o pouso mais distante já realizado",
+        "Descobriu jatos de água que irrompem de Encélado",
+        "Terminou mergulhando na atmosfera de Saturno em 15 de setembro de 2017"
+      ]
+    },
+    "newHorizons": {
+      "name": "New Horizons",
+      "summary": "A primeira missão a Plutão. Mais tarde sobrevoou Arrokoth, no Cinturão de Kuiper, o objeto mais distante já explorado de perto.",
+      "objectives": [
+        "Mapear as superfícies e estudar a geologia de Plutão e da sua lua Caronte",
+        "Estudar a atmosfera de Plutão",
+        "Explorar objetos do Cinturão de Kuiper"
+      ],
+      "highlights": [
+        "Sobrevoou Plutão em 14 de julho de 2015",
+        "Revelou Sputnik Planitia, uma vasta planície em forma de coração feita de gelo de nitrogênio",
+        "Sobrevoou Arrokoth em 1 de janeiro de 2019"
+      ]
+    },
+    "juno": {
+      "name": "Juno",
+      "summary": "Uma nave movida a energia solar em órbita polar de Júpiter, que investiga o que há sob as nuvens do planeta.",
+      "objectives": [
+        "Compreender a origem e a evolução de Júpiter",
+        "Mapear os seus campos gravitacional e magnético",
+        "Medir a água e a amônia nas profundezas da sua atmosfera",
+        "Estudar as suas auroras polares"
+      ],
+      "highlights": [
+        "Chegou a Júpiter em julho de 2016",
+        "A primeira nave a estudar Júpiter a partir de uma órbita polar",
+        "Fez sobrevoos próximos das luas Ganimedes, Europa e Io durante a sua missão estendida"
+      ]
+    },
+    "perseverance": {
+      "name": "Rover Mars Perseverance",
+      "summary": "Um rover do tamanho de um carro que explora a Cratera Jezero, um antigo leito de lago, em busca de sinais de vida microbiana passada e recolhendo amostras.",
+      "objectives": [
+        "Procurar sinais de vida microbiana antiga",
+        "Caracterizar o clima e a geologia de Marte",
+        "Recolher e selar amostras de rocha e solo para um possível retorno à Terra",
+        "Testar tecnologias para a futura exploração humana"
+      ],
+      "highlights": [
+        "Pousou na Cratera Jezero em 18 de fevereiro de 2021",
+        "Levou o helicóptero Ingenuity, que realizou o primeiro voo motorizado e controlado em outro planeta",
+        "O seu experimento MOXIE produziu oxigênio a partir da atmosfera marciana"
+      ]
+    },
+    "jwst": {
+      "name": "Telescópio Espacial James Webb",
+      "summary": "O maior e mais potente telescópio espacial já lançado, que observa o universo em luz infravermelha a cerca de 1,5 milhão de km da Terra.",
+      "objectives": [
+        "Observar as primeiras galáxias formadas após o Big Bang",
+        "Estudar como se formam as estrelas e os sistemas planetários",
+        "Analisar as atmosferas de exoplanetas"
+      ],
+      "highlights": [
+        "Lançado num foguete Ariane 5 em 25 de dezembro de 2021",
+        "O seu espelho primário de 6,5 metros é composto por 18 segmentos revestidos a ouro",
+        "Divulgou as primeiras imagens a cores em 12 de julho de 2022"
+      ]
+    },
+    "artemis": {
+      "name": "Programa Artemis",
+      "summary": "O programa da NASA, com parceiros internacionais, para levar de volta seres humanos à Lua e construir ali uma presença duradoura, como passo rumo a Marte.",
+      "objectives": [
+        "Pousar astronautas perto do polo sul lunar",
+        "Estabelecer, com parceiros, uma exploração lunar sustentável",
+        "Preparar as futuras missões tripuladas a Marte"
+      ],
+      "highlights": [
+        "A Artemis I enviou a nave Orion, sem tripulação, em torno da Lua, de 16 de novembro a 11 de dezembro de 2022",
+        "Está previsto que a Artemis II leve quatro astronautas em torno da Lua",
+        "Entre os parceiros estão a ESA, a JAXA e a Agência Espacial Canadense"
+      ]
+    },
+    "parker": {
+      "name": "Parker Solar Probe",
+      "summary": "A primeira nave a voar através da atmosfera exterior do Sol, a coroa.",
+      "objectives": [
+        "Descobrir como a energia e o calor se movem pela coroa solar",
+        "Descobrir o que acelera o vento solar",
+        "Estudar as partículas energéticas solares"
+      ],
+      "highlights": [
+        "Lançada em 12 de agosto de 2018",
+        "Passou a cerca de 6,1 milhões de km da superfície solar em 24 de dezembro de 2024",
+        "O objeto feito pelo ser humano mais veloz, atingindo cerca de 690.000 km/h"
+      ]
+    },
+    "chandrayaan3": {
+      "name": "Chandrayaan-3",
+      "summary": "A missão lunar da Índia que realizou o primeiro pouso suave perto do polo sul da Lua.",
+      "objectives": [
+        "Demonstrar um pouso suave e seguro na Lua",
+        "Operar um rover na superfície lunar",
+        "Realizar experimentos científicos no local"
+      ],
+      "highlights": [
+        "Lançada em 14 de julho de 2023",
+        "O módulo de pouso Vikram tocou o solo em 23 de agosto de 2023, tornando a Índia o quarto país a pousar suavemente na Lua",
+        "O rover Pragyan confirmou a presença de enxofre perto do polo sul lunar"
+      ]
+    }
+  }
+}

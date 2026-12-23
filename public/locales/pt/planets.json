@@ -1,0 +1,315 @@
+{
+  "classification": {
+    "star": "Estrela anã amarela (G2V)",
+    "terrestrial": "Planeta terrestre",
+    "gasGiant": "Gigante gasoso",
+    "iceGiant": "Gigante de gelo",
+    "moon": "Satélite natural"
+  },
+  "stats": {
+    "diameter": "Diâmetro",
+    "mass": "Massa",
+    "distance": "Distância do Sol",
+    "orbitalPeriod": "Período orbital",
+    "rotationPeriod": "Período de rotação",
+    "dayLength": "Duração do dia",
+    "temperature": "Temperatura média",
+    "surfaceTemperature": "Temperatura à superfície",
+    "coreTemperature": "Temperatura do núcleo",
+    "moons": "Luas conhecidas",
+    "gravity": "Gravidade à superfície",
+    "density": "Densidade média",
+    "escapeVelocity": "Velocidade de escape",
+    "axialTilt": "Inclinação axial",
+    "age": "Idade",
+    "parent": "Orbita",
+    "orbitDistance": "Distância ao planeta",
+    "discovered": "Descoberta",
+    "discoveredBy": "{{year}} · {{name}}",
+    "prehistoric": "Conhecido desde a Antiguidade",
+    "eccentricity": "Excentricidade orbital"
+  },
+  "sections": {
+    "overview": "Visão geral",
+    "keyStats": "Estatísticas principais",
+    "composition": "Composição",
+    "atmosphere": "Atmosfera",
+    "surface": "Superfície e características",
+    "moons": "Luas notáveis",
+    "facts": "Curiosidades",
+    "exploration": "Exploração",
+    "missions": "Missões relacionadas",
+    "noMoons": "{{name}} não tem luas conhecidas."
+  },
+  "panel": {
+    "title": "Informações sobre o corpo celeste",
+    "moonOf": "Lua de {{planet}}",
+    "exploreParent": "Explorar {{planet}}",
+    "moonCountNote": "A contagem de luas reflete as descobertas confirmadas até {{date}}."
+  },
+  "detail": {
+    "backToSystem": "Sistema Solar",
+    "dragHint": "Arraste para girar · Role ou pince para aproximar",
+    "scaleNote": "As distâncias e os tamanhos das luas são comprimidos para facilitar a visualização.",
+    "showMoons": "Mostrar luas",
+    "planetNav": "Navegação entre planetas",
+    "position": "{{index}} de {{total}}"
+  },
+  "overview": {
+    "eyebrow": "A nossa vizinhança cósmica",
+    "title": "O Sistema Solar",
+    "intro": "Uma estrela, oito planetas e centenas de luas, formados há cerca de 4,6 bilhões de anos a partir de uma nuvem de gás e poeira em colapso. Escolha um mundo para explorá-lo de perto.",
+    "sizeTitle": "Tamanhos relativos reais",
+    "sizeIntro": "Aqui os planetas são desenhados na mesma escala, com base nos seus diâmetros equatoriais reais. O Sol seria quase dez vezes mais largo do que Júpiter.",
+    "compareCta": "Comparar planetas",
+    "openExplorer": "Abrir explorador 3D",
+    "tabs": {
+      "overview": "Visão geral",
+      "compare": "Comparar"
+    }
+  },
+  "compare": {
+    "eyebrow": "Lado a lado",
+    "title": "Comparar planetas",
+    "intro": "Escolha dois ou mais planetas para comparar as suas propriedades físicas e orbitais. Os valores provêm da NASA Planetary Fact Sheet.",
+    "select": "Planetas a comparar",
+    "minimum": "Selecione pelo menos dois planetas para comparar.",
+    "logScale": "Escala logarítmica",
+    "logScaleHint": "Útil quando os valores diferem em ordens de grandeza, como a massa.",
+    "sizeTitle": "Comparação de tamanho (em escala)",
+    "chartsTitle": "Gráficos",
+    "tableTitle": "Tabela de dados",
+    "property": "Propriedade",
+    "selectedCount": "{{count}} selecionados",
+    "temperatureNote": "As temperaturas são valores médios; Vênus é mais quente do que Mercúrio por causa da sua atmosfera espessa.",
+    "rotationNote": "Os períodos de rotação são mostrados em valor absoluto; Vênus e Urano giram no sentido retrógrado."
+  },
+  "bodies": {
+    "sun": {
+      "name": "Sol",
+      "tagline": "A estrela no coração do nosso sistema solar",
+      "description": "O Sol é uma estrela com 4,6 bilhões de anos — uma bola quente e incandescente de hidrogênio e hélio no centro do nosso sistema solar. A sua gravidade mantém o sistema solar unido e a sua energia sustenta a vida na Terra.",
+      "composition": "Cerca de 73% de hidrogênio e 25% de hélio em massa, com pequenas quantidades de elementos mais pesados, como oxigênio, carbono, néon e ferro.",
+      "atmosphere": "Acima da superfície visível (a fotosfera) encontram-se a cromosfera e a coroa, uma atmosfera exterior tênue aquecida a mais de um milhão de graus Celsius.",
+      "surface": "O Sol não tem superfície sólida. A sua fotosfera, a cerca de 5.500 °C, é coberta por células de convecção chamadas grânulos, por manchas solares escuras e por fáculas brilhantes moldadas por campos magnéticos.",
+      "facts": [
+        "O Sol contém cerca de 99,8% da massa total do sistema solar.",
+        "A luz da superfície do Sol leva cerca de 8 minutos e 20 segundos para chegar à Terra.",
+        "A fusão nuclear no núcleo transforma hidrogênio em hélio a cerca de 15 milhões de °C."
+      ],
+      "exploration": [
+        "A Parker Solar Probe passou a cerca de 6,1 milhões de km da superfície solar em 24 de dezembro de 2024 — a maior aproximação já feita por uma nave.",
+        "O Solar Dynamics Observatory da NASA observa o Sol quase continuamente desde 2010.",
+        "O observatório SOHO da ESA e da NASA, lançado em 1995, também descobriu milhares de cometas."
+      ]
+    },
+    "mercury": {
+      "name": "Mercúrio",
+      "tagline": "O menor planeta e o mais próximo do Sol",
+      "description": "Mercúrio é o menor planeta do nosso sistema solar e o mais próximo do Sol. É apenas ligeiramente maior do que a Lua da Terra e dá a volta ao Sol a cada 88 dias terrestres — mais depressa do que qualquer outro planeta.",
+      "composition": "Um planeta rochoso com um núcleo metálico muito grande, que se estende por cerca de 85% do seu raio, rodeado por um manto e uma crosta rochosos finos.",
+      "atmosphere": "Em vez de uma atmosfera verdadeira, Mercúrio tem uma exosfera tênue de átomos como oxigênio, sódio, hidrogênio, hélio e potássio, arrancados da superfície pelo vento solar e por impactos de micrometeoroides.",
+      "surface": "Muito craterizada, como a Lua, com longos penhascos (escarpas lobadas) formados quando o planeta arrefeceu e se contraiu. As temperaturas oscilam entre cerca de 430 °C de dia e −180 °C à noite.",
+      "facts": [
+        "Embora seja o mais próximo do Sol, Mercúrio não é o planeta mais quente — esse é Vênus.",
+        "Um dia solar em Mercúrio, de um nascer do Sol ao seguinte, dura cerca de 176 dias terrestres.",
+        "Crateras permanentemente à sombra perto dos polos de Mercúrio podem conter gelo de água."
+      ],
+      "exploration": [
+        "A Mariner 10 fez três sobrevoos de Mercúrio em 1974 e 1975.",
+        "A MESSENGER foi a primeira nave a orbitar Mercúrio, de 2011 a 2015.",
+        "A missão BepiColombo da ESA e da JAXA foi lançada em 2018 para estudar Mercúrio a partir da órbita."
+      ]
+    },
+    "venus": {
+      "name": "Vênus",
+      "tagline": "O gêmeo escaldante da Terra",
+      "description": "Vênus é o segundo planeta a partir do Sol e tem um tamanho semelhante ao da Terra, mas a sua espessa atmosfera de dióxido de carbono retém o calor num efeito estufa descontrolado, tornando-o o planeta mais quente do sistema solar.",
+      "composition": "Um planeta rochoso que se pensa ter um núcleo de ferro, um manto rochoso e uma crosta, com uma estrutura geral semelhante à da Terra.",
+      "atmosphere": "Cerca de 96,5% de dióxido de carbono, com nuvens de ácido sulfúrico. A pressão à superfície é cerca de 90 vezes a da Terra — semelhante a estar a 900 metros de profundidade no oceano.",
+      "surface": "Vastas planícies vulcânicas, regiões montanhosas e milhares de vulcões, a uma média de cerca de 464 °C — quente o suficiente para derreter chumbo.",
+      "facts": [
+        "Vênus gira ao contrário (retrógrado) em comparação com a maioria dos planetas, por isso o Sol nasce a oeste.",
+        "Um dia sideral em Vênus (243 dias terrestres) é mais longo do que o seu ano (225 dias terrestres).",
+        "Depois da Lua, Vênus é o objeto natural mais brilhante no céu noturno da Terra."
+      ],
+      "exploration": [
+        "A Mariner 2 realizou o primeiro sobrevoo bem-sucedido de outro planeta ao passar por Vênus em 1962.",
+        "A soviética Venera 7 fez o primeiro pouso suave em outro planeta em 1970; a Venera 9 enviou as primeiras imagens da superfície em 1975.",
+        "A Magellan da NASA mapeou cerca de 98% da superfície com radar entre 1990 e 1994."
+      ]
+    },
+    "earth": {
+      "name": "Terra",
+      "tagline": "O nosso lar — o único mundo conhecido que abriga vida",
+      "description": "A Terra é o terceiro planeta a partir do Sol e o único lugar conhecido que abriga vida. Cerca de 71% da sua superfície é coberta por água, e a sua atmosfera e o seu campo magnético protegem a vida de radiações nocivas.",
+      "composition": "Um planeta rochoso com um núcleo interno sólido de ferro e níquel, um núcleo externo líquido, um manto rochoso e uma crosta fina dividida em placas tectônicas em movimento.",
+      "atmosphere": "Cerca de 78% de nitrogênio e 21% de oxigênio, com argônio, dióxido de carbono e vapor de água. Modera o clima e queima a maioria dos pequenos meteoroides antes de chegarem ao solo.",
+      "surface": "Oceanos, continentes e gelo polar. A tectônica de placas remodela continuamente a superfície por meio de vulcões, terremotos e formação de montanhas.",
+      "facts": [
+        "A Terra é o planeta mais denso do sistema solar.",
+        "A rotação da Terra está desacelerando gradualmente, por isso os dias eram mais curtos num passado distante.",
+        "A Terra é o único planeta do sistema solar que não recebeu o nome de uma divindade grega ou romana."
+      ],
+      "exploration": [
+        "Frotas de satélites monitoram a partir da órbita o clima, os oceanos, o gelo e a terra firme.",
+        "A Estação Espacial Internacional tem tripulação contínua desde novembro de 2000.",
+        "A fotografia “Nascer da Terra”, da Apollo 8, em 1968, mostrou a Terra a surgir acima do horizonte lunar."
+      ]
+    },
+    "mars": {
+      "name": "Marte",
+      "tagline": "O frio e poeirento Planeta Vermelho",
+      "description": "Marte é o quarto planeta a partir do Sol — um mundo desértico e frio cuja poeira de óxido de ferro lhe dá uma cor avermelhada. Antigos vales fluviais e leitos de lagos mostram que a água líquida já correu pela sua superfície.",
+      "composition": "Um planeta rochoso com um núcleo denso de ferro, níquel e enxofre, um manto rochoso e uma crosta rica em ferro, magnésio, alumínio, cálcio e potássio.",
+      "atmosphere": "Muito tênue — menos de 1% da pressão à superfície da Terra — e com cerca de 95% de dióxido de carbono, além de nitrogênio e argônio. As tempestades de poeira podem crescer até cobrir o planeta inteiro durante meses.",
+      "surface": "Abriga o Monte Olimpo, o maior vulcão do sistema solar, e Valles Marineris, um sistema de cânions com cerca de 4.000 km de comprimento. As calotas polares de gelo de água e de dióxido de carbono congelado crescem e diminuem com as estações.",
+      "facts": [
+        "O Monte Olimpo é cerca de três vezes mais alto do que o Monte Everest.",
+        "Marte tem duas pequenas luas, Fobos e Deimos, que podem ser asteroides capturados.",
+        "Um dia em Marte dura cerca de 24,6 horas, muito próximo de um dia terrestre."
+      ],
+      "exploration": [
+        "A Mariner 4 enviou as primeiras imagens de perto de Marte em 1965.",
+        "A Viking 1 e a Viking 2 pousaram em 1976 e levaram experimentos para procurar sinais de vida.",
+        "Rovers como o Sojourner, o Spirit, o Opportunity, o Curiosity, o Perseverance e o Zhurong, da China, exploraram a superfície."
+      ]
+    },
+    "jupiter": {
+      "name": "Júpiter",
+      "tagline": "O gigante do sistema solar",
+      "description": "Júpiter é o quinto planeta a partir do Sol e o maior do sistema solar — tem mais do dobro da massa de todos os outros planetas juntos. As suas faixas coloridas são nuvens de amônia e água à deriva numa atmosfera de hidrogênio e hélio.",
+      "composition": "Sobretudo hidrogênio e hélio. No interior profundo, o hidrogênio é comprimido até um estado metálico líquido que gera um enorme campo magnético, e o núcleo pode ser uma mistura densa e difusa de elementos mais pesados.",
+      "atmosphere": "Hidrogênio e hélio com nuvens de amônia, hidrossulfeto de amônio e água, dispostas em zonas claras e faixas escuras e impulsionadas por ventos de centenas de quilômetros por hora.",
+      "surface": "Júpiter não tem superfície sólida. A Grande Mancha Vermelha é uma tempestade gigante, mais larga do que a Terra, observada há mais de 150 anos.",
+      "facts": [
+        "Júpiter tem o dia mais curto de todos os planetas — cerca de 9,9 horas.",
+        "Júpiter tem anéis tênues feitos sobretudo de poeira.",
+        "A sua lua Ganimedes é a maior lua do sistema solar e é maior do que o planeta Mercúrio."
+      ],
+      "exploration": [
+        "A Pioneer 10 realizou o primeiro sobrevoo de Júpiter em 1973.",
+        "A Galileo orbitou Júpiter de 1995 a 2003 e lançou uma sonda na sua atmosfera.",
+        "A Juno orbita Júpiter desde 2016, estudando o seu interior, o campo magnético e os polos."
+      ]
+    },
+    "saturn": {
+      "name": "Saturno",
+      "tagline": "A joia do sistema solar",
+      "description": "Saturno é o sexto planeta a partir do Sol e o segundo maior. É um gigante gasoso feito sobretudo de hidrogênio e hélio, famoso pelo seu espetacular sistema de anéis de gelo.",
+      "composition": "Sobretudo hidrogênio e hélio, com um núcleo denso de rocha e gelo rodeado por camadas de hidrogênio metálico e molecular.",
+      "atmosphere": "Hidrogênio e hélio com nuvens de gelo de amônia. Os ventos na alta atmosfera chegam a cerca de 1.800 km/h, e uma corrente de jato hexagonal de longa duração circunda o polo norte.",
+      "surface": "Saturno não tem superfície sólida. Os seus anéis principais estendem-se até cerca de 282.000 km do planeta, mas costumam ter apenas cerca de 10 metros de espessura.",
+      "facts": [
+        "A densidade média de Saturno é inferior à da água.",
+        "Os anéis são feitos de incontáveis pedaços de gelo e rocha, de pequenos grãos a blocos do tamanho de montanhas.",
+        "Saturno tem mais luas conhecidas do que qualquer outro planeta."
+      ],
+      "exploration": [
+        "A Pioneer 11 (1979), a Voyager 1 (1980) e a Voyager 2 (1981) realizaram os primeiros sobrevoos de Saturno.",
+        "A Cassini orbitou Saturno de 2004 a 2017, e a sua sonda Huygens pousou em Titã em 2005.",
+        "O rotorcraft Dragonfly da NASA deverá voar pela atmosfera de Titã e explorar a sua superfície."
+      ]
+    },
+    "uranus": {
+      "name": "Urano",
+      "tagline": "O gigante de gelo inclinado",
+      "description": "Urano é o sétimo planeta a partir do Sol. Está inclinado cerca de 98 graus, pelo que praticamente rola de lado em torno do Sol, o que lhe dá estações extremas, cada uma com cerca de 21 anos.",
+      "composition": "Um gigante de gelo: a maior parte da sua massa é um fluido quente e denso de materiais “gelados” — água, metano e amônia — acima de um pequeno núcleo rochoso.",
+      "atmosphere": "Hidrogênio e hélio com uma pequena quantidade de metano, que absorve a luz vermelha e dá a Urano a sua cor azul-esverdeada. Foram medidas temperaturas de até cerca de −224 °C, entre as mais baixas de qualquer planeta.",
+      "surface": "Urano não tem superfície sólida. Tem 13 anéis tênues conhecidos e um campo magnético inclinado cerca de 59 graus em relação ao eixo de rotação.",
+      "facts": [
+        "Urano foi o primeiro planeta descoberto com um telescópio, por William Herschel em 1781.",
+        "Tal como Vênus, Urano gira de leste para oeste.",
+        "As suas luas têm nomes de personagens das obras de William Shakespeare e Alexander Pope."
+      ],
+      "exploration": [
+        "A Voyager 2 é a única nave a ter visitado Urano, passando por ele em janeiro de 1986.",
+        "Os telescópios espaciais Hubble e James Webb continuam a observar os seus anéis, tempestades e luas."
+      ]
+    },
+    "neptune": {
+      "name": "Netuno",
+      "tagline": "O ventoso e distante mundo azul",
+      "description": "Netuno é o oitavo e mais distante planeta a partir do Sol. Este gigante de gelo, escuro e frio, é fustigado por ventos supersônicos e foi o primeiro planeta localizado por previsão matemática, e não por observação.",
+      "composition": "Um gigante de gelo com um fluido quente e denso de água, metano e amônia a rodear um núcleo rochoso do tamanho da Terra.",
+      "atmosphere": "Hidrogênio, hélio e metano. Os ventos podem ultrapassar os 2.000 km/h — os mais rápidos medidos em qualquer planeta do sistema solar.",
+      "surface": "Netuno não tem superfície sólida. Em 1989, a Voyager 2 observou a Grande Mancha Escura, uma tempestade tão larga quanto a Terra, que já tinha desaparecido quando o Hubble observou em 1994.",
+      "facts": [
+        "Netuno foi observado pela primeira vez em 1846 por Johann Galle, com base em previsões feitas por Urbain Le Verrier.",
+        "Um ano em Netuno dura cerca de 165 anos terrestres.",
+        "A sua maior lua, Tritão, orbita ao contrário e é provavelmente um objeto do Cinturão de Kuiper capturado."
+      ],
+      "exploration": [
+        "A Voyager 2 é a única nave a ter visitado Netuno, passando por ele em agosto de 1989.",
+        "Em 2022, o Telescópio Espacial James Webb captou a imagem mais nítida dos anéis de Netuno em mais de 30 anos."
+      ]
+    }
+  },
+  "moons": {
+    "moon": {
+      "name": "Lua",
+      "description": "O único satélite natural da Terra, provavelmente formado a partir de detritos depois de um corpo do tamanho de Marte colidir com a jovem Terra."
+    },
+    "phobos": {
+      "name": "Fobos",
+      "description": "A maior das duas luas de Marte. Está lentamente se aproximando em espiral e deverá cair em Marte ou desintegrar-se dentro de cerca de 50 milhões de anos."
+    },
+    "deimos": {
+      "name": "Deimos",
+      "description": "A lua exterior, menor, de Marte — um corpo irregular e craterizado com apenas cerca de 12 km de largura."
+    },
+    "io": {
+      "name": "Io",
+      "description": "O mundo vulcanicamente mais ativo do sistema solar, com centenas de vulcões."
+    },
+    "europa": {
+      "name": "Europa",
+      "description": "Uma lua gelada com um oceano global de água salgada sob a crosta — um alvo privilegiado na busca de vida além da Terra."
+    },
+    "ganymede": {
+      "name": "Ganimedes",
+      "description": "A maior lua do sistema solar e a única lua conhecida que gera o seu próprio campo magnético."
+    },
+    "callisto": {
+      "name": "Calisto",
+      "description": "Um dos objetos mais craterizados do sistema solar, com uma antiga superfície gelada."
+    },
+    "titan": {
+      "name": "Titã",
+      "description": "A maior lua de Saturno tem uma espessa atmosfera de nitrogênio e lagos e mares de metano e etano líquidos."
+    },
+    "enceladus": {
+      "name": "Encélado",
+      "description": "Uma pequena lua gelada que lança jatos de água de um oceano subterrâneo através de fraturas perto do polo sul."
+    },
+    "mimas": {
+      "name": "Mimas",
+      "description": "Uma pequena lua dominada pela cratera Herschel, cuja largura é cerca de um terço da do próprio Mimas."
+    },
+    "rhea": {
+      "name": "Reia",
+      "description": "A segunda maior lua de Saturno, um mundo frio e sem atmosfera, de gelo e rocha."
+    },
+    "titania": {
+      "name": "Titânia",
+      "description": "A maior lua de Urano, cortada por enormes vales de falhas."
+    },
+    "oberon": {
+      "name": "Oberon",
+      "description": "A mais exterior das principais luas de Urano, com uma superfície antiga e muito craterizada."
+    },
+    "miranda": {
+      "name": "Miranda",
+      "description": "Uma pequena lua com uma das paisagens mais estranhas do sistema solar, incluindo penhascos com cerca de 20 km de altura."
+    },
+    "triton": {
+      "name": "Tritão",
+      "description": "A maior lua de Netuno orbita ao contrário e tem jatos semelhantes a géiseres que irrompem da sua superfície de nitrogênio congelado."
+    },
+    "proteus": {
+      "name": "Proteu",
+      "description": "Uma das maiores luas de forma irregular do sistema solar, descoberta pela Voyager 2 em 1989."
+    }
+  }
+}

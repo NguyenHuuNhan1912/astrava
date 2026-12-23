@@ -1,0 +1,233 @@
+{
+  "page": {
+    "eyebrow": "Jenseits der Planeten",
+    "title": "Universum-Explorer",
+    "intro": "Von den nächsten Sternen bis zu supermassereichen Schwarzen Löchern: Erkunde die wichtigsten Objektarten im Kosmos. Die Angaben stammen von der NASA und aus begutachteter Forschung; astronomische Entfernungen sind Näherungswerte."
+  },
+  "category": {
+    "objectCount": "{{count}} bemerkenswerte Objekte",
+    "explore": "Entdecken",
+    "backToUniverse": "Universum",
+    "featured": "Bemerkenswerte Objekte",
+    "openSolarSystem": "3D-Sonnensystem öffnen",
+    "imageCredit": "Bild: {{credit}}",
+    "otherCategories": "Weiter entdecken"
+  },
+  "stats": {
+    "type": "Typ",
+    "distance": "Entfernung von der Erde",
+    "distanceFromSun": "Entfernung von der Sonne",
+    "diameter": "Durchmesser",
+    "mass": "Masse",
+    "discovered": "Entdeckt",
+    "spectralType": "Spektraltyp",
+    "stars": "Geschätzte Sternanzahl",
+    "moons": "Bekannte Monde",
+    "orbitalPeriod": "Umlaufzeit",
+    "planets": "Bekannte Planeten"
+  },
+  "categories": {
+    "solarSystem": {
+      "name": "Sonnensystem",
+      "tagline": "Unsere Sonne und alles, was an sie gebunden ist",
+      "description": "Das Sonnensystem entstand vor etwa 4,6 Milliarden Jahren. Neben der Sonne und acht Planeten enthält es Zwergplaneten, Hunderte von Monden, Millionen von Asteroiden und unzählige Kometen, die weit über Neptun hinausreichen."
+    },
+    "stars": {
+      "name": "Sterne",
+      "tagline": "Kernfusionsöfen, die den Kosmos erhellen",
+      "description": "Sterne sind riesige Kugeln aus heißem Gas, die leuchten, weil in ihrem Kern leichte Elemente zu schwereren verschmelzen. Die Farbe eines Sterns verrät seine Oberflächentemperatur, seine Masse bestimmt, wie er lebt und stirbt."
+    },
+    "galaxies": {
+      "name": "Galaxien",
+      "tagline": "Inseluniversen aus Sternen, Gas und Dunkler Materie",
+      "description": "Galaxien sind riesige Systeme aus Sternen, Gas, Staub und Dunkler Materie, die durch die Schwerkraft zusammengehalten werden. Sie treten als Spiral-, elliptische und irreguläre Galaxien auf, und die meisten großen Galaxien beherbergen in ihrem Zentrum ein supermassereiches Schwarzes Loch."
+    },
+    "nebulae": {
+      "name": "Nebel",
+      "tagline": "Wolken, in denen Sterne geboren werden und sterben",
+      "description": "Nebel sind Wolken aus Gas und Staub. Manche sind Sternentstehungsgebiete, in denen neue Sterne entstehen; andere sind die leuchtenden Überreste sterbender Sterne, etwa planetarische Nebel und Supernova-Überreste."
+    },
+    "blackHoles": {
+      "name": "Schwarze Löcher",
+      "tagline": "Wo die Schwerkraft selbst Licht gefangen hält",
+      "description": "Ein Schwarzes Loch ist eine Region, in der Materie so stark verdichtet ist, dass nichts, nicht einmal Licht, seiner Schwerkraft entkommen kann. Schwarze Löcher stellarer Masse entstehen, wenn massereiche Sterne kollabieren, während supermassereiche Schwarze Löcher im Zentrum von Galaxien sitzen."
+    },
+    "exoplanets": {
+      "name": "Exoplaneten",
+      "tagline": "Welten um andere Sterne",
+      "description": "Exoplaneten sind Planeten jenseits unseres Sonnensystems. Astronomen haben mehr als 6.000 von ihnen bestätigt, von glühend heißen Gasriesen bis zu Gesteinswelten in der habitablen Zone ihres Sterns."
+    }
+  },
+  "objects": {
+    "pluto": {
+      "name": "Pluto",
+      "kind": "Zwergplanet",
+      "description": "Ein Zwergplanet im Kuipergürtel mit Bergen aus Wassereis und einer weiten Ebene aus Stickstoffeis. 2006 wurde er vom Planeten zum Zwergplaneten umklassifiziert."
+    },
+    "ceres": {
+      "name": "Ceres",
+      "kind": "Zwergplanet",
+      "description": "Das größte Objekt im Asteroidengürtel zwischen Mars und Jupiter. Die Raumsonde Dawn der NASA fand in seinen Kratern helle Salzablagerungen."
+    },
+    "asteroidBelt": {
+      "name": "Hauptasteroidengürtel",
+      "kind": "Region",
+      "description": "Eine Region zwischen Mars und Jupiter mit Millionen von Gesteinskörpern. Ihre Gesamtmasse ist geringer als die des Erdmonds."
+    },
+    "kuiperBelt": {
+      "name": "Kuipergürtel",
+      "kind": "Region",
+      "description": "Ein riesiger Ring aus Eiskörpern jenseits von Neptun, Heimat von Pluto und anderen Zwergplaneten und Ursprung vieler kurzperiodischer Kometen."
+    },
+    "oortCloud": {
+      "name": "Oortsche Wolke",
+      "kind": "Theoretische Region",
+      "description": "Eine theoretisch angenommene Hülle aus Eisobjekten rund um das Sonnensystem, vermutlich der Ursprung langperiodischer Kometen. Sie wurde nie direkt beobachtet."
+    },
+    "proximaCentauri": {
+      "name": "Proxima Centauri",
+      "kind": "Roter Zwerg",
+      "description": "Der der Sonne am nächsten bekannte Stern. Dieser kleine, kühle Rote Zwerg beherbergt mindestens einen Planeten, Proxima b, in seiner habitablen Zone."
+    },
+    "alphaCentauriA": {
+      "name": "Alpha Centauri A",
+      "kind": "Sonnenähnlicher Stern",
+      "description": "Das hellste Mitglied des der Sonne nächsten Sternsystems. Er ist etwas größer und heller als die Sonne und umkreist gemeinsam mit seinem Begleiter Alpha Centauri B einen gemeinsamen Schwerpunkt."
+    },
+    "sirius": {
+      "name": "Sirius",
+      "kind": "Hauptreihenstern",
+      "description": "Der hellste Stern am Nachthimmel. Sirius A hat etwa die doppelte Masse der Sonne und wird von einem lichtschwachen Weißen Zwerg, Sirius B, umkreist."
+    },
+    "betelgeuse": {
+      "name": "Beteigeuze",
+      "kind": "Roter Überriese",
+      "description": "Ein Roter Überriese im Orion. Würde man ihn ins Zentrum unseres Sonnensystems setzen, reichte er über die Marsbahn hinaus. Es wird erwartet, dass er sein Leben als Supernova beendet."
+    },
+    "vega": {
+      "name": "Wega",
+      "kind": "Hauptreihenstern",
+      "description": "Einer der hellsten Sterne am Nordhimmel. 1850 war sie nach der Sonne der erste Stern, der fotografiert wurde."
+    },
+    "polaris": {
+      "name": "Polarstern",
+      "kind": "Gelber Überriese",
+      "description": "Der Nordstern, der fast direkt über dem Nordpol der Erde steht. Er ist ein pulsierender Cepheiden-Veränderlicher in einem Mehrfachsternsystem."
+    },
+    "milkyWay": {
+      "name": "Milchstraße",
+      "kind": "Balkenspiralgalaxie",
+      "description": "Unsere Heimatgalaxie mit schätzungsweise 100 bis 400 Milliarden Sternen. Das Sonnensystem liegt etwa 26.000 Lichtjahre von ihrem Zentrum entfernt."
+    },
+    "andromeda": {
+      "name": "Andromedagalaxie (M31)",
+      "kind": "Spiralgalaxie",
+      "description": "Die der Milchstraße nächste große Galaxie und eines der am weitesten entfernten mit bloßem Auge sichtbaren Objekte."
+    },
+    "triangulum": {
+      "name": "Dreiecksnebel (M33)",
+      "kind": "Spiralgalaxie",
+      "description": "Das drittgrößte Mitglied der Lokalen Gruppe von Galaxien nach Andromeda und der Milchstraße, mit vielen aktiven Sternentstehungsgebieten."
+    },
+    "lmc": {
+      "name": "Große Magellansche Wolke",
+      "kind": "Satellitengalaxie",
+      "description": "Eine Satellitengalaxie der Milchstraße, die von der Südhalbkugel aus sichtbar ist. 1987 ereignete sich dort SN 1987A, die nächste seit 1604 beobachtete Supernova."
+    },
+    "whirlpool": {
+      "name": "Whirlpool-Galaxie (M51)",
+      "kind": "Wechselwirkende Spiralgalaxie",
+      "description": "Eine klassische Spiralgalaxie in Draufsicht, deren Arme durch die gravitative Wechselwirkung mit ihrer kleineren Begleiterin NGC 5195 geformt werden."
+    },
+    "sombrero": {
+      "name": "Sombrero-Galaxie (M104)",
+      "kind": "Spiralgalaxie",
+      "description": "Benannt nach ihrem hellen zentralen Bulge und ihrem markanten Staubband, die ihr das Aussehen eines breitkrempigen Huts verleihen."
+    },
+    "orion": {
+      "name": "Orionnebel (M42)",
+      "kind": "Sternentstehungsgebiet",
+      "description": "Das der Erde nächste große Sternentstehungsgebiet, mit bloßem Auge als verschwommener Fleck im Schwert des Orion sichtbar."
+    },
+    "eagle": {
+      "name": "Adlernebel (M16)",
+      "kind": "Sternentstehungsgebiet",
+      "description": "Heimat der „Säulen der Schöpfung“, aufragender Säulen aus Gas und Staub, in denen neue Sterne entstehen."
+    },
+    "crab": {
+      "name": "Krebsnebel (M1)",
+      "kind": "Supernova-Überrest",
+      "description": "Die sich ausdehnenden Überreste eines Sterns, dessen Explosion Astronomen im Jahr 1054 aufzeichneten. In seinem Zentrum liegt ein schnell rotierender Neutronenstern – ein Pulsar."
+    },
+    "carina": {
+      "name": "Carinanebel",
+      "kind": "Sternentstehungsgebiet",
+      "description": "Einer der größten und hellsten Nebel am Himmel, Heimat massereicher Sterne wie Eta Carinae. Webbs Bild der „Cosmic Cliffs“ zeigt den Rand eines jungen Sternentstehungsgebiets in ihm."
+    },
+    "helix": {
+      "name": "Helixnebel",
+      "kind": "Planetarischer Nebel",
+      "description": "Einer der der Erde nächsten planetarischen Nebel: die leuchtenden äußeren Schichten, die ein sterbender sonnenähnlicher Stern abgestoßen hat."
+    },
+    "ring": {
+      "name": "Ringnebel (M57)",
+      "kind": "Planetarischer Nebel",
+      "description": "Eine leuchtende Gashülle, die ein sterbender Stern im Sternbild Leier abgestoßen hat."
+    },
+    "sgrA": {
+      "name": "Sagittarius A*",
+      "kind": "Supermassereiches Schwarzes Loch",
+      "description": "Das supermassereiche Schwarze Loch im Zentrum der Milchstraße. Das Event Horizon Telescope veröffentlichte 2022 das erste Bild seines Schattens."
+    },
+    "m87": {
+      "name": "M87*",
+      "kind": "Supermassereiches Schwarzes Loch",
+      "description": "Das erste jemals abgebildete Schwarze Loch, 2019 vom Event Horizon Telescope aufgenommen, im Herzen der riesigen elliptischen Galaxie Messier 87."
+    },
+    "cygnusX1": {
+      "name": "Cygnus X-1",
+      "kind": "Schwarzes Loch stellarer Masse",
+      "description": "Eine der ersten Röntgenquellen, die weithin als Schwarzes Loch anerkannt wurden. Es zieht Materie von einem massereichen blauen Begleitstern ab."
+    },
+    "gaiaBh1": {
+      "name": "Gaia BH1",
+      "kind": "Schwarzes Loch stellarer Masse",
+      "description": "Eines der der Erde nächsten bekannten Schwarzen Löcher, 2022 anhand der Bewegung seines sonnenähnlichen Begleitsterns in Daten der ESA-Mission Gaia entdeckt."
+    },
+    "gw150914": {
+      "name": "GW150914",
+      "kind": "Verschmelzung Schwarzer Löcher",
+      "description": "Die ersten jemals nachgewiesenen Gravitationswellen, am 14. September 2015 von LIGO aufgezeichnet, ausgelöst durch die Verschmelzung zweier Schwarzer Löcher in etwa 1,3 Milliarden Lichtjahren Entfernung."
+    },
+    "peg51b": {
+      "name": "51 Pegasi b",
+      "kind": "Heißer Jupiter",
+      "description": "Der erste Exoplanet, der um einen sonnenähnlichen Stern entdeckt wurde, 1995. Seine Entdecker teilten sich 2019 den Nobelpreis für Physik."
+    },
+    "proximaB": {
+      "name": "Proxima Centauri b",
+      "kind": "Wahrscheinlicher Gesteinsplanet",
+      "description": "Ein Planet mit mindestens etwa der Masse der Erde, der in der habitablen Zone des der Sonne nächsten Sterns kreist."
+    },
+    "trappist1": {
+      "name": "TRAPPIST-1-System",
+      "kind": "Planetensystem",
+      "description": "Sieben erdgroße Planeten, die einen kühlen Roten Zwergstern umkreisen, mehrere davon in dessen habitabler Zone."
+    },
+    "k218b": {
+      "name": "K2-18 b",
+      "kind": "Sub-Neptun",
+      "description": "Ein Planet mit etwa der 8,6-fachen Erdmasse in der habitablen Zone seines Sterns. Webb wies 2023 Methan und Kohlendioxid in seiner Atmosphäre nach."
+    },
+    "hd209458b": {
+      "name": "HD 209458 b",
+      "kind": "Heißer Jupiter",
+      "description": "Der erste Exoplanet, der beim Vorüberzug vor seinem Stern beobachtet wurde (1999), und der erste mit nachgewiesener Atmosphäre."
+    },
+    "kepler186f": {
+      "name": "Kepler-186f",
+      "kind": "Erdgroßer Planet",
+      "description": "Der erste erdgroße Planet in der habitablen Zone eines anderen Sterns, 2014 von der NASA-Mission Kepler entdeckt."
+    }
+  }
+}

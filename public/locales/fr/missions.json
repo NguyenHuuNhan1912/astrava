@@ -1,0 +1,274 @@
+{
+  "page": {
+    "eyebrow": "L’humanité dans l’espace",
+    "title": "Missions spatiales",
+    "intro": "Des missions emblématiques qui ont façonné notre compréhension du cosmos. Ces informations sont sélectionnées localement — les statuts correspondent à la date indiquée et ne sont pas de la télémétrie en direct."
+  },
+  "filters": {
+    "status": "Statut",
+    "agency": "Agence",
+    "all": "Tous",
+    "allAgencies": "Toutes les agences",
+    "results": "{{count}} missions",
+    "empty": "Aucune mission ne correspond à ces filtres."
+  },
+  "status": {
+    "active": "Active",
+    "completed": "Terminée"
+  },
+  "fields": {
+    "agency": "Agence",
+    "launchDate": "Date de lancement",
+    "destination": "Destination",
+    "status": "Statut",
+    "statusAsOf": "Statut au {{date}}",
+    "objectives": "Objectifs de la mission",
+    "highlights": "Étapes clés",
+    "launchedAgo": "Lancée {{time}}",
+    "ended": "Terminée le {{date}}"
+  },
+  "exploreDestination": "Explorer la destination",
+  "destinations": {
+    "earthOrbit": "Orbite terrestre",
+    "moon": "Lune",
+    "mars": "Mars",
+    "jupiter": "Jupiter",
+    "saturn": "Saturne",
+    "sun": "Soleil",
+    "outerPlanets": "Planètes externes et espace interstellaire",
+    "plutoKuiperBelt": "Pluton et la ceinture de Kuiper",
+    "sunEarthL2": "Point de Lagrange L2 Soleil–Terre"
+  },
+  "agencies": {
+    "nasa": {
+      "short": "NASA",
+      "name": "National Aeronautics and Space Administration (États-Unis)"
+    },
+    "esa": {
+      "short": "ESA",
+      "name": "Agence spatiale européenne"
+    },
+    "csa": {
+      "short": "CSA",
+      "name": "Agence spatiale canadienne"
+    },
+    "asi": {
+      "short": "ASI",
+      "name": "Agence spatiale italienne"
+    },
+    "jaxa": {
+      "short": "JAXA",
+      "name": "Agence japonaise d’exploration aérospatiale"
+    },
+    "isro": {
+      "short": "ISRO",
+      "name": "Organisation indienne de recherche spatiale"
+    },
+    "ussr": {
+      "short": "URSS",
+      "name": "Programme spatial soviétique"
+    }
+  },
+  "notes": {
+    "artemis": "Au {{date}}, Artemis II — un vol habité autour de la Lune — était en préparation pour un lancement en 2026."
+  },
+  "items": {
+    "sputnik1": {
+      "name": "Spoutnik 1",
+      "summary": "Le premier satellite artificiel. Ses simples bips radio ont marqué le début de l’ère spatiale.",
+      "objectives": [
+        "Démontrer qu’un satellite artificiel pouvait être placé en orbite terrestre",
+        "Émettre des signaux radio pouvant être suivis depuis le sol",
+        "Étudier la densité de la haute atmosphère grâce à la décroissance de l’orbite du satellite"
+      ],
+      "highlights": [
+        "Lancé le 4 octobre 1957 depuis le cosmodrome de Baïkonour",
+        "A émis des signaux radio pendant environ trois semaines, jusqu’à l’épuisement de ses batteries",
+        "Rentré dans l’atmosphère en janvier 1958"
+      ]
+    },
+    "vostok1": {
+      "name": "Vostok 1",
+      "summary": "Le premier vol spatial habité : le cosmonaute Youri Gagarine a effectué un tour complet de la Terre.",
+      "objectives": [
+        "Envoyer un être humain en orbite et le ramener sain et sauf",
+        "Étudier la réaction du corps humain au lancement, à l’apesanteur et à la rentrée atmosphérique"
+      ],
+      "highlights": [
+        "Lancé le 12 avril 1961",
+        "A accompli une seule orbite autour de la Terre en environ 108 minutes",
+        "Gagarine s’est éjecté de la capsule et a atterri en parachute, comme prévu"
+      ]
+    },
+    "apollo11": {
+      "name": "Apollo 11",
+      "summary": "Le premier atterrissage habité sur la Lune. Neil Armstrong et Buzz Aldrin ont marché à la surface pendant que Michael Collins restait en orbite.",
+      "objectives": [
+        "Poser des astronautes sur la Lune et les ramener sains et saufs sur Terre",
+        "Collecter des échantillons de roches et de sol lunaires",
+        "Déployer des expériences scientifiques à la surface"
+      ],
+      "highlights": [
+        "Le module lunaire Eagle s’est posé dans la mer de la Tranquillité le 20 juillet 1969",
+        "L’équipage a rapporté environ 21,5 kg d’échantillons lunaires",
+        "Amerrissage dans l’océan Pacifique le 24 juillet 1969"
+      ]
+    },
+    "voyager1": {
+      "name": "Voyager 1",
+      "summary": "Lancée pour étudier Jupiter et Saturne, Voyager 1 est devenue la première sonde à atteindre l’espace interstellaire et reste l’objet fabriqué par l’humanité le plus éloigné.",
+      "objectives": [
+        "Étudier de près Jupiter, Saturne et leurs lunes",
+        "Explorer l’héliosphère externe et sa frontière avec l’espace interstellaire"
+      ],
+      "highlights": [
+        "A survolé Jupiter en 1979 et Saturne en 1980",
+        "A pris en 1990 l’image « Pale Blue Dot » de la Terre",
+        "A pénétré dans l’espace interstellaire le 25 août 2012"
+      ]
+    },
+    "voyager2": {
+      "name": "Voyager 2",
+      "summary": "La seule sonde à avoir visité les quatre planètes géantes — Jupiter, Saturne, Uranus et Neptune.",
+      "objectives": [
+        "Réaliser un « grand tour » des planètes externes",
+        "Étudier leurs atmosphères, leurs anneaux, leurs champs magnétiques et leurs lunes",
+        "Mesurer les conditions à la limite de l’héliosphère"
+      ],
+      "highlights": [
+        "A survolé Jupiter (1979), Saturne (1981), Uranus (1986) et Neptune (1989)",
+        "Reste la seule sonde à avoir visité Uranus et Neptune",
+        "A pénétré dans l’espace interstellaire le 5 novembre 2018"
+      ]
+    },
+    "hubble": {
+      "name": "Télescope spatial Hubble",
+      "summary": "Un télescope spatial en orbite terrestre basse qui a transformé l’astronomie grâce à ses observations dans l’ultraviolet, le visible et le proche infrarouge.",
+      "objectives": [
+        "Observer l’univers au-dessus des effets de flou de l’atmosphère terrestre",
+        "Mesurer le taux d’expansion de l’univers",
+        "Étudier la formation et l’évolution des galaxies, des étoiles et des planètes"
+      ],
+      "highlights": [
+        "Déployé depuis la navette spatiale Discovery en avril 1990",
+        "Réparé et amélioré par des astronautes lors de cinq missions de maintenance entre 1993 et 2009",
+        "A contribué à révéler que l’expansion de l’univers s’accélère"
+      ]
+    },
+    "cassini": {
+      "name": "Cassini–Huygens",
+      "summary": "Une mission conjointe de la NASA, de l’ESA et de l’Agence spatiale italienne qui a orbité autour de Saturne pendant 13 ans et déposé une sonde sur Titan.",
+      "objectives": [
+        "Étudier l’atmosphère, les anneaux et la magnétosphère de Saturne",
+        "Examiner les lunes de Saturne, en particulier Titan et Encelade",
+        "Poser la sonde Huygens sur Titan"
+      ],
+      "highlights": [
+        "Mise en orbite autour de Saturne en 2004",
+        "Huygens s’est posée sur Titan le 14 janvier 2005 — l’atterrissage le plus lointain jamais réalisé",
+        "A découvert des panaches d’eau jaillissant d’Encelade",
+        "Fin de mission par un plongeon dans l’atmosphère de Saturne le 15 septembre 2017"
+      ]
+    },
+    "newHorizons": {
+      "name": "New Horizons",
+      "summary": "La première mission vers Pluton. Elle a ensuite survolé Arrokoth, dans la ceinture de Kuiper, l’objet le plus lointain jamais exploré de près.",
+      "objectives": [
+        "Cartographier les surfaces et étudier la géologie de Pluton et de sa lune Charon",
+        "Étudier l’atmosphère de Pluton",
+        "Explorer des objets de la ceinture de Kuiper"
+      ],
+      "highlights": [
+        "A survolé Pluton le 14 juillet 2015",
+        "A révélé Sputnik Planitia, une vaste plaine en forme de cœur faite de glace d’azote",
+        "A survolé Arrokoth le 1er janvier 2019"
+      ]
+    },
+    "juno": {
+      "name": "Juno",
+      "summary": "Un engin à énergie solaire en orbite polaire autour de Jupiter, qui sonde ce qui se cache sous les nuages de la planète.",
+      "objectives": [
+        "Comprendre l’origine et l’évolution de Jupiter",
+        "Cartographier ses champs de gravité et magnétique",
+        "Mesurer l’eau et l’ammoniac en profondeur dans son atmosphère",
+        "Étudier ses aurores polaires"
+      ],
+      "highlights": [
+        "Arrivée à Jupiter en juillet 2016",
+        "Première sonde à étudier Jupiter depuis une orbite polaire",
+        "A effectué des survols rapprochés des lunes Ganymède, Europe et Io durant sa mission étendue"
+      ]
+    },
+    "perseverance": {
+      "name": "Rover Mars Perseverance",
+      "summary": "Un rover de la taille d’une voiture qui explore le cratère Jezero, un ancien lit de lac, à la recherche de traces de vie microbienne passée et collecte des échantillons.",
+      "objectives": [
+        "Rechercher des signes de vie microbienne ancienne",
+        "Caractériser le climat et la géologie de Mars",
+        "Collecter et sceller des échantillons de roche et de sol en vue d’un éventuel retour sur Terre",
+        "Tester des technologies pour la future exploration humaine"
+      ],
+      "highlights": [
+        "S’est posé dans le cratère Jezero le 18 février 2021",
+        "Transportait l’hélicoptère Ingenuity, qui a réalisé le premier vol motorisé et contrôlé sur une autre planète",
+        "Son expérience MOXIE a produit de l’oxygène à partir de l’atmosphère martienne"
+      ]
+    },
+    "jwst": {
+      "name": "Télescope spatial James Webb",
+      "summary": "Le plus grand et le plus puissant télescope spatial jamais lancé, qui observe l’univers en lumière infrarouge depuis environ 1,5 million de km de la Terre.",
+      "objectives": [
+        "Observer les premières galaxies formées après le Big Bang",
+        "Étudier la formation des étoiles et des systèmes planétaires",
+        "Analyser les atmosphères des exoplanètes"
+      ],
+      "highlights": [
+        "Lancé par une fusée Ariane 5 le 25 décembre 2021",
+        "Son miroir primaire de 6,5 mètres est composé de 18 segments recouverts d’or",
+        "A publié ses premières images en couleur le 12 juillet 2022"
+      ]
+    },
+    "artemis": {
+      "name": "Programme Artemis",
+      "summary": "Le programme de la NASA, avec des partenaires internationaux, visant à ramener des humains sur la Lune et à y bâtir une présence durable, comme étape vers Mars.",
+      "objectives": [
+        "Poser des astronautes près du pôle sud lunaire",
+        "Établir avec des partenaires une exploration lunaire durable",
+        "Préparer les futures missions habitées vers Mars"
+      ],
+      "highlights": [
+        "Artemis I a fait voler le vaisseau Orion sans équipage autour de la Lune du 16 novembre au 11 décembre 2022",
+        "Artemis II doit envoyer quatre astronautes autour de la Lune",
+        "Les partenaires comprennent l’ESA, la JAXA et l’Agence spatiale canadienne"
+      ]
+    },
+    "parker": {
+      "name": "Parker Solar Probe",
+      "summary": "La première sonde à traverser l’atmosphère externe du Soleil, la couronne.",
+      "objectives": [
+        "Retracer comment l’énergie et la chaleur circulent dans la couronne solaire",
+        "Découvrir ce qui accélère le vent solaire",
+        "Étudier les particules énergétiques solaires"
+      ],
+      "highlights": [
+        "Lancée le 12 août 2018",
+        "Est passée à environ 6,1 millions de km de la surface solaire le 24 décembre 2024",
+        "L’objet fabriqué par l’humanité le plus rapide, atteignant environ 690 000 km/h"
+      ]
+    },
+    "chandrayaan3": {
+      "name": "Chandrayaan-3",
+      "summary": "La mission lunaire indienne qui a réalisé le premier atterrissage en douceur près du pôle sud de la Lune.",
+      "objectives": [
+        "Démontrer un atterrissage lunaire en douceur et en toute sécurité",
+        "Faire fonctionner un rover à la surface de la Lune",
+        "Mener des expériences scientifiques sur place"
+      ],
+      "highlights": [
+        "Lancée le 14 juillet 2023",
+        "L’atterrisseur Vikram s’est posé le 23 août 2023, faisant de l’Inde le quatrième pays à réussir un alunissage en douceur",
+        "Le rover Pragyan a confirmé la présence de soufre près du pôle sud lunaire"
+      ]
+    }
+  }
+}

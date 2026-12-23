@@ -1,0 +1,274 @@
+{
+  "page": {
+    "eyebrow": "Nhân loại trong không gian",
+    "title": "Các sứ mệnh vũ trụ",
+    "intro": "Những sứ mệnh mang tính bước ngoặt đã định hình hiểu biết của chúng ta về vũ trụ. Thông tin này được tuyển chọn cục bộ — trạng thái mô tả theo ngày hiển thị và không phải dữ liệu đo từ xa trực tiếp."
+  },
+  "filters": {
+    "status": "Trạng thái",
+    "agency": "Cơ quan",
+    "all": "Tất cả",
+    "allAgencies": "Tất cả cơ quan",
+    "results": "{{count}} sứ mệnh",
+    "empty": "Không có sứ mệnh nào khớp với các bộ lọc này."
+  },
+  "status": {
+    "active": "Đang hoạt động",
+    "completed": "Đã hoàn thành"
+  },
+  "fields": {
+    "agency": "Cơ quan",
+    "launchDate": "Ngày phóng",
+    "destination": "Điểm đến",
+    "status": "Trạng thái",
+    "statusAsOf": "Trạng thái tính đến {{date}}",
+    "objectives": "Mục tiêu sứ mệnh",
+    "highlights": "Cột mốc",
+    "launchedAgo": "Phóng {{time}}",
+    "ended": "Kết thúc {{date}}"
+  },
+  "exploreDestination": "Khám phá điểm đến",
+  "destinations": {
+    "earthOrbit": "Quỹ đạo Trái Đất",
+    "moon": "Mặt Trăng",
+    "mars": "Sao Hỏa",
+    "jupiter": "Sao Mộc",
+    "saturn": "Sao Thổ",
+    "sun": "Mặt Trời",
+    "outerPlanets": "Các hành tinh ngoài & không gian giữa các vì sao",
+    "plutoKuiperBelt": "Sao Diêm Vương & Vành đai Kuiper",
+    "sunEarthL2": "Điểm Lagrange L2 Mặt Trời–Trái Đất"
+  },
+  "agencies": {
+    "nasa": {
+      "short": "NASA",
+      "name": "Cục Hàng không và Vũ trụ Quốc gia (Hoa Kỳ)"
+    },
+    "esa": {
+      "short": "ESA",
+      "name": "Cơ quan Vũ trụ Châu Âu"
+    },
+    "csa": {
+      "short": "CSA",
+      "name": "Cơ quan Vũ trụ Canada"
+    },
+    "asi": {
+      "short": "ASI",
+      "name": "Cơ quan Vũ trụ Ý"
+    },
+    "jaxa": {
+      "short": "JAXA",
+      "name": "Cơ quan Thăm dò Hàng không Vũ trụ Nhật Bản"
+    },
+    "isro": {
+      "short": "ISRO",
+      "name": "Tổ chức Nghiên cứu Vũ trụ Ấn Độ"
+    },
+    "ussr": {
+      "short": "USSR",
+      "name": "Chương trình vũ trụ Liên Xô"
+    }
+  },
+  "notes": {
+    "artemis": "Tính đến {{date}}, Artemis II — chuyến bay có người lái quanh Mặt Trăng — đang được chuẩn bị phóng vào năm 2026."
+  },
+  "items": {
+    "sputnik1": {
+      "name": "Sputnik 1",
+      "summary": "Vệ tinh nhân tạo đầu tiên. Những tiếng bíp vô tuyến đơn giản của nó đã đánh dấu sự khởi đầu của Kỷ nguyên Vũ trụ.",
+      "objectives": [
+        "Chứng minh có thể đưa một vệ tinh nhân tạo lên quỹ đạo Trái Đất",
+        "Phát tín hiệu vô tuyến có thể theo dõi từ mặt đất",
+        "Nghiên cứu mật độ của tầng khí quyển trên cao dựa vào sự suy giảm quỹ đạo của vệ tinh"
+      ],
+      "highlights": [
+        "Phóng ngày 4 tháng 10 năm 1957 từ Sân bay vũ trụ Baikonur",
+        "Phát tín hiệu vô tuyến khoảng ba tuần cho đến khi hết pin",
+        "Rơi trở lại khí quyển vào tháng 1 năm 1958"
+      ]
+    },
+    "vostok1": {
+      "name": "Vostok 1",
+      "summary": "Chuyến bay vũ trụ có người lái đầu tiên: nhà du hành Yuri Gagarin hoàn thành một vòng quanh Trái Đất.",
+      "objectives": [
+        "Đưa một con người lên quỹ đạo và đưa anh trở về an toàn",
+        "Nghiên cứu phản ứng của cơ thể người với phóng, không trọng lực và trở lại khí quyển"
+      ],
+      "highlights": [
+        "Phóng ngày 12 tháng 4 năm 1961",
+        "Hoàn thành một vòng quanh Trái Đất trong khoảng 108 phút",
+        "Gagarin thoát khỏi khoang tàu và hạ cánh bằng dù, đúng như kế hoạch"
+      ]
+    },
+    "apollo11": {
+      "name": "Apollo 11",
+      "summary": "Lần hạ cánh có người lái đầu tiên lên Mặt Trăng. Neil Armstrong và Buzz Aldrin đi bộ trên bề mặt trong khi Michael Collins bay trên quỹ đạo phía trên.",
+      "objectives": [
+        "Đưa các phi hành gia hạ cánh lên Mặt Trăng và đưa họ trở về Trái Đất an toàn",
+        "Thu thập mẫu đá và đất Mặt Trăng",
+        "Triển khai các thí nghiệm khoa học trên bề mặt"
+      ],
+      "highlights": [
+        "Mô-đun Mặt Trăng Eagle hạ cánh xuống Biển Tĩnh Lặng ngày 20 tháng 7 năm 1969",
+        "Phi hành đoàn mang về khoảng 21,5 kg mẫu vật Mặt Trăng",
+        "Hạ xuống Thái Bình Dương ngày 24 tháng 7 năm 1969"
+      ]
+    },
+    "voyager1": {
+      "name": "Voyager 1",
+      "summary": "Được phóng để nghiên cứu Sao Mộc và Sao Thổ, Voyager 1 trở thành tàu vũ trụ đầu tiên tiến vào không gian giữa các vì sao và là vật thể nhân tạo ở xa nhất.",
+      "objectives": [
+        "Nghiên cứu cận cảnh Sao Mộc, Sao Thổ và các vệ tinh của chúng",
+        "Khám phá nhật quyển ngoài và ranh giới của nó với không gian giữa các vì sao"
+      ],
+      "highlights": [
+        "Bay qua Sao Mộc năm 1979 và Sao Thổ năm 1980",
+        "Chụp bức ảnh “Pale Blue Dot” về Trái Đất năm 1990",
+        "Tiến vào không gian giữa các vì sao ngày 25 tháng 8 năm 2012"
+      ]
+    },
+    "voyager2": {
+      "name": "Voyager 2",
+      "summary": "Tàu vũ trụ duy nhất từng ghé thăm cả bốn hành tinh khổng lồ — Sao Mộc, Sao Thổ, Sao Thiên Vương và Sao Hải Vương.",
+      "objectives": [
+        "Thực hiện “chuyến du hành lớn” qua các hành tinh ngoài",
+        "Nghiên cứu khí quyển, vành đai, từ trường và vệ tinh của chúng",
+        "Đo các điều kiện ở rìa nhật quyển"
+      ],
+      "highlights": [
+        "Bay qua Sao Mộc (1979), Sao Thổ (1981), Sao Thiên Vương (1986) và Sao Hải Vương (1989)",
+        "Vẫn là tàu vũ trụ duy nhất từng ghé thăm Sao Thiên Vương và Sao Hải Vương",
+        "Tiến vào không gian giữa các vì sao ngày 5 tháng 11 năm 2018"
+      ]
+    },
+    "hubble": {
+      "name": "Kính viễn vọng Không gian Hubble",
+      "summary": "Một kính viễn vọng không gian trên quỹ đạo thấp quanh Trái Đất, đã làm thay đổi ngành thiên văn học bằng các quan sát tử ngoại, ánh sáng khả kiến và cận hồng ngoại.",
+      "objectives": [
+        "Quan sát vũ trụ phía trên lớp khí quyển Trái Đất gây nhòe ảnh",
+        "Đo tốc độ giãn nở của vũ trụ",
+        "Nghiên cứu cách các thiên hà, ngôi sao và hành tinh hình thành và tiến hóa"
+      ],
+      "highlights": [
+        "Được triển khai từ tàu con thoi Discovery vào tháng 4 năm 1990",
+        "Được các phi hành gia sửa chữa và nâng cấp trong năm lần bảo dưỡng từ 1993 đến 2009",
+        "Góp phần chứng minh rằng sự giãn nở của vũ trụ đang tăng tốc"
+      ]
+    },
+    "cassini": {
+      "name": "Cassini–Huygens",
+      "summary": "Sứ mệnh chung của NASA, ESA và Cơ quan Vũ trụ Ý, đã quay quanh Sao Thổ trong 13 năm và đưa một tàu thăm dò hạ cánh xuống Titan.",
+      "objectives": [
+        "Nghiên cứu khí quyển, vành đai và từ quyển của Sao Thổ",
+        "Khảo sát các vệ tinh của Sao Thổ, đặc biệt là Titan và Enceladus",
+        "Đưa tàu thăm dò Huygens hạ cánh xuống Titan"
+      ],
+      "highlights": [
+        "Vào quỹ đạo quanh Sao Thổ năm 2004",
+        "Huygens hạ cánh xuống Titan ngày 14 tháng 1 năm 2005 — lần hạ cánh xa nhất từng thực hiện",
+        "Phát hiện các cột nước phun ra từ Enceladus",
+        "Kết thúc bằng cách lao vào khí quyển Sao Thổ ngày 15 tháng 9 năm 2017"
+      ]
+    },
+    "newHorizons": {
+      "name": "New Horizons",
+      "summary": "Sứ mệnh đầu tiên tới Sao Diêm Vương. Sau đó nó bay qua Arrokoth trong Vành đai Kuiper, thiên thể xa nhất từng được khám phá cận cảnh.",
+      "objectives": [
+        "Lập bản đồ bề mặt và nghiên cứu địa chất của Sao Diêm Vương và vệ tinh Charon",
+        "Nghiên cứu khí quyển của Sao Diêm Vương",
+        "Khám phá các thiên thể trong Vành đai Kuiper"
+      ],
+      "highlights": [
+        "Bay qua Sao Diêm Vương ngày 14 tháng 7 năm 2015",
+        "Phát hiện Sputnik Planitia, một đồng bằng băng nitơ rộng lớn hình trái tim",
+        "Bay qua Arrokoth ngày 1 tháng 1 năm 2019"
+      ]
+    },
+    "juno": {
+      "name": "Juno",
+      "summary": "Tàu vũ trụ chạy bằng năng lượng Mặt Trời trên quỹ đạo cực quanh Sao Mộc, thăm dò bên dưới các đám mây của hành tinh.",
+      "objectives": [
+        "Tìm hiểu nguồn gốc và quá trình tiến hóa của Sao Mộc",
+        "Lập bản đồ trường hấp dẫn và từ trường của nó",
+        "Đo lượng nước và amoniac sâu trong khí quyển",
+        "Nghiên cứu các cực quang ở vùng cực"
+      ],
+      "highlights": [
+        "Đến Sao Mộc vào tháng 7 năm 2016",
+        "Tàu vũ trụ đầu tiên nghiên cứu Sao Mộc từ quỹ đạo cực",
+        "Thực hiện các lần bay sát vệ tinh Ganymede, Europa và Io trong sứ mệnh mở rộng"
+      ]
+    },
+    "perseverance": {
+      "name": "Xe tự hành Perseverance trên Sao Hỏa",
+      "summary": "Một xe tự hành cỡ ô tô khám phá Hố Jezero, lòng hồ cổ đại, tìm kiếm dấu hiệu sự sống vi sinh vật trong quá khứ và thu thập mẫu vật.",
+      "objectives": [
+        "Tìm kiếm dấu hiệu sự sống vi sinh vật cổ đại",
+        "Xác định đặc điểm khí hậu và địa chất của Sao Hỏa",
+        "Thu thập và niêm phong mẫu đá và đất để có thể đưa về Trái Đất",
+        "Thử nghiệm các công nghệ cho việc thám hiểm có người lái trong tương lai"
+      ],
+      "highlights": [
+        "Hạ cánh xuống Hố Jezero ngày 18 tháng 2 năm 2021",
+        "Mang theo trực thăng Ingenuity, thực hiện chuyến bay có động cơ và điều khiển đầu tiên trên một hành tinh khác",
+        "Thí nghiệm MOXIE của nó đã tạo ra oxy từ khí quyển Sao Hỏa"
+      ]
+    },
+    "jwst": {
+      "name": "Kính viễn vọng Không gian James Webb",
+      "summary": "Kính viễn vọng không gian lớn nhất và mạnh nhất từng được phóng, quan sát vũ trụ bằng ánh sáng hồng ngoại từ khoảng cách khoảng 1,5 triệu km so với Trái Đất.",
+      "objectives": [
+        "Quan sát những thiên hà đầu tiên hình thành sau Vụ Nổ Lớn",
+        "Nghiên cứu cách các ngôi sao và hệ hành tinh hình thành",
+        "Phân tích khí quyển của các ngoại hành tinh"
+      ],
+      "highlights": [
+        "Được phóng bằng tên lửa Ariane 5 ngày 25 tháng 12 năm 2021",
+        "Gương chính 6,5 mét được ghép từ 18 phân đoạn phủ vàng",
+        "Công bố những bức ảnh đầy đủ màu sắc đầu tiên ngày 12 tháng 7 năm 2022"
+      ]
+    },
+    "artemis": {
+      "name": "Chương trình Artemis",
+      "summary": "Chương trình của NASA cùng các đối tác quốc tế nhằm đưa con người trở lại Mặt Trăng và xây dựng sự hiện diện lâu dài ở đó, như một bước tiến tới Sao Hỏa.",
+      "objectives": [
+        "Đưa các phi hành gia hạ cánh gần cực nam của Mặt Trăng",
+        "Thiết lập hoạt động thám hiểm Mặt Trăng bền vững cùng các đối tác",
+        "Chuẩn bị cho các sứ mệnh có người lái tới Sao Hỏa trong tương lai"
+      ],
+      "highlights": [
+        "Artemis I đã bay tàu Orion không người lái quanh Mặt Trăng từ ngày 16 tháng 11 đến ngày 11 tháng 12 năm 2022",
+        "Artemis II dự kiến đưa bốn phi hành gia bay quanh Mặt Trăng",
+        "Các đối tác gồm ESA, JAXA và Cơ quan Vũ trụ Canada"
+      ]
+    },
+    "parker": {
+      "name": "Parker Solar Probe",
+      "summary": "Tàu vũ trụ đầu tiên bay xuyên qua tầng khí quyển ngoài của Mặt Trời, tức vành nhật hoa.",
+      "objectives": [
+        "Truy vết cách năng lượng và nhiệt di chuyển qua vành nhật hoa",
+        "Khám phá điều gì tăng tốc gió Mặt Trời",
+        "Nghiên cứu các hạt năng lượng cao từ Mặt Trời"
+      ],
+      "highlights": [
+        "Phóng ngày 12 tháng 8 năm 2018",
+        "Đi qua cách bề mặt Mặt Trời khoảng 6,1 triệu km ngày 24 tháng 12 năm 2024",
+        "Vật thể nhân tạo nhanh nhất, đạt khoảng 690.000 km/h"
+      ]
+    },
+    "chandrayaan3": {
+      "name": "Chandrayaan-3",
+      "summary": "Sứ mệnh Mặt Trăng của Ấn Độ đã thực hiện lần hạ cánh mềm đầu tiên gần cực nam của Mặt Trăng.",
+      "objectives": [
+        "Chứng minh khả năng hạ cánh mềm an toàn trên Mặt Trăng",
+        "Vận hành một xe tự hành trên bề mặt Mặt Trăng",
+        "Thực hiện các thí nghiệm khoa học tại chỗ"
+      ],
+      "highlights": [
+        "Phóng ngày 14 tháng 7 năm 2023",
+        "Tàu đổ bộ Vikram hạ cánh ngày 23 tháng 8 năm 2023, đưa Ấn Độ trở thành quốc gia thứ tư hạ cánh mềm trên Mặt Trăng",
+        "Xe tự hành Pragyan xác nhận sự hiện diện của lưu huỳnh gần cực nam Mặt Trăng"
+      ]
+    }
+  }
+}

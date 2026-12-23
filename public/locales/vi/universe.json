@@ -1,0 +1,233 @@
+{
+  "page": {
+    "eyebrow": "Vượt ra ngoài các hành tinh",
+    "title": "Khám phá vũ trụ",
+    "intro": "Từ những ngôi sao gần nhất đến các lỗ đen siêu khối lượng, hãy khám phá những loại thiên thể chính trong vũ trụ. Số liệu lấy từ NASA và các nghiên cứu được bình duyệt; khoảng cách thiên văn chỉ là giá trị xấp xỉ."
+  },
+  "category": {
+    "objectCount": "{{count}} thiên thể nổi bật",
+    "explore": "Khám phá",
+    "backToUniverse": "Vũ trụ",
+    "featured": "Thiên thể nổi bật",
+    "openSolarSystem": "Mở Hệ Mặt Trời 3D",
+    "imageCredit": "Ảnh: {{credit}}",
+    "otherCategories": "Tiếp tục khám phá"
+  },
+  "stats": {
+    "type": "Loại",
+    "distance": "Khoảng cách từ Trái Đất",
+    "distanceFromSun": "Khoảng cách từ Mặt Trời",
+    "diameter": "Đường kính",
+    "mass": "Khối lượng",
+    "discovered": "Phát hiện",
+    "spectralType": "Lớp phổ",
+    "stars": "Số sao ước tính",
+    "moons": "Số vệ tinh đã biết",
+    "orbitalPeriod": "Chu kỳ quỹ đạo",
+    "planets": "Số hành tinh đã biết"
+  },
+  "categories": {
+    "solarSystem": {
+      "name": "Hệ Mặt Trời",
+      "tagline": "Mặt Trời của chúng ta và mọi thứ bị nó ràng buộc",
+      "description": "Hệ Mặt Trời hình thành cách đây khoảng 4,6 tỷ năm. Ngoài Mặt Trời và tám hành tinh, nó còn có các hành tinh lùn, hàng trăm vệ tinh, hàng triệu tiểu hành tinh và vô số sao chổi vươn xa hơn cả Sao Hải Vương."
+    },
+    "stars": {
+      "name": "Sao",
+      "tagline": "Những lò hạt nhân thắp sáng vũ trụ",
+      "description": "Sao là những quả cầu khí nóng khổng lồ, tỏa sáng nhờ tổng hợp các nguyên tố nhẹ thành nguyên tố nặng hơn trong lõi. Màu sắc của một ngôi sao cho biết nhiệt độ bề mặt, còn khối lượng quyết định cách nó sống và chết."
+    },
+    "galaxies": {
+      "name": "Thiên hà",
+      "tagline": "Những vũ trụ đảo của sao, khí và vật chất tối",
+      "description": "Thiên hà là những hệ thống rộng lớn gồm sao, khí, bụi và vật chất tối được liên kết bởi lực hấp dẫn. Chúng có dạng xoắn ốc, elip và không đều, và hầu hết các thiên hà lớn đều có một lỗ đen siêu khối lượng ở trung tâm."
+    },
+    "nebulae": {
+      "name": "Tinh vân",
+      "tagline": "Những đám mây nơi sao ra đời và lụi tàn",
+      "description": "Tinh vân là các đám mây khí và bụi. Một số là vườn ươm sao nơi các ngôi sao mới hình thành; số khác là tàn tích phát sáng của những ngôi sao đang chết, như tinh vân hành tinh và tàn dư siêu tân tinh."
+    },
+    "blackHoles": {
+      "name": "Lỗ đen",
+      "tagline": "Nơi lực hấp dẫn giữ chân cả ánh sáng",
+      "description": "Lỗ đen là vùng mà vật chất bị nén chặt đến mức không gì, kể cả ánh sáng, có thể thoát khỏi lực hấp dẫn của nó. Lỗ đen khối lượng sao hình thành khi các ngôi sao lớn sụp đổ, còn lỗ đen siêu khối lượng nằm ở trung tâm các thiên hà."
+    },
+    "exoplanets": {
+      "name": "Ngoại hành tinh",
+      "tagline": "Những thế giới quay quanh các ngôi sao khác",
+      "description": "Ngoại hành tinh là các hành tinh nằm ngoài Hệ Mặt Trời. Các nhà thiên văn đã xác nhận hơn 6.000 hành tinh như vậy, từ những hành tinh khí khổng lồ nóng bỏng đến các thế giới đá quay trong vùng ở được của ngôi sao chủ."
+    }
+  },
+  "objects": {
+    "pluto": {
+      "name": "Sao Diêm Vương",
+      "kind": "Hành tinh lùn",
+      "description": "Một hành tinh lùn trong Vành đai Kuiper với những ngọn núi băng nước và một đồng bằng rộng lớn băng nitơ. Năm 2006, nó bị tái phân loại từ hành tinh thành hành tinh lùn."
+    },
+    "ceres": {
+      "name": "Ceres",
+      "kind": "Hành tinh lùn",
+      "description": "Thiên thể lớn nhất trong vành đai tiểu hành tinh giữa Sao Hỏa và Sao Mộc. Tàu Dawn của NASA đã tìm thấy các mỏ muối sáng bên trong các hố va chạm của nó."
+    },
+    "asteroidBelt": {
+      "name": "Vành đai tiểu hành tinh chính",
+      "kind": "Vùng",
+      "description": "Một vùng giữa Sao Hỏa và Sao Mộc chứa hàng triệu thiên thể đá. Tổng khối lượng của nó nhỏ hơn khối lượng Mặt Trăng của Trái Đất."
+    },
+    "kuiperBelt": {
+      "name": "Vành đai Kuiper",
+      "kind": "Vùng",
+      "description": "Một vành đai khổng lồ các thiên thể băng nằm ngoài Sao Hải Vương, là nơi có Sao Diêm Vương cùng các hành tinh lùn khác và là nguồn của nhiều sao chổi chu kỳ ngắn."
+    },
+    "oortCloud": {
+      "name": "Đám mây Oort",
+      "kind": "Vùng giả thuyết",
+      "description": "Một lớp vỏ các thiên thể băng được giả thuyết bao quanh Hệ Mặt Trời, được cho là nguồn của các sao chổi chu kỳ dài. Nó chưa bao giờ được quan sát trực tiếp."
+    },
+    "proximaCentauri": {
+      "name": "Proxima Centauri",
+      "kind": "Sao lùn đỏ",
+      "description": "Ngôi sao gần Mặt Trời nhất được biết đến. Sao lùn đỏ nhỏ và lạnh này có ít nhất một hành tinh, Proxima b, nằm trong vùng ở được."
+    },
+    "alphaCentauriA": {
+      "name": "Alpha Centauri A",
+      "kind": "Sao giống Mặt Trời",
+      "description": "Thành viên sáng nhất của hệ sao gần Mặt Trời nhất. Nó lớn hơn và sáng hơn Mặt Trời một chút, và quay cùng người bạn đồng hành Alpha Centauri B."
+    },
+    "sirius": {
+      "name": "Sirius",
+      "kind": "Sao dãy chính",
+      "description": "Ngôi sao sáng nhất trên bầu trời đêm. Sirius A có khối lượng gấp khoảng hai lần Mặt Trời và được một sao lùn trắng mờ, Sirius B, quay quanh."
+    },
+    "betelgeuse": {
+      "name": "Betelgeuse",
+      "kind": "Sao siêu khổng lồ đỏ",
+      "description": "Một sao siêu khổng lồ đỏ trong chòm Orion. Nếu đặt ở trung tâm Hệ Mặt Trời, nó sẽ vươn ra ngoài quỹ đạo Sao Hỏa. Nó được dự đoán sẽ kết thúc đời mình bằng một vụ siêu tân tinh."
+    },
+    "vega": {
+      "name": "Vega",
+      "kind": "Sao dãy chính",
+      "description": "Một trong những ngôi sao sáng nhất bầu trời phương bắc. Năm 1850, nó trở thành ngôi sao đầu tiên ngoài Mặt Trời được chụp ảnh."
+    },
+    "polaris": {
+      "name": "Polaris",
+      "kind": "Sao siêu khổng lồ vàng",
+      "description": "Sao Bắc Cực, nằm gần như ngay phía trên Cực Bắc của Trái Đất. Đây là một sao biến quang Cepheid dao động trong một hệ sao bội."
+    },
+    "milkyWay": {
+      "name": "Dải Ngân Hà",
+      "kind": "Thiên hà xoắn ốc có thanh",
+      "description": "Thiên hà quê hương của chúng ta, chứa ước tính từ 100 đến 400 tỷ ngôi sao. Hệ Mặt Trời nằm cách trung tâm của nó khoảng 26.000 năm ánh sáng."
+    },
+    "andromeda": {
+      "name": "Thiên hà Andromeda (M31)",
+      "kind": "Thiên hà xoắn ốc",
+      "description": "Thiên hà lớn gần Dải Ngân Hà nhất và là một trong những thiên thể xa nhất có thể nhìn thấy bằng mắt thường."
+    },
+    "triangulum": {
+      "name": "Thiên hà Tam Giác (M33)",
+      "kind": "Thiên hà xoắn ốc",
+      "description": "Thành viên lớn thứ ba của Nhóm Thiên hà Địa phương, sau Andromeda và Dải Ngân Hà, với nhiều vùng hình thành sao đang hoạt động."
+    },
+    "lmc": {
+      "name": "Đám mây Magellan Lớn",
+      "kind": "Thiên hà vệ tinh",
+      "description": "Một thiên hà vệ tinh của Dải Ngân Hà, có thể thấy từ Nam bán cầu. Năm 1987, nơi đây xuất hiện SN 1987A, siêu tân tinh gần nhất được quan sát kể từ năm 1604."
+    },
+    "whirlpool": {
+      "name": "Thiên hà Xoáy Nước (M51)",
+      "kind": "Thiên hà xoắn ốc tương tác",
+      "description": "Một thiên hà xoắn ốc nhìn thẳng mặt điển hình, với các nhánh xoắn được định hình bởi tương tác hấp dẫn với người bạn đồng hành nhỏ hơn, NGC 5195."
+    },
+    "sombrero": {
+      "name": "Thiên hà Sombrero (M104)",
+      "kind": "Thiên hà xoắn ốc",
+      "description": "Được đặt tên theo vùng phình trung tâm sáng và dải bụi nổi bật, tạo cho nó hình dáng như một chiếc mũ rộng vành."
+    },
+    "orion": {
+      "name": "Tinh vân Orion (M42)",
+      "kind": "Vùng hình thành sao",
+      "description": "Vùng hình thành sao lớn gần Trái Đất nhất, có thể thấy bằng mắt thường như một vệt mờ trong thanh kiếm của Orion."
+    },
+    "eagle": {
+      "name": "Tinh vân Đại Bàng (M16)",
+      "kind": "Vùng hình thành sao",
+      "description": "Nơi có “Những Trụ Cột Sáng Tạo”, các cột khí và bụi cao vút nơi những ngôi sao mới đang hình thành."
+    },
+    "crab": {
+      "name": "Tinh vân Con Cua (M1)",
+      "kind": "Tàn dư siêu tân tinh",
+      "description": "Tàn tích đang giãn nở của một ngôi sao mà vụ nổ của nó được các nhà thiên văn ghi lại vào năm 1054. Một sao neutron quay nhanh — một pulsar — nằm ở trung tâm."
+    },
+    "carina": {
+      "name": "Tinh vân Carina",
+      "kind": "Vùng hình thành sao",
+      "description": "Một trong những tinh vân lớn nhất và sáng nhất trên bầu trời, là nơi có những ngôi sao khối lượng lớn như Eta Carinae. Bức ảnh “Cosmic Cliffs” của Webb cho thấy rìa một vùng hình thành sao trẻ bên trong nó."
+    },
+    "helix": {
+      "name": "Tinh vân Xoắn Ốc",
+      "kind": "Tinh vân hành tinh",
+      "description": "Một trong những tinh vân hành tinh gần Trái Đất nhất: các lớp ngoài phát sáng do một ngôi sao giống Mặt Trời đang hấp hối thải ra."
+    },
+    "ring": {
+      "name": "Tinh vân Vành Khuyên (M57)",
+      "kind": "Tinh vân hành tinh",
+      "description": "Một lớp vỏ khí phát sáng do một ngôi sao hấp hối phóng ra trong chòm sao Thiên Cầm."
+    },
+    "sgrA": {
+      "name": "Sagittarius A*",
+      "kind": "Lỗ đen siêu khối lượng",
+      "description": "Lỗ đen siêu khối lượng ở trung tâm Dải Ngân Hà. Event Horizon Telescope đã công bố bức ảnh đầu tiên về bóng của nó vào năm 2022."
+    },
+    "m87": {
+      "name": "M87*",
+      "kind": "Lỗ đen siêu khối lượng",
+      "description": "Lỗ đen đầu tiên từng được chụp ảnh, bởi Event Horizon Telescope vào năm 2019, nằm ở trung tâm thiên hà elip khổng lồ Messier 87."
+    },
+    "cygnusX1": {
+      "name": "Cygnus X-1",
+      "kind": "Lỗ đen khối lượng sao",
+      "description": "Một trong những nguồn tia X đầu tiên được chấp nhận rộng rãi là lỗ đen. Nó hút vật chất từ một ngôi sao đồng hành xanh khối lượng lớn."
+    },
+    "gaiaBh1": {
+      "name": "Gaia BH1",
+      "kind": "Lỗ đen khối lượng sao",
+      "description": "Một trong những lỗ đen gần Trái Đất nhất được biết đến, được phát hiện năm 2022 từ chuyển động của ngôi sao đồng hành giống Mặt Trời trong dữ liệu của sứ mệnh Gaia của ESA."
+    },
+    "gw150914": {
+      "name": "GW150914",
+      "kind": "Va chạm hợp nhất lỗ đen",
+      "description": "Sóng hấp dẫn đầu tiên từng được phát hiện, do LIGO ghi nhận vào ngày 14 tháng 9 năm 2015 từ vụ hợp nhất của hai lỗ đen cách đây khoảng 1,3 tỷ năm ánh sáng."
+    },
+    "peg51b": {
+      "name": "51 Pegasi b",
+      "kind": "Sao Mộc nóng",
+      "description": "Ngoại hành tinh đầu tiên được tìm thấy quay quanh một ngôi sao giống Mặt Trời, được phát hiện năm 1995. Những người phát hiện ra nó đã cùng nhận giải Nobel Vật lý năm 2019."
+    },
+    "proximaB": {
+      "name": "Proxima Centauri b",
+      "kind": "Hành tinh đá có khả năng cao",
+      "description": "Một hành tinh có khối lượng ít nhất xấp xỉ Trái Đất, quay trong vùng ở được của ngôi sao gần Mặt Trời nhất."
+    },
+    "trappist1": {
+      "name": "Hệ TRAPPIST-1",
+      "kind": "Hệ hành tinh",
+      "description": "Bảy hành tinh cỡ Trái Đất quay quanh một ngôi sao lùn đỏ lạnh, vài hành tinh trong số đó nằm trong vùng ở được của nó."
+    },
+    "k218b": {
+      "name": "K2-18 b",
+      "kind": "Tiền Hải Vương",
+      "description": "Một hành tinh có khối lượng gấp khoảng 8,6 lần Trái Đất trong vùng ở được của ngôi sao chủ. Webb đã phát hiện methane và carbon dioxide trong khí quyển của nó vào năm 2023."
+    },
+    "hd209458b": {
+      "name": "HD 209458 b",
+      "kind": "Sao Mộc nóng",
+      "description": "Ngoại hành tinh đầu tiên được quan sát đi ngang qua trước ngôi sao của nó (1999) và là hành tinh đầu tiên được phát hiện có khí quyển."
+    },
+    "kepler186f": {
+      "name": "Kepler-186f",
+      "kind": "Hành tinh cỡ Trái Đất",
+      "description": "Hành tinh cỡ Trái Đất đầu tiên được tìm thấy trong vùng ở được của một ngôi sao khác, do sứ mệnh Kepler của NASA phát hiện năm 2014."
+    }
+  }
+}

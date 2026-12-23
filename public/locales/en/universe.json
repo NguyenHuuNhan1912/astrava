@@ -1,0 +1,233 @@
+{
+  "page": {
+    "eyebrow": "Beyond the planets",
+    "title": "Universe explorer",
+    "intro": "From the nearest stars to supermassive black holes, explore the major kinds of objects in the cosmos. Figures come from NASA and peer-reviewed research; astronomical distances are approximate."
+  },
+  "category": {
+    "objectCount": "{{count}} notable objects",
+    "explore": "Explore",
+    "backToUniverse": "Universe",
+    "featured": "Notable objects",
+    "openSolarSystem": "Open the 3D solar system",
+    "imageCredit": "Image: {{credit}}",
+    "otherCategories": "Keep exploring"
+  },
+  "stats": {
+    "type": "Type",
+    "distance": "Distance from Earth",
+    "distanceFromSun": "Distance from the Sun",
+    "diameter": "Diameter",
+    "mass": "Mass",
+    "discovered": "Discovered",
+    "spectralType": "Spectral type",
+    "stars": "Estimated number of stars",
+    "moons": "Known moons",
+    "orbitalPeriod": "Orbital period",
+    "planets": "Known planets"
+  },
+  "categories": {
+    "solarSystem": {
+      "name": "Solar System",
+      "tagline": "Our Sun and everything bound to it",
+      "description": "The solar system formed about 4.6 billion years ago. Besides the Sun and eight planets, it contains dwarf planets, hundreds of moons, millions of asteroids and countless comets reaching far beyond Neptune."
+    },
+    "stars": {
+      "name": "Stars",
+      "tagline": "Nuclear furnaces that light the cosmos",
+      "description": "Stars are huge balls of hot gas that shine by fusing light elements into heavier ones in their cores. A star's color reveals its surface temperature, and its mass determines how it lives and dies."
+    },
+    "galaxies": {
+      "name": "Galaxies",
+      "tagline": "Island universes of stars, gas and dark matter",
+      "description": "Galaxies are vast systems of stars, gas, dust and dark matter held together by gravity. They come in spiral, elliptical and irregular shapes, and most large galaxies host a supermassive black hole at their center."
+    },
+    "nebulae": {
+      "name": "Nebulae",
+      "tagline": "Clouds where stars are born and die",
+      "description": "Nebulae are clouds of gas and dust. Some are stellar nurseries where new stars form; others are the glowing remains of dying stars, such as planetary nebulae and supernova remnants."
+    },
+    "blackHoles": {
+      "name": "Black Holes",
+      "tagline": "Where gravity traps even light",
+      "description": "A black hole is a region where matter is so compressed that nothing, not even light, can escape its gravity. Stellar-mass black holes form when massive stars collapse, while supermassive black holes sit at the centers of galaxies."
+    },
+    "exoplanets": {
+      "name": "Exoplanets",
+      "tagline": "Worlds orbiting other stars",
+      "description": "Exoplanets are planets beyond our solar system. Astronomers have confirmed more than 6,000 of them, from scorching gas giants to rocky worlds orbiting within their star's habitable zone."
+    }
+  },
+  "objects": {
+    "pluto": {
+      "name": "Pluto",
+      "kind": "Dwarf planet",
+      "description": "A dwarf planet in the Kuiper Belt with mountains of water ice and a vast plain of nitrogen ice. It was reclassified from planet to dwarf planet in 2006."
+    },
+    "ceres": {
+      "name": "Ceres",
+      "kind": "Dwarf planet",
+      "description": "The largest object in the asteroid belt between Mars and Jupiter. NASA's Dawn spacecraft found bright salt deposits inside its craters."
+    },
+    "asteroidBelt": {
+      "name": "Main asteroid belt",
+      "kind": "Region",
+      "description": "A region between Mars and Jupiter containing millions of rocky bodies. Its total mass is less than that of Earth's Moon."
+    },
+    "kuiperBelt": {
+      "name": "Kuiper Belt",
+      "kind": "Region",
+      "description": "A vast ring of icy bodies beyond Neptune, home to Pluto and other dwarf planets and the source of many short-period comets."
+    },
+    "oortCloud": {
+      "name": "Oort Cloud",
+      "kind": "Theorized region",
+      "description": "A theorized shell of icy objects surrounding the solar system, thought to be the source of long-period comets. It has never been observed directly."
+    },
+    "proximaCentauri": {
+      "name": "Proxima Centauri",
+      "kind": "Red dwarf",
+      "description": "The closest known star to the Sun. This small, cool red dwarf hosts at least one planet, Proxima b, in its habitable zone."
+    },
+    "alphaCentauriA": {
+      "name": "Alpha Centauri A",
+      "kind": "Sun-like star",
+      "description": "The brightest member of the nearest star system to the Sun. It is slightly larger and brighter than the Sun and orbits with its companion, Alpha Centauri B."
+    },
+    "sirius": {
+      "name": "Sirius",
+      "kind": "Main-sequence star",
+      "description": "The brightest star in the night sky. Sirius A is about twice as massive as the Sun and is orbited by a faint white dwarf, Sirius B."
+    },
+    "betelgeuse": {
+      "name": "Betelgeuse",
+      "kind": "Red supergiant",
+      "description": "A red supergiant in Orion. Placed at the center of our solar system, it would extend beyond the orbit of Mars. It is expected to end its life as a supernova."
+    },
+    "vega": {
+      "name": "Vega",
+      "kind": "Main-sequence star",
+      "description": "One of the brightest stars in the northern sky. In 1850 it became the first star other than the Sun to be photographed."
+    },
+    "polaris": {
+      "name": "Polaris",
+      "kind": "Yellow supergiant",
+      "description": "The North Star, which sits almost directly above Earth's North Pole. It is a pulsating Cepheid variable in a multiple-star system."
+    },
+    "milkyWay": {
+      "name": "Milky Way",
+      "kind": "Barred spiral galaxy",
+      "description": "Our home galaxy, containing an estimated 100 to 400 billion stars. The solar system lies about 26,000 light-years from its center."
+    },
+    "andromeda": {
+      "name": "Andromeda Galaxy (M31)",
+      "kind": "Spiral galaxy",
+      "description": "The nearest large galaxy to the Milky Way and one of the most distant objects visible to the naked eye."
+    },
+    "triangulum": {
+      "name": "Triangulum Galaxy (M33)",
+      "kind": "Spiral galaxy",
+      "description": "The third-largest member of the Local Group of galaxies, after Andromeda and the Milky Way, with many active star-forming regions."
+    },
+    "lmc": {
+      "name": "Large Magellanic Cloud",
+      "kind": "Satellite galaxy",
+      "description": "A satellite galaxy of the Milky Way visible from the Southern Hemisphere. In 1987 it hosted SN 1987A, the nearest supernova seen since 1604."
+    },
+    "whirlpool": {
+      "name": "Whirlpool Galaxy (M51)",
+      "kind": "Interacting spiral galaxy",
+      "description": "A classic face-on spiral galaxy whose arms are shaped by gravitational interaction with its smaller companion, NGC 5195."
+    },
+    "sombrero": {
+      "name": "Sombrero Galaxy (M104)",
+      "kind": "Spiral galaxy",
+      "description": "Named for its bright central bulge and prominent dust lane, which give it the look of a wide-brimmed hat."
+    },
+    "orion": {
+      "name": "Orion Nebula (M42)",
+      "kind": "Star-forming region",
+      "description": "The nearest large star-forming region to Earth, visible to the naked eye as a fuzzy patch in the sword of Orion."
+    },
+    "eagle": {
+      "name": "Eagle Nebula (M16)",
+      "kind": "Star-forming region",
+      "description": "Home of the 'Pillars of Creation', towering columns of gas and dust where new stars are forming."
+    },
+    "crab": {
+      "name": "Crab Nebula (M1)",
+      "kind": "Supernova remnant",
+      "description": "The expanding remains of a star whose explosion was recorded by astronomers in 1054. A rapidly spinning neutron star — a pulsar — lies at its center."
+    },
+    "carina": {
+      "name": "Carina Nebula",
+      "kind": "Star-forming region",
+      "description": "One of the largest and brightest nebulae in the sky, home to massive stars such as Eta Carinae. Webb's 'Cosmic Cliffs' image shows the edge of a young star-forming region within it."
+    },
+    "helix": {
+      "name": "Helix Nebula",
+      "kind": "Planetary nebula",
+      "description": "One of the closest planetary nebulae to Earth: the glowing outer layers shed by a dying Sun-like star."
+    },
+    "ring": {
+      "name": "Ring Nebula (M57)",
+      "kind": "Planetary nebula",
+      "description": "A glowing shell of gas expelled by a dying star in the constellation Lyra."
+    },
+    "sgrA": {
+      "name": "Sagittarius A*",
+      "kind": "Supermassive black hole",
+      "description": "The supermassive black hole at the center of the Milky Way. The Event Horizon Telescope released the first image of its shadow in 2022."
+    },
+    "m87": {
+      "name": "M87*",
+      "kind": "Supermassive black hole",
+      "description": "The first black hole ever imaged, by the Event Horizon Telescope in 2019, at the heart of the giant elliptical galaxy Messier 87."
+    },
+    "cygnusX1": {
+      "name": "Cygnus X-1",
+      "kind": "Stellar-mass black hole",
+      "description": "One of the first X-ray sources widely accepted to be a black hole. It pulls material from a massive blue companion star."
+    },
+    "gaiaBh1": {
+      "name": "Gaia BH1",
+      "kind": "Stellar-mass black hole",
+      "description": "One of the closest known black holes to Earth, discovered in 2022 from the motion of its Sun-like companion star in data from ESA's Gaia mission."
+    },
+    "gw150914": {
+      "name": "GW150914",
+      "kind": "Black hole merger",
+      "description": "The first gravitational waves ever detected, recorded by LIGO on 14 September 2015 from the merger of two black holes about 1.3 billion light-years away."
+    },
+    "peg51b": {
+      "name": "51 Pegasi b",
+      "kind": "Hot Jupiter",
+      "description": "The first exoplanet found orbiting a Sun-like star, discovered in 1995. Its discoverers shared the 2019 Nobel Prize in Physics."
+    },
+    "proximaB": {
+      "name": "Proxima Centauri b",
+      "kind": "Probable rocky planet",
+      "description": "A planet at least about as massive as Earth, orbiting in the habitable zone of the nearest star to the Sun."
+    },
+    "trappist1": {
+      "name": "TRAPPIST-1 system",
+      "kind": "Planetary system",
+      "description": "Seven Earth-sized planets orbiting a cool red dwarf star, several of them in its habitable zone."
+    },
+    "k218b": {
+      "name": "K2-18 b",
+      "kind": "Sub-Neptune",
+      "description": "A planet about 8.6 times as massive as Earth in its star's habitable zone. Webb detected methane and carbon dioxide in its atmosphere in 2023."
+    },
+    "hd209458b": {
+      "name": "HD 209458 b",
+      "kind": "Hot Jupiter",
+      "description": "The first exoplanet observed passing in front of its star (1999) and the first with a detected atmosphere."
+    },
+    "kepler186f": {
+      "name": "Kepler-186f",
+      "kind": "Earth-sized planet",
+      "description": "The first Earth-sized planet found in the habitable zone of another star, discovered by NASA's Kepler mission in 2014."
+    }
+  }
+}

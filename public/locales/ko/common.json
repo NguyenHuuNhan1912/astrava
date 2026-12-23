@@ -1,0 +1,188 @@
+{
+  "brand": {
+    "name": "Space Explorer",
+    "tagline": "태양계와 그 너머를 탐험하는 인터랙티브 여정"
+  },
+  "nav": {
+    "explore": "탐험",
+    "solarSystem": "태양계",
+    "universe": "우주",
+    "missions": "우주 탐사",
+    "about": "소개",
+    "compare": "비교",
+    "menu": "메뉴",
+    "mainNavigation": "주 내비게이션",
+    "skipToContent": "본문으로 건너뛰기",
+    "home": "Space Explorer 홈"
+  },
+  "actions": {
+    "search": "검색",
+    "close": "닫기",
+    "explorePlanet": "행성 탐험",
+    "exploreDetail": "자세히 탐험",
+    "viewIn3d": "3D로 보기",
+    "back": "뒤로",
+    "previous": "이전",
+    "next": "다음",
+    "resetCamera": "카메라 초기화",
+    "zoomIn": "확대",
+    "zoomOut": "축소",
+    "resume": "공전 재개",
+    "pause": "공전 일시정지",
+    "settings": "장면 설정",
+    "retry": "다시 시도",
+    "learnMore": "더 알아보기",
+    "openMenu": "메뉴 열기",
+    "jumpToToday": "오늘로 이동",
+    "showShortcuts": "키보드 단축키",
+    "goHome": "태양계로 돌아가기",
+    "clearFilters": "필터 지우기",
+    "viewDetails": "상세 보기",
+    "openSource": "출처 페이지 열기",
+    "deselect": "선택 해제"
+  },
+  "language": {
+    "label": "언어",
+    "changed": "언어가 {{language}}(으)로 변경되었습니다"
+  },
+  "sound": {
+    "enable": "배경 사운드 켜기",
+    "disable": "배경 사운드 끄기",
+    "unavailable": "이 브라우저에서는 오디오를 사용할 수 없습니다",
+    "on": "배경 사운드 켜짐",
+    "off": "배경 사운드 꺼짐"
+  },
+  "fullscreen": {
+    "enter": "전체 화면",
+    "exit": "전체 화면 종료",
+    "unsupported": "이 기기에서는 전체 화면을 지원하지 않습니다",
+    "failed": "전체 화면 모드를 전환할 수 없습니다"
+  },
+  "explore": {
+    "modeLabel": "탐험 모드",
+    "modeOverview": "태양계 전체 보기",
+    "modeFocus": "{{name}} 추적 중",
+    "modeTravel": "{{name}}(으)로 이동 중",
+    "scaleNotice": "실제 비율 아님",
+    "scaleNoticeDetail": "모든 행성이 보이도록 거리와 크기를 압축했습니다. 위치는 시뮬레이션 날짜의 실제 궤도 요소로 계산됩니다.",
+    "simulatedDate": "시뮬레이션 날짜",
+    "speedValue": "{{value}}일/초",
+    "paused": "일시정지됨",
+    "hint": "드래그하여 회전 · 스크롤하여 확대/축소 · 오른쪽 드래그로 이동 · 행성을 클릭하세요",
+    "hintTouch": "드래그하여 회전 · 핀치하여 확대/축소 · 두 손가락으로 이동 · 행성을 탭하세요",
+    "loadingScene": "태양계를 준비하는 중…",
+    "textureFallback": "일부 텍스처를 불러오지 못해 절차적 표면으로 대체했습니다.",
+    "contextLost": "그래픽 드라이버로 인해 3D 화면이 중단되었습니다.",
+    "webglUnavailable": "3D 그래픽을 사용할 수 없습니다",
+    "webglUnavailableDetail": "사용 중인 브라우저 또는 기기가 WebGL을 지원하지 않습니다. 모든 행성과 데이터는 계속 살펴볼 수 있습니다.",
+    "bodyStrip": "천체"
+  },
+  "settings": {
+    "title": "장면 설정",
+    "display": "표시",
+    "simulation": "시뮬레이션",
+    "showOrbits": "궤도선",
+    "showLabels": "라벨",
+    "showAsteroids": "소행성대",
+    "distanceScale": "궤도 간격",
+    "sizeScale": "행성 크기",
+    "timeSpeed": "시간 속도",
+    "quality": "렌더링 품질",
+    "qualityAuto": "자동",
+    "qualityHigh": "높음",
+    "qualityMedium": "균형",
+    "qualityLow": "성능 우선",
+    "units": "단위",
+    "unitsMetric": "미터법",
+    "unitsImperial": "야드파운드법",
+    "reset": "기본값 복원"
+  },
+  "search": {
+    "title": "우주 검색",
+    "placeholder": "행성, 위성, 별, 은하 검색…",
+    "noResults": "“{{query}}”에 대한 결과가 없습니다",
+    "hint": "“토성”, “유로파”, “안드로메다” 또는 “보이저”를 검색해 보세요",
+    "navigate": "이동",
+    "select": "선택",
+    "shortcut": "검색",
+    "available3d": "3D 지원",
+    "groups": {
+      "bodies": "태양계",
+      "moons": "위성",
+      "smallBodies": "왜행성 및 영역",
+      "stars": "별",
+      "galaxies": "은하",
+      "nebulae": "성운",
+      "blackHoles": "블랙홀",
+      "exoplanets": "외계행성",
+      "missions": "우주 탐사",
+      "categories": "카테고리"
+    }
+  },
+  "shortcuts": {
+    "title": "키보드 단축키",
+    "search": "검색 열기",
+    "close": "패널 닫기 / 선택 해제",
+    "reset": "카메라 초기화",
+    "pause": "공전 일시정지 또는 재개",
+    "zoom": "확대 / 축소",
+    "selectBody": "태양(0) 또는 행성 1–8 포커스",
+    "labels": "라벨 켜기/끄기",
+    "orbits": "궤도선 켜기/끄기",
+    "fullscreen": "전체 화면 전환",
+    "help": "도움말 표시",
+    "prevNext": "이전 / 다음 행성 (상세 보기)"
+  },
+  "units": {
+    "au": "{{value}} AU",
+    "auRange": "{{min}}–{{max}} AU",
+    "lightYears": "{{value}}광년",
+    "lightMinutes": "{{value}}광분",
+    "solarMasses": "태양 질량의 {{value}}배",
+    "earthMasses": "지구 질량의 {{value}}배",
+    "approx": "≈ {{value}}",
+    "retrograde": "역행",
+    "acceleration": "{{value}} m/s²",
+    "density": "{{value}} kg/m³",
+    "speed": "{{value}} km/s",
+    "degrees": "{{value}}°",
+    "relativeEarth": "지구의 {{value}}배",
+    "range": "{{min}}–{{max}}",
+    "years": "{{value}}년"
+  },
+  "loading": {
+    "generic": "불러오는 중…"
+  },
+  "errors": {
+    "title": "문제가 발생했습니다",
+    "generic": "예기치 않은 오류가 발생했습니다.",
+    "notFoundTitle": "우주 미아",
+    "notFoundBody": "찾으시는 페이지가 지도 끝 너머로 표류했습니다.",
+    "objectNotFound": "해당 천체를 찾을 수 없습니다."
+  },
+  "footer": {
+    "credits": "행성 텍스처 © Solar System Scope (CC BY 4.0) · 이미지 제공: NASA, ESA, CSA, STScI",
+    "dataNote": "교육용 시각화 — 실제 비율 아님."
+  },
+  "about": {
+    "eyebrow": "프로젝트 소개",
+    "title": "브라우저 속 작은 우주",
+    "intro": "Space Explorer는 인터랙티브 천문학 체험입니다. 태양계 3D 모델 속을 날아다니고, 행성을 비교하고, 더 넓은 우주를 둘러보고, 역사적인 우주 탐사를 따라가 보세요. 10개 언어를 지원합니다.",
+    "scaleTitle": "축척과 정확도",
+    "scaleBody": "태양계의 거리는 행성 자체의 크기에 비해 엄청나게 큽니다. 실제 축척에서는 지구가 태양 지름의 100배가 넘는 거리에서 공전하며 거의 보이지 않을 것입니다. 모든 천체가 보이도록 3D 장면은 거리와 크기를 압축합니다. 행성 위치는 NASA JPL이 공개한 J2000 궤도 요소로 계산하고, 공전 속도는 실제 공전 주기를 따르며, 자전은 가독성을 위해 느리게 표현했습니다.",
+    "dataTitle": "데이터 출처",
+    "dataBody": "행성 데이터는 NASA 행성 팩트 시트와 NASA Science에서 가져왔습니다. 위성 수는 {{date}} 기준으로 확인된 발견을 반영합니다. 탐사선 상태는 실시간 원격 측정이 아닌 선별된 스냅샷입니다.",
+    "sources": {
+      "factSheet": "NASA 행성 팩트 시트",
+      "jpl": "NASA JPL — 행성의 근사 위치",
+      "science": "NASA Science — 태양계와 우주",
+      "exoplanetArchive": "NASA 외계행성 아카이브"
+    },
+    "creditsTitle": "이미지 및 텍스처 출처",
+    "texturesCredit": "행성 텍스처: Solar System Scope, NASA 탐사 데이터 기반 — CC BY 4.0 라이선스.",
+    "imagesCredit": "천체 사진 및 예술가의 상상도: NASA, ESA, CSA, STScI, JPL-Caltech, SDO, Space Science Institute — NASA 이미지 및 비디오 라이브러리 제공.",
+    "techTitle": "사용 기술",
+    "shortcutsTitle": "키보드 단축키",
+    "snapshot": "데이터 스냅샷: {{date}}"
+  }
+}
